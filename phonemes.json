@@ -1,0 +1,237 @@
+[
+  {
+    "shortcut": "i",
+    "ipa": "ɪ",
+    "example": "kit"
+  },
+  {
+    "shortcut": "e",
+    "ipa": "ɛ",
+    "example": "dress"
+  },
+  {
+    "shortcut": "a",
+    "ipa": "æ",
+    "example": "trap"
+  },
+  {
+    "shortcut": "o",
+    "ipa": "ɒ",
+    "example": "lot"
+  },
+  {
+    "shortcut": "uh",
+    "ipa": "ʌ",
+    "example": "strut"
+  },
+  {
+    "shortcut": "uu",
+    "ipa": "ʊ",
+    "example": "foot"
+  },
+  {
+    "shortcut": "@",
+    "ipa": "ə",
+    "example": "commA"
+  },
+  {
+    "shortcut": "ee",
+    "ipa": "iː",
+    "example": "fleece"
+  },
+  {
+    "shortcut": "ur",
+    "ipa": "ɜː",
+    "example": "nurse"
+  },
+  {
+    "shortcut": "aa",
+    "ipa": "ɑː",
+    "example": "palm"
+  },
+  {
+    "shortcut": "aw",
+    "ipa": "ɔː",
+    "example": "thought"
+  },
+  {
+    "shortcut": "oo",
+    "ipa": "uː",
+    "example": "goose"
+  },
+  {
+    "shortcut": "ay",
+    "ipa": "eɪ",
+    "example": "face"
+  },
+  {
+    "shortcut": "ie",
+    "ipa": "aɪ",
+    "example": "price"
+  },
+  {
+    "shortcut": "oy",
+    "ipa": "ɔɪ",
+    "example": "choice"
+  },
+  {
+    "shortcut": "oh",
+    "ipa": "əʊ",
+    "example": "goat"
+  },
+  {
+    "shortcut": "ow",
+    "ipa": "aʊ",
+    "example": "mouth"
+  },
+  {
+    "shortcut": "e@",
+    "ipa": "ɪə",
+    "example": "near"
+  },
+  {
+    "shortcut": "a@",
+    "ipa": "ɛə",
+    "example": "square"
+  },
+  {
+    "shortcut": "o@",
+    "ipa": "ʊə",
+    "example": "cure"
+  },
+  {
+    "shortcut": "b",
+    "ipa": "b",
+    "example": "bat"
+  },
+  {
+    "shortcut": "ch",
+    "ipa": "tʃ",
+    "example": "church"
+  },
+  {
+    "shortcut": "d",
+    "ipa": "d",
+    "example": "do"
+  },
+  {
+    "shortcut": "dh",
+    "ipa": "ð",
+    "example": "this"
+  },
+  {
+    "shortcut": "f",
+    "ipa": "f",
+    "example": "fat"
+  },
+  {
+    "shortcut": "g",
+    "ipa": "ɡ",
+    "example": "go"
+  },
+  {
+    "shortcut": "h",
+    "ipa": "h",
+    "example": "hat"
+  },
+  {
+    "shortcut": "j",
+    "ipa": "dʒ",
+    "example": "judge"
+  },
+  {
+    "shortcut": "k",
+    "ipa": "k",
+    "example": "kick"
+  },
+  {
+    "shortcut": "l",
+    "ipa": "l",
+    "example": "lilt"
+  },
+  {
+    "shortcut": "m",
+    "ipa": "m",
+    "example": "mum"
+  },
+  {
+    "shortcut": "n",
+    "ipa": "n",
+    "example": "none"
+  },
+  {
+    "shortcut": "ng",
+    "ipa": "ŋ",
+    "example": "sing"
+  },
+  {
+    "shortcut": "p",
+    "ipa": "p",
+    "example": "pop"
+  },
+  {
+    "shortcut": "r",
+    "ipa": "ɹ",
+    "example": "rose"
+  },
+  {
+    "shortcut": "s",
+    "ipa": "s",
+    "example": "see"
+  },
+  {
+    "shortcut": "sh",
+    "ipa": "ʃ",
+    "example": "ship"
+  },
+  {
+    "shortcut": "t",
+    "ipa": "t",
+    "example": "tart"
+  },
+  {
+    "shortcut": "th",
+    "ipa": "θ",
+    "example": "thin"
+  },
+  {
+    "shortcut": "v",
+    "ipa": "v",
+    "example": "valve"
+  },
+  {
+    "shortcut": "w",
+    "ipa": "w",
+    "example": "we"
+  },
+  {
+    "shortcut": "y",
+    "ipa": "j",
+    "example": "yes"
+  },
+  {
+    "shortcut": "z",
+    "ipa": "z",
+    "example": "zoo"
+  },
+  {
+    "shortcut": "zh",
+    "ipa": "ʒ",
+    "example": "genre"
+  },
+  {
+    "shortcut": "1",
+    "ipa": "ˈ",
+    "example": "intoNAtion"
+  },
+  {
+    "shortcut": "2",
+    "ipa": "ˌ",
+    "example": "INtonation"
+  },
+  {
+    "shortcut": "-",
+    "ipa": ".",
+    "example": "pro.nun.si.a.tion"
+  }
+]
