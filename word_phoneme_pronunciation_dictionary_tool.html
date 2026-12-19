@@ -1,0 +1,1562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Word &amp; Phoneme Dictionary Tool</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      border-radius: 0;
+      box-shadow: none;
+      background-image: none;
+      animation: none;
+      transition: none;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #000000;
+      font-family: 'Noto Sans', sans-serif;
+      font-size: 13px;
+      line-height: 1.35;
+      overflow-anchor: none;
+    }
+
+    body {
+      padding: 8px;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    button, input, select {
+      font-family: 'Noto Sans', sans-serif;
+      font-size: 12px;
+      color: #000000;
+      background: #ffffff;
+      border: 1px solid #000000;
+      padding: 4px 8px;
+      margin: 0;
+      outline: none;
+    }
+
+    button {
+      cursor: pointer;
+      white-space: nowrap;
+      vertical-align: middle;
+    }
+
+    button:active {
+      background: #000000;
+      color: #ffffff;
+    }
+
+    button:disabled {
+      color: #777777;
+      border-color: #777777;
+      cursor: default;
+      background: #ffffff;
+    }
+
+    button.btn-active {
+      background: #000000;
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      height: 28px;
+      padding: 3px 6px;
+    }
+
+    select {
+      height: 28px;
+      padding: 2px 6px;
+    }
+
+    .hidden-input {
+      display: none;
+    }
+
+    .box {
+      border: 1px solid #000000;
+      margin-bottom: 6px;
+      background: #ffffff;
+      overflow-anchor: none;
+    }
+
+    .box-header {
+      padding: 4px 8px;
+      border-bottom: 1px solid #000000;
+      font-weight: 700;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .row-wrap {
+      padding: 6px 8px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      border-bottom: 1px solid #000000;
+    }
+
+    .row-wrap:last-child {
+      border-bottom: none;
+    }
+
+    .fixed-bar {
+      height: 28px;
+      line-height: 28px;
+      padding: 0 8px;
+      border-top: 1px solid #000000;
+      font-size: 12px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      background: #ffffff;
+    }
+
+    .status-bar {
+      height: 28px;
+      line-height: 28px;
+      padding: 0 8px;
+      border: 1px solid #000000;
+      margin-bottom: 6px;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    .status-msg {
+      flex: 1 1 auto;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .status-count {
+      flex: 0 0 auto;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 110px;
+      flex: 1 1 150px;
+    }
+
+    .field-group.narrow {
+      flex: 0 1 130px;
+      min-width: 90px;
+    }
+
+    .field-label {
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .shortcut-bar {
+      padding: 4px 8px;
+      border-top: 1px solid #000000;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      min-height: 30px;
+      align-items: center;
+    }
+
+    .shortcut-chip {
+      font-size: 11px;
+      padding: 2px 6px;
+      border: 1px solid #000000;
+      background: #ffffff;
+      color: #000000;
+      cursor: pointer;
+    }
+
+    .pagination-bar {
+      padding: 4px 8px;
+      border: 1px solid #000000;
+      margin-bottom: 6px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      min-height: 36px;
+    }
+
+    .pagination-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid #000000;
+      margin-bottom: 6px;
+      overflow-anchor: none;
+    }
+
+    table {
+      width: 100%;
+      min-width: 720px;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+
+    th, td {
+      border: 1px solid #000000;
+      padding: 4px 6px;
+      vertical-align: top;
+      text-align: left;
+      word-wrap: break-word;
+      overflow-wrap: anywhere;
+      font-size: 12px;
+    }
+
+    th {
+      font-weight: 700;
+      background: #ffffff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .word-primary {
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    .word-variants {
+      font-size: 11px;
+      margin-top: 2px;
+    }
+
+    .pron-item {
+      border-top: 1px solid #000000;
+      padding-top: 4px;
+      margin-top: 4px;
+    }
+
+    .pron-item:first-child {
+      border-top: none;
+      padding-top: 0;
+      margin-top: 0;
+    }
+
+    .pron-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 3px;
+    }
+
+    .pron-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .pron-edit-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-bottom: 4px;
+    }
+
+    .pron-edit-grid input {
+      height: 24px;
+      font-size: 12px;
+      flex: 1 1 110px;
+    }
+
+    .empty-cell {
+      padding: 12px 8px;
+      text-align: center;
+      font-size: 12px;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .section-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      align-items: center;
+    }
+
+    .inline-edit-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .live-inline-ipa {
+      font-size: 11px;
+      min-height: 16px;
+      line-height: 16px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .tag-box {
+      display: inline-block;
+      border: 1px solid #000000;
+      padding: 0 4px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header & Global Controls -->
+  <div class="box">
+    <div class="box-header">
+      <span>Word &amp; Phoneme Dictionary Tool</span>
+      <div class="section-toolbar">
+        <button type="button" id="togglePhonemeBtn">Phoneme Tool [-]</button>
+        <button type="button" id="clearAllBtn">Clear All Data</button>
+      </div>
+    </div>
+    <div class="row-wrap">
+      <button type="button" id="exportJsonBtn">Export Everything (JSON)</button>
+      <button type="button" id="importJsonBtn">Import JSON</button>
+      <button type="button" id="importCsvBtn">Import CSV</button>
+      <button type="button" id="exportWordlistBtn">Export Wordlist (.txt)</button>
+      <button type="button" id="exportPhoneticsCsvBtn">Export Phonetics (.csv)</button>
+      <button type="button" id="exportPhoneticsTxtBtn">Export Phonetics (.txt)</button>
+      <input type="file" id="importJsonInput" class="hidden-input" accept=".json,application/json">
+      <input type="file" id="importCsvInput" class="hidden-input" accept=".csv,text/csv,text/plain">
+    </div>
+  </div>
+
+  <!-- Fixed Status Bar -->
+  <div class="status-bar">
+    <div id="messageStat" class="status-msg">Ready.</div>
+    <div id="totalWordsStat" class="status-count">0 words</div>
+  </div>
+
+  <!-- Collapsible Phoneme Tool (starts open) -->
+  <div id="phonemePanel" class="box">
+    <div class="box-header">
+      <span>Phoneme Tool (Shortcut -&gt; IPA + Example Word)</span>
+      <div class="section-toolbar">
+        <button type="button" id="exportPhonemesJsonBtn">Export JSON</button>
+        <button type="button" id="exportPhonemesCsvBtn">Export CSV</button>
+        <button type="button" id="importPhonemesBtn">Import JSON/CSV</button>
+        <button type="button" id="clearPhonemesBtn">Clear Phonemes</button>
+        <input type="file" id="importPhonemesInput" class="hidden-input" accept=".json,.csv,application/json,text/csv,text/plain">
+      </div>
+    </div>
+    <div class="row-wrap">
+      <div class="field-group narrow">
+        <span class="field-label">Shortcut</span>
+        <input type="text" id="phShortcutInput" placeholder="e.g. k">
+      </div>
+      <div class="field-group narrow">
+        <span class="field-label">IPA</span>
+        <input type="text" id="phIpaInput" placeholder="e.g. k">
+      </div>
+      <div class="field-group">
+        <span class="field-label">Example word</span>
+        <input type="text" id="phExampleInput" placeholder="e.g. cat">
+      </div>
+      <div class="section-toolbar" style="align-self:flex-end;">
+        <button type="button" id="addPhonemeBtn">Add Phoneme</button>
+      </div>
+    </div>
+    <div id="phonemeTableWrap" class="table-wrap" style="border-left:none;border-right:none;border-bottom:none;margin-bottom:0;">
+      <table style="min-width:540px;">
+        <colgroup>
+          <col style="width: 18%;">
+          <col style="width: 18%;">
+          <col style="width: 34%;">
+          <col style="width: 30%;">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Shortcut</th>
+            <th>IPA</th>
+            <th>Example word</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="phonemeTableBody">
+          <tr><td colspan="4" class="empty-cell">No phonemes added.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Add Word Bar -->
+  <div class="box">
+    <div class="box-header">
+      <span>Add Word Entry</span>
+      <span id="totalPronsStat">0 pronunciations</span>
+    </div>
+    <div class="row-wrap">
+      <div class="field-group">
+        <span class="field-label">Word (use | for variants, e.g. colour|color)</span>
+        <input type="text" id="wordInput" placeholder="colour|color">
+      </div>
+      <div class="field-group narrow">
+        <span class="field-label">Label (optional)</span>
+        <input type="text" id="pronLabelInput" placeholder="e.g. UK, US, alt">
+      </div>
+      <div class="field-group">
+        <span class="field-label">Shortcuts (space-separated, - syllable)</span>
+        <input type="text" id="shortcutsInput" placeholder="e.g. k - a t">
+      </div>
+      <div class="section-toolbar" style="align-self:flex-end;">
+        <button type="button" id="addWordBtn">Add Word</button>
+      </div>
+    </div>
+    <div id="liveIpaBar" class="fixed-bar">Live IPA: (none)</div>
+    <div id="shortcutRefBar" class="shortcut-bar">
+      <span style="font-size:11px;">Shortcuts: (none — add in Phoneme Tool)</span>
+    </div>
+  </div>
+
+  <!-- Top Pagination Bar -->
+  <div id="paginationTop" class="pagination-bar"></div>
+
+  <!-- Word Entries Table -->
+  <div id="wordTableWrap" class="table-wrap">
+    <table>
+      <colgroup>
+        <col style="width: 6%;">
+        <col style="width: 24%;">
+        <col style="width: 70%;">
+      </colgroup>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Word / Variants</th>
+          <th>Pronunciations (Label, Shortcuts, IPA &amp; Controls)</th>
+        </tr>
+      </thead>
+      <tbody id="wordTableBody">
+        <tr><td colspan="3" class="empty-cell">No words added.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Bottom Pagination Bar -->
+  <div id="paginationBottom" class="pagination-bar"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var STORAGE_KEY = 'word_phoneme_dict_v1';
+      var LEGACY_STORAGE_KEY = 'word_audio_dataset_tool_v2';
+      var PAGE_SIZE = 15;
+
+      // State
+      var entries = [];
+      var phonemes = [];
+      var currentPage = 1;
+      var lastFocusedShortcutsEl = null;
+
+      // Edit state
+      var editingWordId = null;
+      var editingPronKey = null; // entryId + '::' + pronId
+      var editingPhonemeId = null;
+
+      // DOM refs
+      var togglePhonemeBtn = document.getElementById('togglePhonemeBtn');
+      var phonemePanel = document.getElementById('phonemePanel');
+      var clearAllBtn = document.getElementById('clearAllBtn');
+      var messageStat = document.getElementById('messageStat');
+      var totalWordsStat = document.getElementById('totalWordsStat');
+      var totalPronsStat = document.getElementById('totalPronsStat');
+
+      var exportJsonBtn = document.getElementById('exportJsonBtn');
+      var importJsonBtn = document.getElementById('importJsonBtn');
+      var importCsvBtn = document.getElementById('importCsvBtn');
+      var exportWordlistBtn = document.getElementById('exportWordlistBtn');
+      var exportPhoneticsCsvBtn = document.getElementById('exportPhoneticsCsvBtn');
+      var exportPhoneticsTxtBtn = document.getElementById('exportPhoneticsTxtBtn');
+
+      var importJsonInput = document.getElementById('importJsonInput');
+      var importCsvInput = document.getElementById('importCsvInput');
+
+      var phShortcutInput = document.getElementById('phShortcutInput');
+      var phIpaInput = document.getElementById('phIpaInput');
+      var phExampleInput = document.getElementById('phExampleInput');
+      var addPhonemeBtn = document.getElementById('addPhonemeBtn');
+      var exportPhonemesJsonBtn = document.getElementById('exportPhonemesJsonBtn');
+      var exportPhonemesCsvBtn = document.getElementById('exportPhonemesCsvBtn');
+      var importPhonemesBtn = document.getElementById('importPhonemesBtn');
+      var importPhonemesInput = document.getElementById('importPhonemesInput');
+      var clearPhonemesBtn = document.getElementById('clearPhonemesBtn');
+      var phonemeTableWrap = document.getElementById('phonemeTableWrap');
+      var phonemeTableBody = document.getElementById('phonemeTableBody');
+
+      var wordInput = document.getElementById('wordInput');
+      var pronLabelInput = document.getElementById('pronLabelInput');
+      var shortcutsInput = document.getElementById('shortcutsInput');
+      var addWordBtn = document.getElementById('addWordBtn');
+      var liveIpaBar = document.getElementById('liveIpaBar');
+      var shortcutRefBar = document.getElementById('shortcutRefBar');
+
+      var paginationTop = document.getElementById('paginationTop');
+      var paginationBottom = document.getElementById('paginationBottom');
+      var wordTableWrap = document.getElementById('wordTableWrap');
+      var wordTableBody = document.getElementById('wordTableBody');
+
+      function uid(prefix) {
+        return (prefix || 'id') + '_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 8);
+      }
+
+      function errText(err) {
+        if (!err) return 'Error';
+        var n = err.name || 'Error';
+        var m = err.message || '';
+        return m ? (n + ': ' + m) : n;
+      }
+
+      function setMessage(msg) {
+        try {
+          messageStat.textContent = String(msg || '');
+        } catch (e) {}
+      }
+
+      function escHtml(str) {
+        return String(str == null ? '' : str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function parseWordVariants(raw) {
+        var parts = String(raw || '').split('|').map(function (s) {
+          return s.trim();
+        }).filter(function (s) {
+          return s.length > 0;
+        });
+        if (parts.length === 0) {
+          return { primary: '', variants: [], raw: '' };
+        }
+        return {
+          primary: parts[0],
+          variants: parts.slice(1),
+          raw: parts.join('|')
+        };
+      }
+
+      // Space-separated shortcut parser supporting '-' as syllable separator
+      function parseShortcutSequence(raw) {
+        var s = String(raw || '').trim();
+        if (!s) return '';
+        var map = {};
+        for (var i = 0; i < phonemes.length; i++) {
+          var p = phonemes[i];
+          if (p.shortcut) map[p.shortcut] = p.ipa || p.shortcut;
+        }
+        var tokens = s.split(/\s+/);
+        var out = [];
+        for (var j = 0; j < tokens.length; j++) {
+          var tok = tokens[j];
+          if (tok === '-') {
+            out.push('.');
+          } else if (Object.prototype.hasOwnProperty.call(map, tok)) {
+            out.push(map[tok]);
+          } else {
+            out.push(tok);
+          }
+        }
+        return out.join('').replace(/\s*\.\s*/g, '.');
+      }
+
+      function updateLiveIpaBar() {
+        try {
+          var raw = shortcutsInput.value.trim();
+          var ipa = parseShortcutSequence(raw);
+          liveIpaBar.textContent = ipa ? ('Live IPA: /' + ipa + '/') : 'Live IPA: (none)';
+        } catch (e) {}
+      }
+
+      function getEntry(entryId) {
+        for (var i = 0; i < entries.length; i++) {
+          if (entries[i].id === entryId) return entries[i];
+        }
+        return null;
+      }
+
+      function getPron(entry, pronId) {
+        if (!entry || !entry.pronunciations) return null;
+        for (var i = 0; i < entry.pronunciations.length; i++) {
+          if (entry.pronunciations[i].id === pronId) return entry.pronunciations[i];
+        }
+        return null;
+      }
+
+      function csvCell(val) {
+        var s = String(val == null ? '' : val);
+        if (s.indexOf('"') !== -1 || s.indexOf(',') !== -1 || s.indexOf('\n') !== -1 || s.indexOf('\r') !== -1) {
+          return '"' + s.replace(/"/g, '""') + '"';
+        }
+        return s;
+      }
+
+      function parseCsvLines(text) {
+        var rows = [];
+        var cur = '';
+        var row = [];
+        var inQuote = false;
+        for (var i = 0; i < text.length; i++) {
+          var ch = text[i];
+          var next = text[i + 1];
+          if (inQuote) {
+            if (ch === '"' && next === '"') {
+              cur += '"';
+              i++;
+            } else if (ch === '"') {
+              inQuote = false;
+            } else {
+              cur += ch;
+            }
+          } else {
+            if (ch === '"') {
+              inQuote = true;
+            } else if (ch === ',') {
+              row.push(cur);
+              cur = '';
+            } else if (ch === '\r' && next === '\n') {
+              row.push(cur);
+              rows.push(row);
+              row = [];
+              cur = '';
+              i++;
+            } else if (ch === '\n' || ch === '\r') {
+              row.push(cur);
+              rows.push(row);
+              row = [];
+              cur = '';
+            } else {
+              cur += ch;
+            }
+          }
+        }
+        if (cur.length > 0 || row.length > 0) {
+          row.push(cur);
+          rows.push(row);
+        }
+        return rows.filter(function (r) {
+          return r.some(function (c) { return c.trim().length > 0; });
+        });
+      }
+
+      function triggerDownload(blob, filename) {
+        try {
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(function () {
+            try { URL.revokeObjectURL(url); } catch (e) {}
+          }, 1500);
+        } catch (err) {
+          setMessage('Download error: ' + errText(err));
+        }
+      }
+
+      // Persistence (strips any legacy audio fields)
+      function saveToStorage() {
+        try {
+          var serialEntries = entries.map(function (e) {
+            return {
+              id: e.id,
+              word: e.word,
+              pronunciations: e.pronunciations.map(function (p) {
+                return {
+                  id: p.id,
+                  label: p.label || '',
+                  shortcuts: p.shortcuts || '',
+                  ipa: p.ipa || ''
+                };
+              })
+            };
+          });
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify({
+            version: 1,
+            phonemes: phonemes,
+            entries: serialEntries
+          }));
+        } catch (err) {
+          setMessage('Save error: ' + errText(err));
+        }
+      }
+
+      function normalizeImportedEntry(raw) {
+        if (!raw) return null;
+        var word = String(raw.word || '').trim();
+        if (!word) return null;
+        var id = raw.id ? String(raw.id) : uid('w');
+        var prons = [];
+        if (Array.isArray(raw.pronunciations) && raw.pronunciations.length > 0) {
+          for (var i = 0; i < raw.pronunciations.length; i++) {
+            var rp = raw.pronunciations[i] || {};
+            var sc = String(rp.shortcuts || '');
+            var resolved = rp.ipa ? String(rp.ipa) : parseShortcutSequence(sc);
+            prons.push({
+              id: rp.id ? String(rp.id) : uid('p'),
+              label: String(rp.label || ''),
+              shortcuts: sc,
+              ipa: resolved
+            });
+          }
+        } else {
+          var scOld = String(raw.shortcuts || raw.phonetics || '');
+          var ipaOld = raw.ipa ? String(raw.ipa) : parseShortcutSequence(scOld);
+          prons.push({
+            id: uid('p'),
+            label: String(raw.label || ''),
+            shortcuts: scOld,
+            ipa: ipaOld
+          });
+        }
+        return { id: id, word: word, pronunciations: prons };
+      }
+
+      function loadFromStorage() {
+        try {
+          var raw = window.localStorage.getItem(STORAGE_KEY);
+          if (!raw) {
+            raw = window.localStorage.getItem(LEGACY_STORAGE_KEY);
+          }
+          if (!raw) return;
+          var parsed = JSON.parse(raw);
+          if (parsed && Array.isArray(parsed.phonemes)) {
+            phonemes = parsed.phonemes.map(function (p) {
+              return {
+                id: p.id ? String(p.id) : uid('ph'),
+                shortcut: String(p.shortcut || '').trim(),
+                ipa: String(p.ipa || '').trim(),
+                example: String(p.example || '').trim()
+              };
+            }).filter(function (p) { return p.shortcut.length > 0; });
+          }
+          if (parsed && Array.isArray(parsed.entries)) {
+            entries = parsed.entries.map(normalizeImportedEntry).filter(Boolean);
+          }
+        } catch (err) {
+          setMessage('Load error: ' + errText(err));
+        }
+      }
+
+      // Rendering: Shortcut Chips & Phoneme Table
+      function renderShortcutChips() {
+        var sx = window.scrollX;
+        var sy = window.scrollY;
+        if (phonemes.length === 0) {
+          shortcutRefBar.innerHTML = '<span style="font-size:11px;">Shortcuts: (none — add in Phoneme Tool)</span>';
+          window.scrollTo(sx, sy);
+          return;
+        }
+        var html = '';
+        for (var i = 0; i < phonemes.length; i++) {
+          var p = phonemes[i];
+          html += '<button type="button" class="shortcut-chip" data-sc="' + escHtml(p.shortcut) + '">' +
+            '[' + escHtml(p.shortcut) + '] ' + escHtml(p.ipa || '') +
+            (p.example ? ' (' + escHtml(p.example) + ')' : '') +
+            '</button>';
+        }
+        shortcutRefBar.innerHTML = html;
+        window.scrollTo(sx, sy);
+      }
+
+      function renderPhonemes() {
+        var sx = window.scrollX;
+        var sy = window.scrollY;
+        var wrapScrollTop = phonemeTableWrap.scrollTop;
+        if (phonemes.length === 0) {
+          phonemeTableBody.innerHTML = '<tr><td colspan="4" class="empty-cell">No phonemes added.</td></tr>';
+        } else {
+          var html = '';
+          for (var i = 0; i < phonemes.length; i++) {
+            var p = phonemes[i];
+            if (editingPhonemeId === p.id) {
+              html += '<tr>' +
+                '<td><input type="text" id="ep_sc_' + escHtml(p.id) + '" value="' + escHtml(p.shortcut) + '"></td>' +
+                '<td><input type="text" id="ep_ipa_' + escHtml(p.id) + '" value="' + escHtml(p.ipa) + '"></td>' +
+                '<td><input type="text" id="ep_ex_' + escHtml(p.id) + '" value="' + escHtml(p.example) + '"></td>' +
+                '<td>' +
+                  '<button type="button" data-ph-act="save" data-ph-id="' + escHtml(p.id) + '">Save</button> ' +
+                  '<button type="button" data-ph-act="cancel" data-ph-id="' + escHtml(p.id) + '">Cancel</button>' +
+                '</td>' +
+              '</tr>';
+            } else {
+              html += '<tr>' +
+                '<td><b>' + escHtml(p.shortcut) + '</b></td>' +
+                '<td>' + escHtml(p.ipa) + '</td>' +
+                '<td>' + escHtml(p.example) + '</td>' +
+                '<td>' +
+                  '<button type="button" data-ph-act="edit" data-ph-id="' + escHtml(p.id) + '">Edit</button> ' +
+                  '<button type="button" data-ph-act="del" data-ph-id="' + escHtml(p.id) + '">Delete</button>' +
+                '</td>' +
+              '</tr>';
+            }
+          }
+          phonemeTableBody.innerHTML = html;
+        }
+        phonemeTableWrap.scrollTop = wrapScrollTop;
+        renderShortcutChips();
+        updateLiveIpaBar();
+        window.scrollTo(sx, sy);
+      }
+
+      // Rendering: Pagination
+      function buildPaginationHtml(totalPages, startIdx, endIdx, total) {
+        var rangeText = total === 0
+          ? 'Showing 0 words | 15 per page'
+          : 'Showing ' + (startIdx + 1) + '–' + endIdx + ' of ' + total + ' words | 15 per page';
+
+        var controls = '<div class="pagination-controls">';
+        controls += '<button type="button" data-page="' + (currentPage - 1) + '"' + (currentPage <= 1 ? ' disabled' : '') + '>Prev</button>';
+
+        for (var p = 1; p <= totalPages; p++) {
+          controls += '<button type="button" data-page="' + p + '"' + (p === currentPage ? ' class="btn-active"' : '') + '>' + p + '</button>';
+        }
+
+        controls += '<button type="button" data-page="' + (currentPage + 1) + '"' + (currentPage >= totalPages ? ' disabled' : '') + '>Next</button>';
+
+        controls += '<select data-page-select="1">';
+        for (var s = 1; s <= totalPages; s++) {
+          var sStart = total === 0 ? 0 : (s - 1) * PAGE_SIZE + 1;
+          var sEnd = Math.min(s * PAGE_SIZE, total);
+          controls += '<option value="' + s + '"' + (s === currentPage ? ' selected' : '') + '>Page ' + s + ' (' + sStart + '–' + sEnd + ')</option>';
+        }
+        controls += '</select>';
+        controls += '</div>';
+
+        return controls + '<div style="font-size:12px;font-weight:700;">' + escHtml(rangeText) + '</div>';
+      }
+
+      // Rendering: Word Entries Table
+      function renderEntries() {
+        var sx = window.scrollX;
+        var sy = window.scrollY;
+        var wrapScrollTop = wordTableWrap.scrollTop;
+        var total = entries.length;
+        var totalProns = 0;
+        for (var t = 0; t < total; t++) {
+          totalProns += entries[t].pronunciations.length;
+        }
+        totalWordsStat.textContent = total + (total === 1 ? ' word' : ' words');
+        totalPronsStat.textContent = totalProns + (totalProns === 1 ? ' pronunciation' : ' pronunciations');
+
+        var totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+        if (currentPage > totalPages) currentPage = totalPages;
+        if (currentPage < 1) currentPage = 1;
+
+        var startIdx = (currentPage - 1) * PAGE_SIZE;
+        var endIdx = Math.min(startIdx + PAGE_SIZE, total);
+
+        var pagHtml = buildPaginationHtml(totalPages, startIdx, endIdx, total);
+        paginationTop.innerHTML = pagHtml;
+        paginationBottom.innerHTML = pagHtml;
+
+        if (total === 0) {
+          wordTableBody.innerHTML = '<tr><td colspan="3" class="empty-cell">No words added.</td></tr>';
+          wordTableWrap.scrollTop = wrapScrollTop;
+          window.scrollTo(sx, sy);
+          return;
+        }
+
+        var html = '';
+        for (var i = startIdx; i < endIdx; i++) {
+          var e = entries[i];
+          var wv = parseWordVariants(e.word);
+
+          var wordCell = '';
+          if (editingWordId === e.id) {
+            wordCell = '<div class="inline-edit-wrap">' +
+              '<input type="text" id="ew_' + escHtml(e.id) + '" value="' + escHtml(e.word) + '">' +
+              '<div>' +
+                '<button type="button" data-w-act="save" data-w-id="' + escHtml(e.id) + '">Save</button> ' +
+                '<button type="button" data-w-act="cancel" data-w-id="' + escHtml(e.id) + '">Cancel</button>' +
+              '</div>' +
+            '</div>';
+          } else {
+            wordCell = '<div class="word-primary">' + escHtml(wv.primary) + '</div>';
+            if (wv.variants.length > 0) {
+              wordCell += '<div class="word-variants">var: ' + escHtml(wv.variants.join(', ')) + '</div>';
+            }
+            wordCell += '<div style="margin-top:6px;display:flex;flex-wrap:wrap;gap:4px;">' +
+              '<button type="button" data-w-act="addpron" data-w-id="' + escHtml(e.id) + '">+ Pron</button>' +
+              '<button type="button" data-w-act="edit" data-w-id="' + escHtml(e.id) + '">Edit</button>' +
+              '<button type="button" data-w-act="del" data-w-id="' + escHtml(e.id) + '">Delete</button>' +
+            '</div>';
+          }
+
+          var pronsHtml = '';
+          for (var j = 0; j < e.pronunciations.length; j++) {
+            var p = e.pronunciations[j];
+            var pKey = e.id + '::' + p.id;
+
+            if (editingPronKey === pKey) {
+              pronsHtml += '<div class="pron-item">' +
+                '<div class="pron-edit-grid">' +
+                  '<input type="text" id="prl_' + escHtml(p.id) + '" value="' + escHtml(p.label) + '" placeholder="Label">' +
+                  '<input type="text" id="prs_' + escHtml(p.id) + '" class="inline-sc-input" data-pron-id="' + escHtml(p.id) + '" value="' + escHtml(p.shortcuts) + '" placeholder="Shortcuts">' +
+                '</div>' +
+                '<div id="pri_' + escHtml(p.id) + '" class="live-inline-ipa">IPA: ' + (p.ipa ? '/' + escHtml(p.ipa) + '/' : '(none)') + '</div>' +
+                '<div class="pron-actions" style="margin-top:4px;">' +
+                  '<button type="button" data-p-act="save" data-w-id="' + escHtml(e.id) + '" data-p-id="' + escHtml(p.id) + '">Save</button>' +
+                  '<button type="button" data-p-act="cancel" data-w-id="' + escHtml(e.id) + '" data-p-id="' + escHtml(p.id) + '">Cancel</button>' +
+                '</div>' +
+              '</div>';
+            } else {
+              var resolvedIpa = p.ipa || parseShortcutSequence(p.shortcuts);
+              pronsHtml += '<div class="pron-item">' +
+                '<div class="pron-meta">' +
+                  (p.label ? '<span class="tag-box">' + escHtml(p.label) + '</span>' : '<span class="tag-box">#' + (j + 1) + '</span>') +
+                  '<span><b>Shortcuts:</b> ' + (p.shortcuts ? escHtml(p.shortcuts) : '(none)') + '</span>' +
+                  '<span><b>IPA:</b> ' + (resolvedIpa ? '/' + escHtml(resolvedIpa) + '/' : '(none)') + '</span>' +
+                '</div>' +
+                '<div class="pron-actions">' +
+                  '<button type="button" data-p-act="edit" data-w-id="' + escHtml(e.id) + '" data-p-id="' + escHtml(p.id) + '">Edit</button>' +
+                  '<button type="button" data-p-act="del" data-w-id="' + escHtml(e.id) + '" data-p-id="' + escHtml(p.id) + '">Delete</button>' +
+                '</div>' +
+              '</div>';
+            }
+          }
+
+          html += '<tr>' +
+            '<td>' + (i + 1) + '</td>' +
+            '<td>' + wordCell + '</td>' +
+            '<td>' + pronsHtml + '</td>' +
+          '</tr>';
+        }
+
+        wordTableBody.innerHTML = html;
+        wordTableWrap.scrollTop = wrapScrollTop;
+        window.scrollTo(sx, sy);
+      }
+
+      // Export builders
+      function buildWordlistTxt() {
+        var lines = [];
+        for (var i = 0; i < entries.length; i++) {
+          lines.push(entries[i].word);
+        }
+        return lines.join('\n');
+      }
+
+      function buildPhoneticsCsv() {
+        var lines = ['Word,Label,Shortcuts,IPA'];
+        for (var i = 0; i < entries.length; i++) {
+          var e = entries[i];
+          for (var j = 0; j < e.pronunciations.length; j++) {
+            var p = e.pronunciations[j];
+            var ipa = p.ipa || parseShortcutSequence(p.shortcuts);
+            lines.push([csvCell(e.word), csvCell(p.label), csvCell(p.shortcuts), csvCell(ipa)].join(','));
+          }
+        }
+        return lines.join('\n');
+      }
+
+      function buildPhoneticsTxt() {
+        var lines = [];
+        for (var i = 0; i < entries.length; i++) {
+          var e = entries[i];
+          for (var j = 0; j < e.pronunciations.length; j++) {
+            var p = e.pronunciations[j];
+            var ipa = p.ipa || parseShortcutSequence(p.shortcuts);
+            lines.push(e.word + (p.label ? ' [' + p.label + ']' : '') + '\t' + p.shortcuts + '\t/' + ipa + '/');
+          }
+        }
+        return lines.join('\n');
+      }
+
+      function buildPhonemesCsv() {
+        var lines = ['shortcut,ipa,example'];
+        for (var i = 0; i < phonemes.length; i++) {
+          var ph = phonemes[i];
+          lines.push([csvCell(ph.shortcut), csvCell(ph.ipa), csvCell(ph.example)].join(','));
+        }
+        return lines.join('\n');
+      }
+
+      function buildFullJsonObject() {
+        return {
+          version: 1,
+          exportedAt: new Date().toISOString(),
+          phonemes: phonemes.map(function (ph) {
+            return {
+              id: ph.id,
+              shortcut: ph.shortcut,
+              ipa: ph.ipa,
+              example: ph.example
+            };
+          }),
+          entries: entries.map(function (e) {
+            return {
+              id: e.id,
+              word: e.word,
+              pronunciations: e.pronunciations.map(function (p) {
+                return {
+                  id: p.id,
+                  label: p.label || '',
+                  shortcuts: p.shortcuts || '',
+                  ipa: p.ipa || parseShortcutSequence(p.shortcuts)
+                };
+              })
+            };
+          })
+        };
+      }
+
+      // Event bindings
+      togglePhonemeBtn.addEventListener('click', function () {
+        try {
+          var isHidden = phonemePanel.classList.contains('hidden');
+          if (isHidden) {
+            phonemePanel.classList.remove('hidden');
+            togglePhonemeBtn.textContent = 'Phoneme Tool [-]';
+          } else {
+            phonemePanel.classList.add('hidden');
+            togglePhonemeBtn.textContent = 'Phoneme Tool [+]';
+          }
+        } catch (err) {
+          setMessage(errText(err));
+        }
+      });
+
+      clearAllBtn.addEventListener('click', function () {
+        try {
+          entries = [];
+          phonemes = [];
+          editingWordId = null;
+          editingPronKey = null;
+          editingPhonemeId = null;
+          currentPage = 1;
+          try {
+            window.localStorage.removeItem(STORAGE_KEY);
+            window.localStorage.removeItem(LEGACY_STORAGE_KEY);
+          } catch (e) {}
+          renderPhonemes();
+          renderEntries();
+          setMessage('Cleared all data.');
+        } catch (err) {
+          setMessage(errText(err));
+        }
+      });
+
+      shortcutsInput.addEventListener('focus', function () {
+        lastFocusedShortcutsEl = shortcutsInput;
+      });
+      shortcutsInput.addEventListener('input', updateLiveIpaBar);
+
+      addWordBtn.addEventListener('click', function () {
+        try {
+          var rawWord = wordInput.value.trim();
+          if (!rawWord) {
+            setMessage('Enter a word first.');
+            return;
+          }
+          var label = pronLabelInput.value.trim();
+          var sc = shortcutsInput.value.trim();
+          var ipa = parseShortcutSequence(sc);
+          entries.push({
+            id: uid('w'),
+            word: rawWord,
+            pronunciations: [{
+              id: uid('p'),
+              label: label,
+              shortcuts: sc,
+              ipa: ipa
+            }]
+          });
+          currentPage = Math.max(1, Math.ceil(entries.length / PAGE_SIZE));
+          wordInput.value = '';
+          pronLabelInput.value = '';
+          shortcutsInput.value = '';
+          updateLiveIpaBar();
+          saveToStorage();
+          renderEntries();
+          setMessage('Added "' + parseWordVariants(rawWord).primary + '".');
+        } catch (err) {
+          setMessage(errText(err));
+        }
+      });
+
+      shortcutRefBar.addEventListener('mousedown', function (ev) {
+        if (ev.target && ev.target.classList && ev.target.classList.contains('shortcut-chip')) {
+          ev.preventDefault();
+        }
+      });
+
+      shortcutRefBar.addEventListener('click', function (ev) {
+        try {
+          var btn = ev.target.closest ? ev.target.closest('.shortcut-chip') : null;
+          if (!btn) return;
+          var sc = btn.getAttribute('data-sc') || '';
+          var target = (lastFocusedShortcutsEl && document.body.contains(lastFocusedShortcutsEl))
+            ? lastFocusedShortcutsEl
+            : shortcutsInput;
+          var start = typeof target.selectionStart === 'number' ? target.selectionStart : target.value.length;
+          var end = typeof target.selectionEnd === 'number' ? target.selectionEnd : target.value.length;
+          var insert = sc + ' ';
+          target.value = target.value.slice(0, start) + insert + target.value.slice(end);
+          try {
+            target.focus({ preventScroll: true });
+            target.setSelectionRange(start + insert.length, start + insert.length);
+          } catch (e) {}
+          if (target === shortcutsInput) {
+            updateLiveIpaBar();
+          } else if (target.classList.contains('inline-sc-input')) {
+            var pid = target.getAttribute('data-pron-id');
+            var el = document.getElementById('pri_' + pid);
+            if (el) {
+              var resolved = parseShortcutSequence(target.value);
+              el.textContent = resolved ? ('IPA: /' + resolved + '/') : 'IPA: (none)';
+            }
+          }
+        } catch (err) {
+          setMessage(errText(err));
+        }
+      });
+
+      addPhonemeBtn.addEventListener('click', function () {
+        try {
+          var sc = phShortcutInput.value.trim();
+          var ipa = phIpaInput.value.trim();
+          var ex = phExampleInput.value.trim();
+          if (!sc) {
+            setMessage('Enter a phoneme shortcut.');
+            return;
+          }
+          phonemes.push({ id: uid('ph'), shortcut: sc, ipa: ipa || sc, example: ex });
+          phShortcutInput.value = '';
+          phIpaInput.value = '';
+          phExampleInput.value = '';
+          saveToStorage();
+          renderPhonemes();
+          renderEntries();
+          setMessage('Added phoneme [' + sc + '].');
+        } catch (err) {
+          setMessage(errText(err));
+        }
+      });
+
+      clearPhonemesBtn.addEventListener('click', function () {
+        try {
+          phonemes = [];
+          editingPhonemeId = null;
+          saveToStorage();
+          renderPhonemes();
+          setMessage('Cleared phonemes.');
+        } catch (err) {
+          setMessage(errText(err));
+        }
+      });
+
+      phonemeTableBody.addEventListener('click', function (ev) {
+        try {
+          var btn = ev.target.closest ? ev.target.closest('button[data-ph-act]') : null;
+          if (!btn) return;
+          var act = btn.getAttribute('data-ph-act');
+          var id = btn.getAttribute('data-ph-id');
+          if (act === 'edit') {
+            editingPhonemeId = id;
+            renderPhonemes();
+          } else if (act === 'cancel') {
+            editingPhonemeId = null;
+            renderPhonemes();
+          } else if (act === 'save') {
+            var scEl = document.getElementById('ep_sc_' + id);
+            var ipaEl = document.getElementById('ep_ipa_' + id);
+            var exEl = document.getElementById('ep_ex_' + id);
+            for (var i = 0; i < phonemes.length; i++) {
+              if (phonemes[i].id === id) {
+                var newSc = scEl ? scEl.value.trim() : phonemes[i].shortcut;
+                if (newSc) {
+                  phonemes[i].shortcut = newSc;
+                  phonemes[i].ipa = ipaEl ? ipaEl.value.trim() : phonemes[i].ipa;
+                  phonemes[i].example = exEl ? exEl.value.trim() : phonemes[i].example;
+                }
+                break;
+              }
+            }
+            editingPhonemeId = null;
+            saveToStorage();
+            renderPhonemes();
+            renderEntries();
+            setMessage('Saved phoneme.');
+          } else if (act === 'del') {
+            phonemes = phonemes.filter(function (p) { return p.id !== id; });
+            if (editingPhonemeId === id) editingPhonemeId = null;
+            saveToStorage();
+            renderPhonemes();
+            setMessage('Deleted phoneme.');
+          }
+        } catch (err) {
+          setMessage(errText(err));
+        }
+      });
+
+      function handlePaginationClick(ev) {
+        try {
+          var btn = ev.target.closest ? ev.target.closest('button[data-page]') : null;
+          if (!btn || btn.disabled) return;
+          var pg = parseInt(btn.getAttribute('data-page'), 10);
+          if (!isNaN(pg) && pg >= 1) {
+            currentPage = pg;
+            renderEntries();
+          }
+        } catch (err) {
+          setMessage(errText(err));
+        }
+      }
+
+      function handlePaginationChange(ev) {
+        try {
+          if (ev.target && ev.target.getAttribute('data-page-select') === '1') {
+            var pg = parseInt(ev.target.value, 10);
+            if (!isNaN(pg) && pg >= 1) {
+              currentPage = pg;
+              renderEntries();
+            }
+          }
+        } catch (err) {
+          setMessage(errText(err));
+        }
+      }
+
+      paginationTop.addEventListener('click', handlePaginationClick);
+      paginationBottom.addEventListener('click', handlePaginationClick);
+      paginationTop.addEventListener('change', handlePaginationChange);
+      paginationBottom.addEventListener('change', handlePaginationChange);
+
+      wordTableBody.addEventListener('focusin', function (ev) {
+        if (ev.target && ev.target.classList && ev.target.classList.contains('inline-sc-input')) {
+          lastFocusedShortcutsEl = ev.target;
+        }
+      });
+
+      wordTableBody.addEventListener('input', function (ev) {
+        if (ev.target && ev.target.classList && ev.target.classList.contains('inline-sc-input')) {
+          var pid = ev.target.getAttribute('data-pron-id');
+          var el = document.getElementById('pri_' + pid);
+          if (el) {
+            var resolved = parseShortcutSequence(ev.target.value);
+            el.textContent = resolved ? ('IPA: /' + resolved + '/') : 'IPA: (none)';
+          }
+        }
+      });
+
+      wordTableBody.addEventListener('click', function (ev) {
+        try {
+          var wBtn = ev.target.closest ? ev.target.closest('button[data-w-act]') : null;
+          if (wBtn) {
+            var wAct = wBtn.getAttribute('data-w-act');
+            var wId = wBtn.getAttribute('data-w-id');
+            var entry = getEntry(wId);
+            if (!entry) return;
+
+            if (wAct === 'edit') {
+              editingWordId = wId;
+              renderEntries();
+            } else if (wAct === 'cancel') {
+              editingWordId = null;
+              renderEntries();
+            } else if (wAct === 'save') {
+              var ewEl = document.getElementById('ew_' + wId);
+              var newWord = ewEl ? ewEl.value.trim() : '';
+              if (newWord) entry.word = newWord;
+              editingWordId = null;
+              saveToStorage();
+              renderEntries();
+              setMessage('Saved word.');
+            } else if (wAct === 'addpron') {
+              var npId = uid('p');
+              entry.pronunciations.push({
+                id: npId,
+                label: '',
+                shortcuts: '',
+                ipa: ''
+              });
+              editingPronKey = wId + '::' + npId;
+              saveToStorage();
+              renderEntries();
+              setMessage('Added pronunciation slot.');
+            } else if (wAct === 'del') {
+              entries = entries.filter(function (x) { return x.id !== wId; });
+              saveToStorage();
+              renderEntries();
+              setMessage('Deleted word.');
+            }
+            return;
+          }
+
+          var pBtn = ev.target.closest ? ev.target.closest('button[data-p-act]') : null;
+          if (pBtn) {
+            var pAct = pBtn.getAttribute('data-p-act');
+            var pwId = pBtn.getAttribute('data-w-id');
+            var pId = pBtn.getAttribute('data-p-id');
+            var pEntry = getEntry(pwId);
+            var pron = getPron(pEntry, pId);
+            if (!pEntry || !pron) return;
+
+            if (pAct === 'edit') {
+              editingPronKey = pwId + '::' + pId;
+              renderEntries();
+            } else if (pAct === 'cancel') {
+              editingPronKey = null;
+              renderEntries();
+            } else if (pAct === 'save') {
+              var lEl = document.getElementById('prl_' + pId);
+              var sEl = document.getElementById('prs_' + pId);
+              pron.label = lEl ? lEl.value.trim() : pron.label;
+              pron.shortcuts = sEl ? sEl.value.trim() : pron.shortcuts;
+              pron.ipa = parseShortcutSequence(pron.shortcuts);
+              editingPronKey = null;
+              saveToStorage();
+              renderEntries();
+              setMessage('Saved pronunciation.');
+            } else if (pAct === 'del') {
+              if (pEntry.pronunciations.length <= 1) {
+                pron.label = '';
+                pron.shortcuts = '';
+                pron.ipa = '';
+                setMessage('Cleared last pronunciation slot.');
+              } else {
+                pEntry.pronunciations = pEntry.pronunciations.filter(function (x) { return x.id !== pId; });
+                setMessage('Deleted pronunciation.');
+              }
+              saveToStorage();
+              renderEntries();
+            }
+          }
+        } catch (err) {
+          setMessage(errText(err));
+        }
+      });
+
+      // Exports
+      exportWordlistBtn.addEventListener('click', function () {
+        triggerDownload(new Blob([buildWordlistTxt()], { type: 'text/plain;charset=utf-8' }), 'wordlist.txt');
+        setMessage('Exported wordlist.txt');
+      });
+
+      exportPhoneticsCsvBtn.addEventListener('click', function () {
+        triggerDownload(new Blob([buildPhoneticsCsv()], { type: 'text/csv;charset=utf-8' }), 'phonetics.csv');
+        setMessage('Exported phonetics.csv');
+      });
+
+      exportPhoneticsTxtBtn.addEventListener('click', function () {
+        triggerDownload(new Blob([buildPhoneticsTxt()], { type: 'text/plain;charset=utf-8' }), 'phonetics.txt');
+        setMessage('Exported phonetics.txt');
+      });
+
+      exportPhonemesJsonBtn.addEventListener('click', function () {
+        triggerDownload(new Blob([JSON.stringify(phonemes, null, 2)], { type: 'application/json;charset=utf-8' }), 'phonemes.json');
+        setMessage('Exported phonemes.json');
+      });
+
+      exportPhonemesCsvBtn.addEventListener('click', function () {
+        triggerDownload(new Blob([buildPhonemesCsv()], { type: 'text/csv;charset=utf-8' }), 'phonemes.csv');
+        setMessage('Exported phonemes.csv');
+      });
+
+      exportJsonBtn.addEventListener('click', function () {
+        var obj = buildFullJsonObject();
+        triggerDownload(new Blob([JSON.stringify(obj, null, 2)], { type: 'application/json;charset=utf-8' }), 'word-phoneme-dictionary.json');
+        setMessage('Exported word-phoneme-dictionary.json');
+      });
+
+      // Imports
+      importJsonBtn.addEventListener('click', function () {
+        importJsonInput.value = '';
+        importJsonInput.click();
+      });
+
+      importJsonInput.addEventListener('change', function () {
+        try {
+          var file = importJsonInput.files && importJsonInput.files[0];
+          if (!file) return;
+          var reader = new FileReader();
+          reader.onload = function () {
+            try {
+              var parsed = JSON.parse(reader.result);
+              if (parsed && Array.isArray(parsed.phonemes)) {
+                phonemes = parsed.phonemes.map(function (p) {
+                  return {
+                    id: p.id ? String(p.id) : uid('ph'),
+                    shortcut: String(p.shortcut || '').trim(),
+                    ipa: String(p.ipa || '').trim(),
+                    example: String(p.example || '').trim()
+                  };
+                }).filter(function (p) { return p.shortcut.length > 0; });
+              }
+              var rawList = Array.isArray(parsed) ? parsed : (parsed && Array.isArray(parsed.entries) ? parsed.entries : []);
+              var imported = rawList.map(normalizeImportedEntry).filter(Boolean);
+              if (imported.length > 0) {
+                entries = imported;
+                currentPage = 1;
+              }
+              saveToStorage();
+              renderPhonemes();
+              renderEntries();
+              setMessage('Imported JSON (' + entries.length + ' words, ' + phonemes.length + ' phonemes).');
+            } catch (err) {
+              setMessage('Invalid JSON: ' + errText(err));
+            }
+          };
+          reader.readAsText(file);
+        } catch (err) {
+          setMessage(errText(err));
+        }
+      });
+
+      importCsvBtn.addEventListener('click', function () {
+        importCsvInput.value = '';
+        importCsvInput.click();
+      });
+
+      importCsvInput.addEventListener('change', function () {
+        try {
+          var file = importCsvInput.files && importCsvInput.files[0];
+          if (!file) return;
+          var reader = new FileReader();
+          reader.onload = function () {
+            try {
+              var rows = parseCsvLines(String(reader.result || ''));
+              if (rows.length === 0) {
+                setMessage('CSV is empty.');
+                return;
+              }
+              var start = (rows[0][0] && rows[0][0].trim().toLowerCase() === 'word') ? 1 : 0;
+              var added = 0;
+              for (var i = start; i < rows.length; i++) {
+                var r = rows[i];
+                var w = (r[0] || '').trim();
+                if (!w) continue;
+                var lbl = r.length >= 4 ? (r[1] || '').trim() : '';
+                var sc = r.length >= 4 ? (r[2] || '').trim() : (r[1] || '').trim();
+                var ipa = r.length >= 4 ? (r[3] || '').trim() : ((r[2] || '').trim() || parseShortcutSequence(sc));
+                entries.push({
+                  id: uid('w'),
+                  word: w,
+                  pronunciations: [{
+                    id: uid('p'),
+                    label: lbl,
+                    shortcuts: sc,
+                    ipa: ipa || parseShortcutSequence(sc)
+                  }]
+                });
+                added++;
+              }
+              saveToStorage();
+              renderEntries();
+              setMessage('Imported ' + added + ' rows from CSV.');
+            } catch (err) {
+              setMessage('CSV parse error: ' + errText(err));
+            }
+          };
+          reader.readAsText(file);
+        } catch (err) {
+          setMessage(errText(err));
+        }
+      });
+
+      importPhonemesBtn.addEventListener('click', function () {
+        importPhonemesInput.value = '';
+        importPhonemesInput.click();
+      });
+
+      importPhonemesInput.addEventListener('change', function () {
+        try {
+          var file = importPhonemesInput.files && importPhonemesInput.files[0];
+          if (!file) return;
+          var reader = new FileReader();
+          reader.onload = function () {
+            try {
+              var text = String(reader.result || '').trim();
+              var list = [];
+              if (text.charAt(0) === '[' || text.charAt(0) === '{') {
+                var parsed = JSON.parse(text);
+                var arr = Array.isArray(parsed) ? parsed : (Array.isArray(parsed.phonemes) ? parsed.phonemes : []);
+                for (var i = 0; i < arr.length; i++) {
+                  if (arr[i] && arr[i].shortcut) {
+                    list.push({
+                      id: uid('ph'),
+                      shortcut: String(arr[i].shortcut).trim(),
+                      ipa: String(arr[i].ipa || arr[i].shortcut).trim(),
+                      example: String(arr[i].example || '').trim()
+                    });
+                  }
+                }
+              } else {
+                var rows = parseCsvLines(text);
+                var start = (rows[0] && rows[0][0] && rows[0][0].trim().toLowerCase() === 'shortcut') ? 1 : 0;
+                for (var j = start; j < rows.length; j++) {
+                  var sc = (rows[j][0] || '').trim();
+                  if (!sc) continue;
+                  list.push({
+                    id: uid('ph'),
+                    shortcut: sc,
+                    ipa: (rows[j][1] || sc).trim(),
+                    example: (rows[j][2] || '').trim()
+                  });
+                }
+              }
+              phonemes = phonemes.concat(list);
+              saveToStorage();
+              renderPhonemes();
+              renderEntries();
+              setMessage('Imported ' + list.length + ' phonemes.');
+            } catch (err) {
+              setMessage('Phoneme import error: ' + errText(err));
+            }
+          };
+          reader.readAsText(file);
+        } catch (err) {
+          setMessage(errText(err));
+        }
+      });
+
+      // Boot
+      loadFromStorage();
+      renderPhonemes();
+      renderEntries();
+    })();
+  </script>
+</body>
+</html>
