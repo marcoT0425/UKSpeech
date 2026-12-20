@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-20T04:56:03.974Z",
+  "exportedAt": "2026-12-20T09:58:30.201Z",
   "phonemes": [
     {
       "id": "ph_mxuhrmj7_ljfo1b",
@@ -3247,6 +3247,1506 @@
           "label": "",
           "shortcuts": "1 b ay s i s",
           "ipa": "ˈbeɪsɪs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdleyk_bdfmm6",
+      "word": "basket",
+      "pronunciations": [
+        {
+          "id": "p_mxvdleyk_cv0o4y",
+          "label": "",
+          "shortcuts": "b aa s k @ t",
+          "ipa": "bɑːskət"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdlsg1_widswc",
+      "word": "basketball",
+      "pronunciations": [
+        {
+          "id": "p_mxvdlsg1_5s30pb",
+          "label": "",
+          "shortcuts": "b aa s k @ t - b aw l",
+          "ipa": "bɑːskət.bɔːl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdm5zz_ofobgb",
+      "word": "bathroom",
+      "pronunciations": [
+        {
+          "id": "p_mxvdm5zz_h1lv8y",
+          "label": "",
+          "shortcuts": "1 b aa th - r oo m",
+          "ipa": "ˈbɑːθ.ɹuːm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdmd0b_twl4sr",
+      "word": "battery",
+      "pronunciations": [
+        {
+          "id": "p_mxvdmd0b_pyrdce",
+          "label": "",
+          "shortcuts": "1 b a t @ r ee",
+          "ipa": "ˈbætəɹiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdmmn2_jfwsvb",
+      "word": "battle",
+      "pronunciations": [
+        {
+          "id": "p_mxvdmmn2_yznhul",
+          "label": "",
+          "shortcuts": "1 b a t @ l",
+          "ipa": "ˈbætəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdnqp7_lluut4",
+      "word": "be",
+      "pronunciations": [
+        {
+          "id": "p_mxvdnqp7_j0bung",
+          "label": "",
+          "shortcuts": "b ee",
+          "ipa": "biː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdp0iq_u98qic",
+      "word": "beach",
+      "pronunciations": [
+        {
+          "id": "p_mxvdp0iq_0a0ofv",
+          "label": "",
+          "shortcuts": "b ee ch",
+          "ipa": "biːtʃ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdp6s6_tybcpy",
+      "word": "bean",
+      "pronunciations": [
+        {
+          "id": "p_mxvdp6s6_sxwnbx",
+          "label": "",
+          "shortcuts": "b ee n",
+          "ipa": "biːn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdpj2b_r18wrr",
+      "word": "bear",
+      "pronunciations": [
+        {
+          "id": "p_mxvdpj2b_pr2wv6",
+          "label": "",
+          "shortcuts": "b a@",
+          "ipa": "bɛə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdquoo_spiwir",
+      "word": "beat",
+      "pronunciations": [
+        {
+          "id": "p_mxvdquoo_yapw8l",
+          "label": "",
+          "shortcuts": "b ee t",
+          "ipa": "biːt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdr3c8_37tzkj",
+      "word": "beautiful",
+      "pronunciations": [
+        {
+          "id": "p_mxvdr3c8_6jvkve",
+          "label": "",
+          "shortcuts": "1 b y oo t i f @ l",
+          "ipa": "ˈbjuːtɪfəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdrjc6_fdslpk",
+      "word": "beauty",
+      "pronunciations": [
+        {
+          "id": "p_mxvdrjc6_p6d464",
+          "label": "",
+          "shortcuts": "1 b y oo t ee",
+          "ipa": "ˈbjuːtiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdrrzq_bmd3gs",
+      "word": "because",
+      "pronunciations": [
+        {
+          "id": "p_mxvdrrzq_6ka6p8",
+          "label": "",
+          "shortcuts": "b @ 1 k uh z",
+          "ipa": "bəˈkʌz"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdrvv2_2g9azp",
+      "word": "because",
+      "pronunciations": [
+        {
+          "id": "p_mxvdrvv2_9k0kyx",
+          "label": "",
+          "shortcuts": "b @ 1 k o z",
+          "ipa": "bəˈkɒz"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdu6v2_8wcs0n",
+      "word": "become",
+      "pronunciations": [
+        {
+          "id": "p_mxvdu6v2_f7zlgl",
+          "label": "",
+          "shortcuts": "b @ 1 k uh m",
+          "ipa": "bəˈkʌm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdubk0_bl0b22",
+      "word": "bed",
+      "pronunciations": [
+        {
+          "id": "p_mxvdubk0_ncvqus",
+          "label": "",
+          "shortcuts": "b e d",
+          "ipa": "bɛd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdujil_uri0yy",
+      "word": "bedroom",
+      "pronunciations": [
+        {
+          "id": "p_mxvdujil_s2vaso",
+          "label": "",
+          "shortcuts": "1 b e d - r oo m",
+          "ipa": "ˈbɛd.ɹuːm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvduqbi_ph7e8j",
+      "word": "beer",
+      "pronunciations": [
+        {
+          "id": "p_mxvduqbi_ycrhgb",
+          "label": "",
+          "shortcuts": "b e@",
+          "ipa": "bɪə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdv0o7_ivbabs",
+      "word": "before",
+      "pronunciations": [
+        {
+          "id": "p_mxvdv0o7_8owznw",
+          "label": "",
+          "shortcuts": "b @ 1 f aw",
+          "ipa": "bəˈfɔː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdvglb_fsjrhk",
+      "word": "begin",
+      "pronunciations": [
+        {
+          "id": "p_mxvdvglb_zsio5a",
+          "label": "",
+          "shortcuts": "b @ 1 g i n",
+          "ipa": "bəˈɡɪn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdvqur_foala5",
+      "word": "begining",
+      "pronunciations": [
+        {
+          "id": "p_mxvdvqur_uqgobc",
+          "label": "",
+          "shortcuts": "b @ 1 g i n i ng",
+          "ipa": "bəˈɡɪnɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdwrip_8iejs9",
+      "word": "behaviour|behavior",
+      "pronunciations": [
+        {
+          "id": "p_mxvdwrip_1u44w7",
+          "label": "",
+          "shortcuts": "b @ 1 h ay v y @",
+          "ipa": "bəˈheɪvjə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdx0ht_a19pvu",
+      "word": "behind",
+      "pronunciations": [
+        {
+          "id": "p_mxvdx0ht_gvds1q",
+          "label": "",
+          "shortcuts": "b @ 1 h ie n d",
+          "ipa": "bəˈhaɪnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdx4zi_3h9vmv",
+      "word": "being",
+      "pronunciations": [
+        {
+          "id": "p_mxvdx4zi_pmv5n2",
+          "label": "",
+          "shortcuts": "1 b ee - i ng",
+          "ipa": "ˈbiː.ɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdxs03_yloqgj",
+      "word": "belief",
+      "pronunciations": [
+        {
+          "id": "p_mxvdxs03_xr9sdf",
+          "label": "",
+          "shortcuts": "b @ 1 l ee f",
+          "ipa": "bəˈliːf"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvf0lj0_ylonl6",
+      "word": "believe",
+      "pronunciations": [
+        {
+          "id": "p_mxvf0lj0_w9sb9k",
+          "label": "",
+          "shortcuts": "b @ 1 l ee v",
+          "ipa": "bəˈliːv"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvf0r67_8k1bvo",
+      "word": "bell",
+      "pronunciations": [
+        {
+          "id": "p_mxvf0r67_la59kd",
+          "label": "",
+          "shortcuts": "b e l",
+          "ipa": "bɛl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvf0xox_ac7jfk",
+      "word": "belong",
+      "pronunciations": [
+        {
+          "id": "p_mxvf0xox_1cx708",
+          "label": "",
+          "shortcuts": "b @ 1 l o ng",
+          "ipa": "bəˈlɒŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvf2h8x_2gpqxa",
+      "word": "below",
+      "pronunciations": [
+        {
+          "id": "p_mxvf2h8x_fvvzru",
+          "label": "",
+          "shortcuts": "b @ 1 l oh",
+          "ipa": "bəˈləʊ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvniplj_1javzp",
+      "word": "belt",
+      "pronunciations": [
+        {
+          "id": "p_mxvniplj_qk5uen",
+          "label": "",
+          "shortcuts": "b e l t",
+          "ipa": "bɛlt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvniv8a_ck3ybp",
+      "word": "bench",
+      "pronunciations": [
+        {
+          "id": "p_mxvniv8b_9w11a7",
+          "label": "",
+          "shortcuts": "b e n ch",
+          "ipa": "bɛntʃ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnj1nr_8f8zxw",
+      "word": "bend",
+      "pronunciations": [
+        {
+          "id": "p_mxvnj1ns_3iglre",
+          "label": "",
+          "shortcuts": "b e n d",
+          "ipa": "bɛnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnjm7l_8dofxl",
+      "word": "beneath",
+      "pronunciations": [
+        {
+          "id": "p_mxvnjm7l_jza16q",
+          "label": "",
+          "shortcuts": "b @ 1 n ee th",
+          "ipa": "bəˈniːθ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnjv0p_do60pv",
+      "word": "benefit",
+      "pronunciations": [
+        {
+          "id": "p_mxvnjv0p_ua82py",
+          "label": "",
+          "shortcuts": "1 b e n @ f i t",
+          "ipa": "ˈbɛnəfɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnk1am_y6gyf7",
+      "word": "beside",
+      "pronunciations": [
+        {
+          "id": "p_mxvnk1am_nni2xe",
+          "label": "",
+          "shortcuts": "b @ 1 s ie d",
+          "ipa": "bəˈsaɪd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnk4en_q4fqaq",
+      "word": "besides",
+      "pronunciations": [
+        {
+          "id": "p_mxvnk4en_v2218q",
+          "label": "",
+          "shortcuts": "b @ 1 s ie d z",
+          "ipa": "bəˈsaɪdz"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnkayc_gbfw9a",
+      "word": "best",
+      "pronunciations": [
+        {
+          "id": "p_mxvnkayc_um3pfd",
+          "label": "",
+          "shortcuts": "b e s t",
+          "ipa": "bɛst"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnke0y_r82k9d",
+      "word": "bet",
+      "pronunciations": [
+        {
+          "id": "p_mxvnke0y_5pxq56",
+          "label": "",
+          "shortcuts": "b e t",
+          "ipa": "bɛt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnkla2_3cx4yw",
+      "word": "better",
+      "pronunciations": [
+        {
+          "id": "p_mxvnkla2_iqtark",
+          "label": "",
+          "shortcuts": "1 b e t @",
+          "ipa": "ˈbɛtə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnl3dg_ecp552",
+      "word": "between",
+      "pronunciations": [
+        {
+          "id": "p_mxvnl3dg_8nuyg9",
+          "label": "",
+          "shortcuts": "b @ 1 t w ee n",
+          "ipa": "bəˈtwiːn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnm19c_06rw45",
+      "word": "beyond",
+      "pronunciations": [
+        {
+          "id": "p_mxvnm19c_rz8a4z",
+          "label": "",
+          "shortcuts": "b @ 1 y o n d",
+          "ipa": "bəˈjɒnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnm836_7j6yul",
+      "word": "Bible",
+      "pronunciations": [
+        {
+          "id": "p_mxvnm836_58vuti",
+          "label": "",
+          "shortcuts": "1 b ie b @ l",
+          "ipa": "ˈbaɪbəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnmbk6_q1b7a7",
+      "word": "big",
+      "pronunciations": [
+        {
+          "id": "p_mxvnmbk6_i0huf3",
+          "label": "",
+          "shortcuts": "b i g",
+          "ipa": "bɪɡ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnmhan_tz1agd",
+      "word": "bike",
+      "pronunciations": [
+        {
+          "id": "p_mxvnmhan_qbtdy8",
+          "label": "",
+          "shortcuts": "b ie k",
+          "ipa": "baɪk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnmls9_0j1pgw",
+      "word": "bill",
+      "pronunciations": [
+        {
+          "id": "p_mxvnmls9_sf41lx",
+          "label": "",
+          "shortcuts": "b i l",
+          "ipa": "bɪl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnmw9z_o0ddxj",
+      "word": "billion",
+      "pronunciations": [
+        {
+          "id": "p_mxvnmw9z_8kiqq6",
+          "label": "",
+          "shortcuts": "1 b i l y @ n",
+          "ipa": "ˈbɪljən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnn6qe_ud2q96",
+      "word": "bind",
+      "pronunciations": [
+        {
+          "id": "p_mxvnn6qe_edxc46",
+          "label": "",
+          "shortcuts": "b ie n d",
+          "ipa": "baɪnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnnvzn_xji82r",
+      "word": "biological",
+      "pronunciations": [
+        {
+          "id": "p_mxvnnvzn_rxyh72",
+          "label": "",
+          "shortcuts": "2 b ie - @ 1 l o j i k @ l",
+          "ipa": "ˌbaɪ.əˈlɒdʒɪkəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvno0le_8orbbk",
+      "word": "bird",
+      "pronunciations": [
+        {
+          "id": "p_mxvno0le_627idb",
+          "label": "",
+          "shortcuts": "b ur d",
+          "ipa": "bɜːd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvno6cs_oljv3j",
+      "word": "birth",
+      "pronunciations": [
+        {
+          "id": "p_mxvno6cs_uaziy0",
+          "label": "",
+          "shortcuts": "b ur th",
+          "ipa": "bɜːθ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnoe0p_gzdj7m",
+      "word": "birthday",
+      "pronunciations": [
+        {
+          "id": "p_mxvnoe0p_h2ljzp",
+          "label": "",
+          "shortcuts": "1 b ur th d ay",
+          "ipa": "ˈbɜːθdeɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnohyd_79ch17",
+      "word": "bit",
+      "pronunciations": [
+        {
+          "id": "p_mxvnohyd_k15rsb",
+          "label": "",
+          "shortcuts": "b i t",
+          "ipa": "bɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnolon_el7fue",
+      "word": "bite",
+      "pronunciations": [
+        {
+          "id": "p_mxvnolon_jzjs8w",
+          "label": "",
+          "shortcuts": "b ie t",
+          "ipa": "baɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnoqdm_cm96ft",
+      "word": "black",
+      "pronunciations": [
+        {
+          "id": "p_mxvnoqdm_3nlwsp",
+          "label": "",
+          "shortcuts": "b l a k",
+          "ipa": "blæk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnouuq_gn2r9h",
+      "word": "blade",
+      "pronunciations": [
+        {
+          "id": "p_mxvnouuq_936oig",
+          "label": "",
+          "shortcuts": "b l ay d",
+          "ipa": "bleɪd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnp00d_wjg0z6",
+      "word": "blame",
+      "pronunciations": [
+        {
+          "id": "p_mxvnp00d_xlc3j0",
+          "label": "",
+          "shortcuts": "b l ay m",
+          "ipa": "bleɪm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnqi42_6utzvd",
+      "word": "blanket",
+      "pronunciations": [
+        {
+          "id": "p_mxvnqi42_71j9as",
+          "label": "",
+          "shortcuts": "1 b l a ng k @ t",
+          "ipa": "ˈblæŋkət"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnqmwr_q25m9w",
+      "word": "blind",
+      "pronunciations": [
+        {
+          "id": "p_mxvnqmwr_0rpxf8",
+          "label": "",
+          "shortcuts": "b l ie n d",
+          "ipa": "blaɪnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnqsys_hgw9rv",
+      "word": "block",
+      "pronunciations": [
+        {
+          "id": "p_mxvnqsys_y6dwfx",
+          "label": "",
+          "shortcuts": "b l o k",
+          "ipa": "blɒk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnr0t7_2dkldq",
+      "word": "blood",
+      "pronunciations": [
+        {
+          "id": "p_mxvnr0t7_ugsbtq",
+          "label": "",
+          "shortcuts": "b l uh d",
+          "ipa": "blʌd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnr4ij_ac2hum",
+      "word": "blow",
+      "pronunciations": [
+        {
+          "id": "p_mxvnr4ij_bzfjzb",
+          "label": "",
+          "shortcuts": "b l oh",
+          "ipa": "bləʊ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnr86g_zd4to6",
+      "word": "blue",
+      "pronunciations": [
+        {
+          "id": "p_mxvnr86g_0k77x6",
+          "label": "",
+          "shortcuts": "b l oo",
+          "ipa": "bluː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnrbjr_l6zrho",
+      "word": "board",
+      "pronunciations": [
+        {
+          "id": "p_mxvnrbjr_hcbrqo",
+          "label": "",
+          "shortcuts": "b aw d",
+          "ipa": "bɔːd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnrfen_whuj03",
+      "word": "boat",
+      "pronunciations": [
+        {
+          "id": "p_mxvnrfen_n7ehur",
+          "label": "",
+          "shortcuts": "b oh t",
+          "ipa": "bəʊt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnrj77_inqeak",
+      "word": "body",
+      "pronunciations": [
+        {
+          "id": "p_mxvnrj77_hhoa71",
+          "label": "",
+          "shortcuts": "1 b o d ee",
+          "ipa": "ˈbɒdiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnrust_ylto82",
+      "word": "bomb",
+      "pronunciations": [
+        {
+          "id": "p_mxvnrust_e2dwua",
+          "label": "",
+          "shortcuts": "b o m",
+          "ipa": "bɒm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvns1h3_b7ovpg",
+      "word": "bombing",
+      "pronunciations": [
+        {
+          "id": "p_mxvns1h3_7jmed9",
+          "label": "",
+          "shortcuts": "1 b o m i ng",
+          "ipa": "ˈbɒmɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvns5pf_8z0npf",
+      "word": "bond",
+      "pronunciations": [
+        {
+          "id": "p_mxvns5pf_vy4s07",
+          "label": "",
+          "shortcuts": "b o n d",
+          "ipa": "bɒnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnsazo_ccmq4n",
+      "word": "bone",
+      "pronunciations": [
+        {
+          "id": "p_mxvnsazo_l1enmm",
+          "label": "",
+          "shortcuts": "b oh n",
+          "ipa": "bəʊn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnsefr_8a169m",
+      "word": "book",
+      "pronunciations": [
+        {
+          "id": "p_mxvnsefr_fnl73d",
+          "label": "",
+          "shortcuts": "b uu k",
+          "ipa": "bʊk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnsrqg_2w0w9i",
+      "word": "boom",
+      "pronunciations": [
+        {
+          "id": "p_mxvnsrqg_0zdeew",
+          "label": "",
+          "shortcuts": "b oo m",
+          "ipa": "buːm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnsv8v_qgiu94",
+      "word": "boot",
+      "pronunciations": [
+        {
+          "id": "p_mxvnsv8v_m2329h",
+          "label": "",
+          "shortcuts": "b oo t",
+          "ipa": "buːt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnt0i7_zkyzvs",
+      "word": "border",
+      "pronunciations": [
+        {
+          "id": "p_mxvnt0i7_rtbss2",
+          "label": "",
+          "shortcuts": "1 b aw d @",
+          "ipa": "ˈbɔːdə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvntcqh_1aaql1",
+      "word": "born",
+      "pronunciations": [
+        {
+          "id": "p_mxvntcqh_q0dkld",
+          "label": "",
+          "shortcuts": "b aw n",
+          "ipa": "bɔːn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnustx_9ktuio",
+      "word": "borrow",
+      "pronunciations": [
+        {
+          "id": "p_mxvnustx_ot6vsr",
+          "label": "",
+          "shortcuts": "1 b o r oh",
+          "ipa": "ˈbɒɹəʊ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnuzxx_t4hnwj",
+      "word": "boss",
+      "pronunciations": [
+        {
+          "id": "p_mxvnuzxx_rtkwk3",
+          "label": "",
+          "shortcuts": "b o s",
+          "ipa": "bɒs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnv4mw_6xu9qa",
+      "word": "both",
+      "pronunciations": [
+        {
+          "id": "p_mxvnv4mw_y5yoj2",
+          "label": "",
+          "shortcuts": "b oh th",
+          "ipa": "bəʊθ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnvfsr_ugox63",
+      "word": "bother",
+      "pronunciations": [
+        {
+          "id": "p_mxvnvfsr_ooa0np",
+          "label": "",
+          "shortcuts": "1 b o dh @",
+          "ipa": "ˈbɒðə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnvmsm_bk04wu",
+      "word": "bottle",
+      "pronunciations": [
+        {
+          "id": "p_mxvnvmsm_tllqci",
+          "label": "",
+          "shortcuts": "1 b o t @ l",
+          "ipa": "ˈbɒtəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnwdbp_mih9wy",
+      "word": "bottom",
+      "pronunciations": [
+        {
+          "id": "p_mxvnwdbp_fg5asr",
+          "label": "",
+          "shortcuts": "1 b o t @ m",
+          "ipa": "ˈbɒtəm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnwnm3_viajpe",
+      "word": "boundary",
+      "pronunciations": [
+        {
+          "id": "p_mxvnwnm3_vtfx5k",
+          "label": "",
+          "shortcuts": "1 b ow n d @ r ee",
+          "ipa": "ˈbaʊndəɹiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnx0r8_etmepw",
+      "word": "bowl",
+      "pronunciations": [
+        {
+          "id": "p_mxvnx0r8_msqprc",
+          "label": "",
+          "shortcuts": "b oh l",
+          "ipa": "bəʊl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnxyuj_y182os",
+      "word": "box",
+      "pronunciations": [
+        {
+          "id": "p_mxvnxyuj_nx6pzw",
+          "label": "",
+          "shortcuts": "b o k s",
+          "ipa": "bɒks"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnyjvy_xsfbpi",
+      "word": "boy",
+      "pronunciations": [
+        {
+          "id": "p_mxvnyjvy_imu0zf",
+          "label": "",
+          "shortcuts": "b oy",
+          "ipa": "bɔɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnywpi_gcslpx",
+      "word": "boyfriend",
+      "pronunciations": [
+        {
+          "id": "p_mxvnywpi_wpuorp",
+          "label": "",
+          "shortcuts": "1 b oy f r e n d",
+          "ipa": "ˈbɔɪfɹɛnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnz17j_rlrxr3",
+      "word": "brain",
+      "pronunciations": [
+        {
+          "id": "p_mxvnz17j_g399mn",
+          "label": "",
+          "shortcuts": "b r ay n",
+          "ipa": "bɹeɪn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvnzhd1_1fta6a",
+      "word": "branch",
+      "pronunciations": [
+        {
+          "id": "p_mxvnzhd1_57l4zz",
+          "label": "",
+          "shortcuts": "b r aa n ch",
+          "ipa": "bɹɑːntʃ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo11d6_6304cd",
+      "word": "brand",
+      "pronunciations": [
+        {
+          "id": "p_mxvo11d6_zz23lj",
+          "label": "",
+          "shortcuts": "b r a n d",
+          "ipa": "bɹænd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo14ku_q6wi6p",
+      "word": "bread",
+      "pronunciations": [
+        {
+          "id": "p_mxvo14ku_uqn7hy",
+          "label": "",
+          "shortcuts": "b r e d",
+          "ipa": "bɹɛd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo2jkn_s2wja0",
+      "word": "break",
+      "pronunciations": [
+        {
+          "id": "p_mxvo2jkn_k6mf6p",
+          "label": "",
+          "shortcuts": "b r ay k",
+          "ipa": "bɹeɪk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo2t5z_ug0nvq",
+      "word": "breakfast",
+      "pronunciations": [
+        {
+          "id": "p_mxvo2t5z_lalqeg",
+          "label": "",
+          "shortcuts": "1 b r e k f @ s t",
+          "ipa": "ˈbɹɛkfəst"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo30ax_qn1nim",
+      "word": "breast",
+      "pronunciations": [
+        {
+          "id": "p_mxvo30ax_hdqlad",
+          "label": "",
+          "shortcuts": "b r e s t",
+          "ipa": "bɹɛst"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo37cm_i7dih7",
+      "word": "breath",
+      "pronunciations": [
+        {
+          "id": "p_mxvo37cm_vs292z",
+          "label": "",
+          "shortcuts": "b r e th",
+          "ipa": "bɹɛθ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo3dm3_w2psfo",
+      "word": "breathe",
+      "pronunciations": [
+        {
+          "id": "p_mxvo3dm3_vxegkj",
+          "label": "",
+          "shortcuts": "b r ee dh",
+          "ipa": "bɹiːð"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo3iec_9k3np7",
+      "word": "brick",
+      "pronunciations": [
+        {
+          "id": "p_mxvo3iec_l9iph1",
+          "label": "",
+          "shortcuts": "b r i k",
+          "ipa": "bɹɪk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo3nck_fm323k",
+      "word": "bridge",
+      "pronunciations": [
+        {
+          "id": "p_mxvo3nck_e4hx85",
+          "label": "",
+          "shortcuts": "b r i j",
+          "ipa": "bɹɪdʒ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo3wki_r7l2mj",
+      "word": "brief",
+      "pronunciations": [
+        {
+          "id": "p_mxvo3wki_nt1ll4",
+          "label": "",
+          "shortcuts": "b r ee f",
+          "ipa": "bɹiːf"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo46da_c9wb3v",
+      "word": "briefly",
+      "pronunciations": [
+        {
+          "id": "p_mxvo46da_rk02bf",
+          "label": "",
+          "shortcuts": "1 b r ee f - l ee",
+          "ipa": "ˈbɹiːf.liː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo4hq2_1juu8k",
+      "word": "bright",
+      "pronunciations": [
+        {
+          "id": "p_mxvo4hq2_va0gdy",
+          "label": "",
+          "shortcuts": "b r ie t",
+          "ipa": "bɹaɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo5a9d_vi6frh",
+      "word": "brilliant",
+      "pronunciations": [
+        {
+          "id": "p_mxvo5a9d_fw9ctw",
+          "label": "",
+          "shortcuts": "1 b r i l y @ n t",
+          "ipa": "ˈbɹɪljənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo69j9_1pf43u",
+      "word": "bring",
+      "pronunciations": [
+        {
+          "id": "p_mxvo69j9_2vvdho",
+          "label": "",
+          "shortcuts": "b r i ng",
+          "ipa": "bɹɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo6ieq_f7n3fh",
+      "word": "British",
+      "pronunciations": [
+        {
+          "id": "p_mxvo6ieq_9i7hoa",
+          "label": "",
+          "shortcuts": "1 b r i t i sh",
+          "ipa": "ˈbɹɪtɪʃ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo6ptv_8o21rh",
+      "word": "broad",
+      "pronunciations": [
+        {
+          "id": "p_mxvo6ptv_9or25z",
+          "label": "",
+          "shortcuts": "b r aw d",
+          "ipa": "bɹɔːd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo6uzy_g0i2yf",
+      "word": "broken",
+      "pronunciations": [
+        {
+          "id": "p_mxvo6uzy_4wjgh6",
+          "label": "",
+          "shortcuts": "1 b r oh k @ n",
+          "ipa": "ˈbɹəʊkən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo759u_m70pbg",
+      "word": "brother",
+      "pronunciations": [
+        {
+          "id": "p_mxvo759u_lp6xg8",
+          "label": "",
+          "shortcuts": "1 b r uh dh @",
+          "ipa": "ˈbɹʌðə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo7a83_btg42v",
+      "word": "brown",
+      "pronunciations": [
+        {
+          "id": "p_mxvo7a83_iqdnvk",
+          "label": "",
+          "shortcuts": "b r ow n",
+          "ipa": "bɹaʊn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo7dyc_8ma99y",
+      "word": "brush",
+      "pronunciations": [
+        {
+          "id": "p_mxvo7dyc_m17sz5",
+          "label": "",
+          "shortcuts": "b r uh sh",
+          "ipa": "bɹʌʃ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo7hld_hq8kl3",
+      "word": "buck",
+      "pronunciations": [
+        {
+          "id": "p_mxvo7hld_bkefbb",
+          "label": "",
+          "shortcuts": "b uh k",
+          "ipa": "bʌk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo7o1b_lj0z9c",
+      "word": "budget",
+      "pronunciations": [
+        {
+          "id": "p_mxvo7o1b_isasd7",
+          "label": "",
+          "shortcuts": "1 b uh j @ t",
+          "ipa": "ˈbʌdʒət"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo7ugc_xyrci1",
+      "word": "build",
+      "pronunciations": [
+        {
+          "id": "p_mxvo7ugc_hp8f6s",
+          "label": "",
+          "shortcuts": "b i l d",
+          "ipa": "bɪld"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo81a7_r0d485",
+      "word": "building",
+      "pronunciations": [
+        {
+          "id": "p_mxvo81a7_4oixy0",
+          "label": "",
+          "shortcuts": "1 b i l d i ng",
+          "ipa": "ˈbɪldɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo8bme_wvvujp",
+      "word": "bullet",
+      "pronunciations": [
+        {
+          "id": "p_mxvo8bme_yj4cnh",
+          "label": "",
+          "shortcuts": "1 b uu l @ t",
+          "ipa": "ˈbʊlət"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo8hh1_979ke9",
+      "word": "bunch",
+      "pronunciations": [
+        {
+          "id": "p_mxvo8hh1_2nwple",
+          "label": "",
+          "shortcuts": "b uh n ch",
+          "ipa": "bʌntʃ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo8nj4_p3e6m3",
+      "word": "burden",
+      "pronunciations": [
+        {
+          "id": "p_mxvo8nj4_mnfkwb",
+          "label": "",
+          "shortcuts": "1 b ur d @ n",
+          "ipa": "ˈbɜːdən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo8rlu_g7ts0i",
+      "word": "burn",
+      "pronunciations": [
+        {
+          "id": "p_mxvo8rlu_nxwqwv",
+          "label": "",
+          "shortcuts": "b ur n",
+          "ipa": "bɜːn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo91vb_f7k1jm",
+      "word": "bury",
+      "pronunciations": [
+        {
+          "id": "p_mxvo91vb_x7x0ka",
+          "label": "",
+          "shortcuts": "1 b e r ee",
+          "ipa": "ˈbɛɹiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo965h_778isp",
+      "word": "bus",
+      "pronunciations": [
+        {
+          "id": "p_mxvo965h_mlmg3r",
+          "label": "",
+          "shortcuts": "b uh s",
+          "ipa": "bʌs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo9htt_lvi8yz",
+      "word": "business",
+      "pronunciations": [
+        {
+          "id": "p_mxvo9htt_ywvjbx",
+          "label": "",
+          "shortcuts": "1 b i z n @ s",
+          "ipa": "ˈbɪznəs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo9pgt_3nfbwh",
+      "word": "busy",
+      "pronunciations": [
+        {
+          "id": "p_mxvo9pgt_7bct9o",
+          "label": "",
+          "shortcuts": "1 b i z ee",
+          "ipa": "ˈbɪziː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvo9suk_2mv92o",
+      "word": "but",
+      "pronunciations": [
+        {
+          "id": "p_mxvo9suk_bc1p39",
+          "label": "",
+          "shortcuts": "b uh t",
+          "ipa": "bʌt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvoa7tz_8711bw",
+      "word": "butter",
+      "pronunciations": [
+        {
+          "id": "p_mxvoa7tz_3gcueq",
+          "label": "",
+          "shortcuts": "1 b uh t @",
+          "ipa": "ˈbʌtə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvoadya_aedppn",
+      "word": "button",
+      "pronunciations": [
+        {
+          "id": "p_mxvoadya_lov50s",
+          "label": "",
+          "shortcuts": "1 b uh t @ n",
+          "ipa": "ˈbʌtən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvoaiaa_ws7dez",
+      "word": "buy",
+      "pronunciations": [
+        {
+          "id": "p_mxvoaiaa_iceuey",
+          "label": "",
+          "shortcuts": "b ie",
+          "ipa": "baɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvoaqtp_86vnti",
+      "word": "buyer",
+      "pronunciations": [
+        {
+          "id": "p_mxvoaqtp_x7x7zo",
+          "label": "",
+          "shortcuts": "b ie @",
+          "ipa": "baɪə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvoav1k_w0sy88",
+      "word": "by",
+      "pronunciations": [
+        {
+          "id": "p_mxvoav1k_qlg1rh",
+          "label": "",
+          "shortcuts": "b ie",
+          "ipa": "baɪ"
         }
       ]
     }
