@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-19T14:49:53.759Z",
+  "exportedAt": "2026-12-20T04:56:03.974Z",
   "phonemes": [
     {
       "id": "ph_mxuhrmj7_ljfo1b",
@@ -1603,6 +1603,1650 @@
           "label": "",
           "shortcuts": "1 aw l w ay z",
           "ipa": "ˈɔːlweɪz"
+        }
+      ]
+    },
+    {
+      "id": "w_mxujgwv9_hexbaf",
+      "word": "AM",
+      "pronunciations": [
+        {
+          "id": "p_mxujgwv9_csm6pz",
+          "label": "",
+          "shortcuts": "2 ay - 1 e m",
+          "ipa": "ˌeɪ.ˈɛm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxujh5cv_5tv6v1",
+      "word": "amazing",
+      "pronunciations": [
+        {
+          "id": "p_mxujh5cv_667zs8",
+          "label": "",
+          "shortcuts": "@ 1 m ay z i ng",
+          "ipa": "əˈmeɪzɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxujhqti_gznf7e",
+      "word": "American",
+      "pronunciations": [
+        {
+          "id": "p_mxujhqti_gej1rt",
+          "label": "",
+          "shortcuts": "@ 1 m e r i k @ n",
+          "ipa": "əˈmɛɹɪkən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxujhymi_7f6e36",
+      "word": "among",
+      "pronunciations": [
+        {
+          "id": "p_mxujhymi_rvh1dz",
+          "label": "",
+          "shortcuts": "@ 1 m uh ng",
+          "ipa": "əˈmʌŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxujib0t_9ik99x",
+      "word": "amount",
+      "pronunciations": [
+        {
+          "id": "p_mxujib0t_500ebg",
+          "label": "",
+          "shortcuts": "@ 1 m ow n t",
+          "ipa": "əˈmaʊnt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxv97tr8_kgg9ql",
+      "word": "analysis",
+      "pronunciations": [
+        {
+          "id": "p_mxv97tr8_dmyakm",
+          "label": "",
+          "shortcuts": "@ 1 n a l @ s i s",
+          "ipa": "əˈnæləsɪs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxv99h63_jgamwq",
+      "word": "analyst",
+      "pronunciations": [
+        {
+          "id": "p_mxv99h63_bnh10x",
+          "label": "",
+          "shortcuts": "1 a n @ l i s t",
+          "ipa": "ˈænəlɪst"
+        }
+      ]
+    },
+    {
+      "id": "w_mxv99q2w_4byngr",
+      "word": "analyse|analyze",
+      "pronunciations": [
+        {
+          "id": "p_mxv99q2w_ogze6j",
+          "label": "",
+          "shortcuts": "1 a n @ l ie z",
+          "ipa": "ˈænəlaɪz"
+        }
+      ]
+    },
+    {
+      "id": "w_mxv9ag07_zchi1m",
+      "word": "ancient",
+      "pronunciations": [
+        {
+          "id": "p_mxv9ag07_7sdri2",
+          "label": "",
+          "shortcuts": "1 ay n sh @ n t",
+          "ipa": "ˈeɪnʃənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxv9d6tl_nq22i6",
+      "word": "and",
+      "pronunciations": [
+        {
+          "id": "p_mxv9d6tl_pq7fi9",
+          "label": "",
+          "shortcuts": "a n d",
+          "ipa": "ænd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxv9dagm_ycrmsd",
+      "word": "and",
+      "pronunciations": [
+        {
+          "id": "p_mxv9dagm_zdr6p5",
+          "label": "",
+          "shortcuts": "@ n",
+          "ipa": "ən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxv9doq1_6kcdae",
+      "word": "anger",
+      "pronunciations": [
+        {
+          "id": "p_mxv9doq1_96a4bh",
+          "label": "",
+          "shortcuts": "1 a ng g @",
+          "ipa": "ˈæŋɡə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxv9e19w_z000zl",
+      "word": "angle",
+      "pronunciations": [
+        {
+          "id": "p_mxv9e19w_wk0fat",
+          "label": "",
+          "shortcuts": "1 a ng g @ l",
+          "ipa": "ˈæŋɡəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxv9flk9_mptsps",
+      "word": "angry",
+      "pronunciations": [
+        {
+          "id": "p_mxv9flk9_jb6l20",
+          "label": "",
+          "shortcuts": "1 a ng g r ee",
+          "ipa": "ˈæŋɡɹiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvay3if_j7iiis",
+      "word": "animal",
+      "pronunciations": [
+        {
+          "id": "p_mxvay3if_ok11p7",
+          "label": "",
+          "shortcuts": "1 a n i m @ l",
+          "ipa": "ˈænɪməl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvc3dvj_p2fgos",
+      "word": "anniversary",
+      "pronunciations": [
+        {
+          "id": "p_mxvc3dvj_gz5la6",
+          "label": "",
+          "shortcuts": "2 a n i 1 v ur s @ r ee",
+          "ipa": "ˌænɪˈvɜːsəɹiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvc3qo5_odpn1m",
+      "word": "announce",
+      "pronunciations": [
+        {
+          "id": "p_mxvc3qo5_136wkn",
+          "label": "",
+          "shortcuts": "@ 1 n ow n s",
+          "ipa": "əˈnaʊns"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvc69s8_2neoic",
+      "word": "annual",
+      "pronunciations": [
+        {
+          "id": "p_mxvc69s8_ph8fbl",
+          "label": "",
+          "shortcuts": "1 a n y oo @ l",
+          "ipa": "ˈænjuːəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvc6osy_vn6s7z",
+      "word": "another",
+      "pronunciations": [
+        {
+          "id": "p_mxvc6osy_8lyljz",
+          "label": "",
+          "shortcuts": "@ n 1 uh dh @",
+          "ipa": "ənˈʌðə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvc7579_n7vxjx",
+      "word": "answer",
+      "pronunciations": [
+        {
+          "id": "p_mxvc7579_p00l7q",
+          "label": "",
+          "shortcuts": "1 aa n s @",
+          "ipa": "ˈɑːnsə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvc7pne_xkwqk1",
+      "word": "anticipate",
+      "pronunciations": [
+        {
+          "id": "p_mxvc7pne_wwwl7k",
+          "label": "",
+          "shortcuts": "@ n 1 t i s @ p ay t",
+          "ipa": "ənˈtɪsəpeɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvc95d0_pr8tbe",
+      "word": "anxiety",
+      "pronunciations": [
+        {
+          "id": "p_mxvc95d0_sxk288",
+          "label": "",
+          "shortcuts": "@ ng 1 z ie @ t ee",
+          "ipa": "əŋˈzaɪətiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvc9aw1_rgqy2g",
+      "word": "any",
+      "pronunciations": [
+        {
+          "id": "p_mxvc9aw1_oi93rf",
+          "label": "",
+          "shortcuts": "1 e n ee",
+          "ipa": "ˈɛniː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvc9od7_m5x7hk",
+      "word": "anybody",
+      "pronunciations": [
+        {
+          "id": "p_mxvc9od7_q4wk9h",
+          "label": "",
+          "shortcuts": "1 e n ee 2 b o d ee",
+          "ipa": "ˈɛniːˌbɒdiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcaczs_rxbcvz",
+      "word": "anymore",
+      "pronunciations": [
+        {
+          "id": "p_mxvcaczs_h5e16n",
+          "label": "",
+          "shortcuts": "2 e n ee 1 m aw",
+          "ipa": "ˌɛniːˈmɔː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcasji_rkc9cv",
+      "word": "anyone",
+      "pronunciations": [
+        {
+          "id": "p_mxvcasji_6ekd5p",
+          "label": "",
+          "shortcuts": "1 e n ee w uh n",
+          "ipa": "ˈɛniːwʌn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcb4z7_1fkb5i",
+      "word": "anything",
+      "pronunciations": [
+        {
+          "id": "p_mxvcb4z7_4m6lp1",
+          "label": "",
+          "shortcuts": "1 e n ee th i ng",
+          "ipa": "ˈɛniːθɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcbiuq_6m4l5i",
+      "word": "anyway",
+      "pronunciations": [
+        {
+          "id": "p_mxvcbiuq_0see80",
+          "label": "",
+          "shortcuts": "1 e n ee w ay",
+          "ipa": "ˈɛniːweɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcc6sr_g0ucct",
+      "word": "anywhere",
+      "pronunciations": [
+        {
+          "id": "p_mxvcc6sr_yx5je0",
+          "label": "",
+          "shortcuts": "1 e n ee w a@",
+          "ipa": "ˈɛniːwɛə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvccbj4_ma6uqi",
+      "word": "apart",
+      "pronunciations": [
+        {
+          "id": "p_mxvccbj4_ioua1s",
+          "label": "",
+          "shortcuts": "@ 1 p aa t",
+          "ipa": "əˈpɑːt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvccndi_5uw2zp",
+      "word": "apartment",
+      "pronunciations": [
+        {
+          "id": "p_mxvccndi_cef7io",
+          "label": "",
+          "shortcuts": "@ 1 p aa t m @ n t",
+          "ipa": "əˈpɑːtmənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcddfh_aqy5rp",
+      "word": "apparent",
+      "pronunciations": [
+        {
+          "id": "p_mxvcddfh_838i4g",
+          "label": "",
+          "shortcuts": "@ 1 p a r @ n t",
+          "ipa": "əˈpæɹənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcdlio_n24r7j",
+      "word": "apparently",
+      "pronunciations": [
+        {
+          "id": "p_mxvcdlio_zt79cx",
+          "label": "",
+          "shortcuts": "@ 1 p a r @ n t l ee",
+          "ipa": "əˈpæɹəntliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvceba0_e16n4l",
+      "word": "appeal",
+      "pronunciations": [
+        {
+          "id": "p_mxvceba0_vq60bb",
+          "label": "",
+          "shortcuts": "@ 1 p ee l",
+          "ipa": "əˈpiːl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcek88_seas5b",
+      "word": "appear",
+      "pronunciations": [
+        {
+          "id": "p_mxvcek88_rynobh",
+          "label": "",
+          "shortcuts": "@ 1 p e@",
+          "ipa": "əˈpɪə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcf6dv_k2w3v0",
+      "word": "appearance",
+      "pronunciations": [
+        {
+          "id": "p_mxvcf6dv_zf4hem",
+          "label": "",
+          "shortcuts": "@ 1 p e@ r @ n s",
+          "ipa": "əˈpɪəɹəns"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcfcly_i362hn",
+      "word": "apple",
+      "pronunciations": [
+        {
+          "id": "p_mxvcfcly_wk154c",
+          "label": "",
+          "shortcuts": "1 a p @ l",
+          "ipa": "ˈæpəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcfzvg_akmaf1",
+      "word": "application",
+      "pronunciations": [
+        {
+          "id": "p_mxvcfzvg_rzg1ko",
+          "label": "",
+          "shortcuts": "2 a p l i 1 k ay sh @ n",
+          "ipa": "ˌæplɪˈkeɪʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcglcm_rkd8ny",
+      "word": "apply",
+      "pronunciations": [
+        {
+          "id": "p_mxvcglcm_6b4ani",
+          "label": "",
+          "shortcuts": "@ 1 p l ie",
+          "ipa": "əˈplaɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcgqrz_virwp7",
+      "word": "appoint",
+      "pronunciations": [
+        {
+          "id": "p_mxvcgqrz_49csgc",
+          "label": "",
+          "shortcuts": "@ 1 p oy n t",
+          "ipa": "əˈpɔɪnt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcgvag_o5vg7t",
+      "word": "appointment",
+      "pronunciations": [
+        {
+          "id": "p_mxvcgvag_098r7j",
+          "label": "",
+          "shortcuts": "@ 1 p oy n t m @ n t",
+          "ipa": "əˈpɔɪntmənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcixlx_tso8ls",
+      "word": "appreciate",
+      "pronunciations": [
+        {
+          "id": "p_mxvcixlx_bv9a4j",
+          "label": "",
+          "shortcuts": "@ 1 p r ee sh ee ay t",
+          "ipa": "əˈpɹiːʃiːeɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcj6gw_98c1pr",
+      "word": "approach",
+      "pronunciations": [
+        {
+          "id": "p_mxvcj6gw_gw4u8t",
+          "label": "",
+          "shortcuts": "@ 1 p r oh ch",
+          "ipa": "əˈpɹəʊtʃ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcjins_mjo6jj",
+      "word": "appropriate",
+      "pronunciations": [
+        {
+          "id": "p_mxvcjins_t06icq",
+          "label": "",
+          "shortcuts": "@ 1 p r oh p r ee @ t",
+          "ipa": "əˈpɹəʊpɹiːət"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcjopd_o6yg4j",
+      "word": "appropriate",
+      "pronunciations": [
+        {
+          "id": "p_mxvcjopd_iz1xuu",
+          "label": "",
+          "shortcuts": "@ 1 p r oh p r ee ay t",
+          "ipa": "əˈpɹəʊpɹiːeɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcjysc_x9q59a",
+      "word": "approval",
+      "pronunciations": [
+        {
+          "id": "p_mxvcjysc_grz69e",
+          "label": "",
+          "shortcuts": "@ 1 p r oo v @ l",
+          "ipa": "əˈpɹuːvəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvckbei_2wcp9l",
+      "word": "approve",
+      "pronunciations": [
+        {
+          "id": "p_mxvckbei_nj9ogl",
+          "label": "",
+          "shortcuts": "@ 1 p r oo v",
+          "ipa": "əˈpɹuːv"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcksyw_q9uoao",
+      "word": "approximately",
+      "pronunciations": [
+        {
+          "id": "p_mxvcksyw_6jip59",
+          "label": "",
+          "shortcuts": "@ 1 p r o k s @ m @ t l ee",
+          "ipa": "əˈpɹɒksəmətliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcm37q_z8v79l",
+      "word": "Arab",
+      "pronunciations": [
+        {
+          "id": "p_mxvcm37q_g6odpl",
+          "label": "",
+          "shortcuts": "1 a r @ b",
+          "ipa": "ˈæɹəb"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcmdo3_3z2n5j",
+      "word": "architect",
+      "pronunciations": [
+        {
+          "id": "p_mxvcmdo3_nehzje",
+          "label": "",
+          "shortcuts": "1 aa k i t e k t",
+          "ipa": "ˈɑːkɪtɛkt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcmtlp_7b67pm",
+      "word": "area",
+      "pronunciations": [
+        {
+          "id": "p_mxvcmtlp_1h4b4e",
+          "label": "",
+          "shortcuts": "1 a@ r ee @",
+          "ipa": "ˈɛəɹiːə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcn5f6_po00ma",
+      "word": "argue",
+      "pronunciations": [
+        {
+          "id": "p_mxvcn5f6_329yvr",
+          "label": "",
+          "shortcuts": "1 aa g y oo",
+          "ipa": "ˈɑːɡjuː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcna8s_khn53o",
+      "word": "argument",
+      "pronunciations": [
+        {
+          "id": "p_mxvcna8s_65xiip",
+          "label": "",
+          "shortcuts": "1 aa g y oo m @ n t",
+          "ipa": "ˈɑːɡjuːmənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvco9xi_g37onj",
+      "word": "arise",
+      "pronunciations": [
+        {
+          "id": "p_mxvco9xi_sq0wy8",
+          "label": "",
+          "shortcuts": "@ 1 r ie z",
+          "ipa": "əˈɹaɪz"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcoe76_disd6j",
+      "word": "arm",
+      "pronunciations": [
+        {
+          "id": "p_mxvcoe76_58o8db",
+          "label": "",
+          "shortcuts": "aa m",
+          "ipa": "ɑːm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcoim0_uvamdg",
+      "word": "armed",
+      "pronunciations": [
+        {
+          "id": "p_mxvcoim0_mbqojq",
+          "label": "",
+          "shortcuts": "aa m d",
+          "ipa": "ɑːmd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcomsg_p6s2n9",
+      "word": "army",
+      "pronunciations": [
+        {
+          "id": "p_mxvcomsg_k6l3n9",
+          "label": "",
+          "shortcuts": "1 aa m ee",
+          "ipa": "ˈɑːmiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcotyb_yhekpa",
+      "word": "around",
+      "pronunciations": [
+        {
+          "id": "p_mxvcotyb_ls7jyo",
+          "label": "",
+          "shortcuts": "@ 1 r ow n d",
+          "ipa": "əˈɹaʊnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcp2wj_5q8osa",
+      "word": "arrange",
+      "pronunciations": [
+        {
+          "id": "p_mxvcp2wj_okla2x",
+          "label": "",
+          "shortcuts": "@ 1 r ay n j",
+          "ipa": "əˈɹeɪndʒ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcpafu_2h2rb0",
+      "word": "arrangement",
+      "pronunciations": [
+        {
+          "id": "p_mxvcpafu_4ugred",
+          "label": "",
+          "shortcuts": "@ 1 r ay n j m @ n t",
+          "ipa": "əˈɹeɪndʒmənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcpho0_kdwbys",
+      "word": "arrest",
+      "pronunciations": [
+        {
+          "id": "p_mxvcpho0_jk96t9",
+          "label": "",
+          "shortcuts": "@ 1 r e s t",
+          "ipa": "əˈɹɛst"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcpnzd_vslvbf",
+      "word": "arrival",
+      "pronunciations": [
+        {
+          "id": "p_mxvcpnzd_fvvg4c",
+          "label": "",
+          "shortcuts": "@ 1 r ie v @ l",
+          "ipa": "əˈɹaɪvəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcpufa_mcfbsz",
+      "word": "arrive",
+      "pronunciations": [
+        {
+          "id": "p_mxvcpufa_719qdn",
+          "label": "",
+          "shortcuts": "@ 1 r ie v",
+          "ipa": "əˈɹaɪv"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcpwpp_eji1u2",
+      "word": "art",
+      "pronunciations": [
+        {
+          "id": "p_mxvcpwpp_ji4cp1",
+          "label": "",
+          "shortcuts": "aa t",
+          "ipa": "ɑːt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcqdpq_1nslv9",
+      "word": "article",
+      "pronunciations": [
+        {
+          "id": "p_mxvcqdpq_o0x6rx",
+          "label": "",
+          "shortcuts": "1 aa t i k @ l",
+          "ipa": "ˈɑːtɪkəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcqqgi_xewoms",
+      "word": "artist",
+      "pronunciations": [
+        {
+          "id": "p_mxvcqqgi_sgb3cc",
+          "label": "",
+          "shortcuts": "1 aa t i s t",
+          "ipa": "ˈɑːtɪst"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcr3cg_9tox4j",
+      "word": "artistic",
+      "pronunciations": [
+        {
+          "id": "p_mxvcr3cg_1vr7uz",
+          "label": "",
+          "shortcuts": "aa 1 t i s t i k",
+          "ipa": "ɑːˈtɪstɪk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcrilx_5ekg3q",
+      "word": "as",
+      "pronunciations": [
+        {
+          "id": "p_mxvcrilx_6lfijd",
+          "label": "",
+          "shortcuts": "a z",
+          "ipa": "æz"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcrpls_j9kr9g",
+      "word": "as",
+      "pronunciations": [
+        {
+          "id": "p_mxvcrpls_v731v8",
+          "label": "",
+          "shortcuts": "@ z",
+          "ipa": "əz"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcs6a8_3rx8nj",
+      "word": "Asian",
+      "pronunciations": [
+        {
+          "id": "p_mxvcs6a8_cm2co9",
+          "label": "",
+          "shortcuts": "1 ay zh @ n",
+          "ipa": "ˈeɪʒən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcsn2f_3vush7",
+      "word": "aside",
+      "pronunciations": [
+        {
+          "id": "p_mxvcsn2f_gijz25",
+          "label": "",
+          "shortcuts": "@ 1 s ie d",
+          "ipa": "əˈsaɪd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcss4c_35a25s",
+      "word": "ask",
+      "pronunciations": [
+        {
+          "id": "p_mxvcss4c_jn4jwa",
+          "label": "",
+          "shortcuts": "aa s k",
+          "ipa": "ɑːsk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcszm9_kbzrr2",
+      "word": "asleep",
+      "pronunciations": [
+        {
+          "id": "p_mxvcszm9_o5dl8h",
+          "label": "",
+          "shortcuts": "@ 1 s l ee p",
+          "ipa": "əˈsliːp"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcu5ap_zhx9n0",
+      "word": "aspect",
+      "pronunciations": [
+        {
+          "id": "p_mxvcu5ap_2ue892",
+          "label": "",
+          "shortcuts": "1 a s p e k t",
+          "ipa": "ˈæspɛkt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcuk4i_jdbbce",
+      "word": "assault",
+      "pronunciations": [
+        {
+          "id": "p_mxvcuk4i_kjmuxy",
+          "label": "",
+          "shortcuts": "@ 1 s aw l t",
+          "ipa": "əˈsɔːlt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcuuxe_qttqmg",
+      "word": "assert",
+      "pronunciations": [
+        {
+          "id": "p_mxvcuuxe_8cd1ga",
+          "label": "",
+          "shortcuts": "@ 1 s ur t",
+          "ipa": "əˈsɜːt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcv4tf_tm2hoh",
+      "word": "assess",
+      "pronunciations": [
+        {
+          "id": "p_mxvcv4tf_l36q26",
+          "label": "",
+          "shortcuts": "@ 1 s e s",
+          "ipa": "əˈsɛs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcv9f6_wa0t21",
+      "word": "assessment",
+      "pronunciations": [
+        {
+          "id": "p_mxvcv9f6_lzb99f",
+          "label": "",
+          "shortcuts": "@ 1 s e s m @ n t",
+          "ipa": "əˈsɛsmənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcvnfb_7ff2v8",
+      "word": "asset",
+      "pronunciations": [
+        {
+          "id": "p_mxvcvnfb_8kkggy",
+          "label": "",
+          "shortcuts": "1 a s e t",
+          "ipa": "ˈæsɛt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcwbpf_mriqcb",
+      "word": "assign",
+      "pronunciations": [
+        {
+          "id": "p_mxvcwbpf_erk5u7",
+          "label": "",
+          "shortcuts": "@ 1 s ie n",
+          "ipa": "əˈsaɪn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcwo4l_q4vojq",
+      "word": "assignment",
+      "pronunciations": [
+        {
+          "id": "p_mxvcwo4l_lci2jz",
+          "label": "",
+          "shortcuts": "@ 1 s ie n m @ n t",
+          "ipa": "əˈsaɪnmənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcwup7_jxkeo2",
+      "word": "assist",
+      "pronunciations": [
+        {
+          "id": "p_mxvcwup7_wmnx7m",
+          "label": "",
+          "shortcuts": "@ 1 s i s t",
+          "ipa": "əˈsɪst"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcx4uy_rcp02e",
+      "word": "assistance",
+      "pronunciations": [
+        {
+          "id": "p_mxvcx4uy_l2nbbo",
+          "label": "",
+          "shortcuts": "@ 1 s i s t @ n s",
+          "ipa": "əˈsɪstəns"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcxast_dqgl3h",
+      "word": "assistant",
+      "pronunciations": [
+        {
+          "id": "p_mxvcxast_lwuie3",
+          "label": "",
+          "shortcuts": "@ 1 s i s t @ n t",
+          "ipa": "əˈsɪstənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvcz4ji_v12ezh",
+      "word": "associate",
+      "pronunciations": [
+        {
+          "id": "p_mxvcz4ji_wy9gha",
+          "label": "",
+          "shortcuts": "@ 1 s oh s ee ay t",
+          "ipa": "əˈsəʊsiːeɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvczapp_qpq7rb",
+      "word": "associate",
+      "pronunciations": [
+        {
+          "id": "p_mxvczapp_e9smrq",
+          "label": "",
+          "shortcuts": "@ 1 s oh s ee @ t",
+          "ipa": "əˈsəʊsiːət"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvczz31_0vj4n3",
+      "word": "association",
+      "pronunciations": [
+        {
+          "id": "p_mxvczz31_yvzcg4",
+          "label": "",
+          "shortcuts": "@ 2 s oh s ee 1 ay sh @ n",
+          "ipa": "əˌsəʊsiːˈeɪʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd096g_6re3eg",
+      "word": "assure",
+      "pronunciations": [
+        {
+          "id": "p_mxvd096g_zyumld",
+          "label": "",
+          "shortcuts": "@ 1 sh aw",
+          "ipa": "əˈʃɔː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd0oy1_nvwjgd",
+      "word": "at",
+      "pronunciations": [
+        {
+          "id": "p_mxvd0oy1_156ykr",
+          "label": "",
+          "shortcuts": "a t",
+          "ipa": "æt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd0ucy_tpxf5o",
+      "word": "at",
+      "pronunciations": [
+        {
+          "id": "p_mxvd0ucy_gdfowo",
+          "label": "",
+          "shortcuts": "@ t",
+          "ipa": "ət"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd1d83_oyz2ew",
+      "word": "athlete",
+      "pronunciations": [
+        {
+          "id": "p_mxvd1d83_sutaov",
+          "label": "",
+          "shortcuts": "1 a th l ee t",
+          "ipa": "ˈæθliːt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd1msl_xi7zdv",
+      "word": "athletic",
+      "pronunciations": [
+        {
+          "id": "p_mxvd1msl_84w4uy",
+          "label": "",
+          "shortcuts": "@ th 1 l e t i k",
+          "ipa": "əθˈlɛtɪk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd2hpz_qtmqg3",
+      "word": "atmosphere",
+      "pronunciations": [
+        {
+          "id": "p_mxvd2hpz_dhfhda",
+          "label": "",
+          "shortcuts": "1 a t m @ - s f e@",
+          "ipa": "ˈætmə.sfɪə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd2v5t_cf64r6",
+      "word": "attach",
+      "pronunciations": [
+        {
+          "id": "p_mxvd2v5t_y7kyh5",
+          "label": "",
+          "shortcuts": "@ 1 t a ch",
+          "ipa": "əˈtætʃ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd2zsf_1co66m",
+      "word": "attack",
+      "pronunciations": [
+        {
+          "id": "p_mxvd2zsf_9t2nps",
+          "label": "",
+          "shortcuts": "@ 1 t a k",
+          "ipa": "əˈtæk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd36qw_0oskq3",
+      "word": "attempt",
+      "pronunciations": [
+        {
+          "id": "p_mxvd36qw_pqgz16",
+          "label": "",
+          "shortcuts": "@ 1 t e m p t",
+          "ipa": "əˈtɛmpt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd4a79_cbjb5m",
+      "word": "attend",
+      "pronunciations": [
+        {
+          "id": "p_mxvd4a79_iy9spx",
+          "label": "",
+          "shortcuts": "@ 1 t e n d",
+          "ipa": "əˈtɛnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd4gvk_2f231l",
+      "word": "attention",
+      "pronunciations": [
+        {
+          "id": "p_mxvd4gvk_f7k960",
+          "label": "",
+          "shortcuts": "@ 1 t e n sh @ n",
+          "ipa": "əˈtɛnʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd4y5a_baaxue",
+      "word": "attitude",
+      "pronunciations": [
+        {
+          "id": "p_mxvd4y5a_zr33vu",
+          "label": "",
+          "shortcuts": "1 a t @ ch oo d",
+          "ipa": "ˈætətʃuːd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd5nbr_zmxxjs",
+      "word": "attorney",
+      "pronunciations": [
+        {
+          "id": "p_mxvd5nbr_fxjmn6",
+          "label": "",
+          "shortcuts": "@ 1 t ur n ee",
+          "ipa": "əˈtɜːniː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd5ufr_5xacze",
+      "word": "attract",
+      "pronunciations": [
+        {
+          "id": "p_mxvd5ufr_3tyoah",
+          "label": "",
+          "shortcuts": "@ 1 t r a k t",
+          "ipa": "əˈtɹækt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd61mk_0gbu1o",
+      "word": "attractive",
+      "pronunciations": [
+        {
+          "id": "p_mxvd61mk_se935k",
+          "label": "",
+          "shortcuts": "@ 1 t r a k t i v",
+          "ipa": "əˈtɹæktɪv"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd72l4_dv5j5r",
+      "word": "attribute",
+      "pronunciations": [
+        {
+          "id": "p_mxvd72l4_3wi6g3",
+          "label": "",
+          "shortcuts": "1 a t r i b y oo t",
+          "ipa": "ˈætɹɪbjuːt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd7cp0_is5ujh",
+      "word": "attribute",
+      "pronunciations": [
+        {
+          "id": "p_mxvd7cp0_zzm1ek",
+          "label": "",
+          "shortcuts": "@ 1 t r i b y oo t",
+          "ipa": "əˈtɹɪbjuːt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd7pft_lnxvdr",
+      "word": "audience",
+      "pronunciations": [
+        {
+          "id": "p_mxvd7pft_gl1hed",
+          "label": "",
+          "shortcuts": "1 aw d ee @ n s",
+          "ipa": "ˈɔːdiːəns"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd7ydk_94pyqv",
+      "word": "author",
+      "pronunciations": [
+        {
+          "id": "p_mxvd7ydk_ckomd5",
+          "label": "",
+          "shortcuts": "1 aw th @",
+          "ipa": "ˈɔːθə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd8cg2_an01gx",
+      "word": "authority",
+      "pronunciations": [
+        {
+          "id": "p_mxvd8cg2_a3fpuw",
+          "label": "",
+          "shortcuts": "@ 1 th o r @ t ee",
+          "ipa": "əˈθɒɹətiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd8s8j_cngyln",
+      "word": "auto",
+      "pronunciations": [
+        {
+          "id": "p_mxvd8s8j_8nidqj",
+          "label": "",
+          "shortcuts": "1 aw t oh",
+          "ipa": "ˈɔːtəʊ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd95he_a9qpql",
+      "word": "available",
+      "pronunciations": [
+        {
+          "id": "p_mxvd95he_0j7ifx",
+          "label": "",
+          "shortcuts": "@ 1 v ay l @ b @ l",
+          "ipa": "əˈveɪləbəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd9r9n_cj975w",
+      "word": "average",
+      "pronunciations": [
+        {
+          "id": "p_mxvd9r9n_j68xg1",
+          "label": "",
+          "shortcuts": "1 a v r i j",
+          "ipa": "ˈævɹɪdʒ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvd9ybd_xamrpb",
+      "word": "avoid",
+      "pronunciations": [
+        {
+          "id": "p_mxvd9ybd_ugaj5s",
+          "label": "",
+          "shortcuts": "@ 1 v oy d",
+          "ipa": "əˈvɔɪd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvda70s_148rtu",
+      "word": "award",
+      "pronunciations": [
+        {
+          "id": "p_mxvda70s_sh2deh",
+          "label": "",
+          "shortcuts": "@ 1 w aw d",
+          "ipa": "əˈwɔːd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdaeq3_scdl39",
+      "word": "aware",
+      "pronunciations": [
+        {
+          "id": "p_mxvdaeq3_vy5euf",
+          "label": "",
+          "shortcuts": "@ 1 w a@",
+          "ipa": "əˈwɛə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdat4m_hav05n",
+      "word": "awareness",
+      "pronunciations": [
+        {
+          "id": "p_mxvdat4m_jakg7g",
+          "label": "",
+          "shortcuts": "@ 1 w a@ n @ s",
+          "ipa": "əˈwɛənəs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdazjn_jffjgt",
+      "word": "away",
+      "pronunciations": [
+        {
+          "id": "p_mxvdazjn_7295al",
+          "label": "",
+          "shortcuts": "@ 1 w ay",
+          "ipa": "əˈweɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdbivh_8bc7tc",
+      "word": "awful",
+      "pronunciations": [
+        {
+          "id": "p_mxvdbivh_bcuzlm",
+          "label": "",
+          "shortcuts": "1 aw f @ l",
+          "ipa": "ˈɔːfəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdbrev_5blp4z",
+      "word": "baby",
+      "pronunciations": [
+        {
+          "id": "p_mxvdbrev_qzow2v",
+          "label": "",
+          "shortcuts": "1 b ay b ee",
+          "ipa": "ˈbeɪbiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdbwcn_rj9xxz",
+      "word": "back",
+      "pronunciations": [
+        {
+          "id": "p_mxvdbwcn_f667p2",
+          "label": "",
+          "shortcuts": "b a k",
+          "ipa": "bæk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdc8fu_xxmjm7",
+      "word": "background",
+      "pronunciations": [
+        {
+          "id": "p_mxvdc8fu_oyjxo2",
+          "label": "",
+          "shortcuts": "1 b a k - g r ow n d",
+          "ipa": "ˈbæk.ɡɹaʊnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdccxw_gv6tfw",
+      "word": "bad",
+      "pronunciations": [
+        {
+          "id": "p_mxvdccxw_g83a7w",
+          "label": "",
+          "shortcuts": "b a d",
+          "ipa": "bæd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdcizh_i9mutc",
+      "word": "badly",
+      "pronunciations": [
+        {
+          "id": "p_mxvdcizh_x2k1al",
+          "label": "",
+          "shortcuts": "1 b a d l ee",
+          "ipa": "ˈbædliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdco1v_718wel",
+      "word": "bag",
+      "pronunciations": [
+        {
+          "id": "p_mxvdco1v_e4ufvk",
+          "label": "",
+          "shortcuts": "b a g",
+          "ipa": "bæɡ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdcvds_cf3mc1",
+      "word": "bake",
+      "pronunciations": [
+        {
+          "id": "p_mxvdcvds_h8bjtn",
+          "label": "",
+          "shortcuts": "b ay k",
+          "ipa": "beɪk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdd98d_2r6ej2",
+      "word": "balance",
+      "pronunciations": [
+        {
+          "id": "p_mxvdd98d_wj1xix",
+          "label": "",
+          "shortcuts": "1 b a l @ n s",
+          "ipa": "ˈbæləns"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdej0i_3rx4wa",
+      "word": "ball",
+      "pronunciations": [
+        {
+          "id": "p_mxvdej0i_dvdvz8",
+          "label": "",
+          "shortcuts": "b aw l",
+          "ipa": "bɔːl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdemzl_7j17j2",
+      "word": "ban",
+      "pronunciations": [
+        {
+          "id": "p_mxvdemzl_vv1cey",
+          "label": "",
+          "shortcuts": "b a n",
+          "ipa": "bæn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdesd2_xhh1ed",
+      "word": "band",
+      "pronunciations": [
+        {
+          "id": "p_mxvdesd2_9m2jgd",
+          "label": "",
+          "shortcuts": "b a n d",
+          "ipa": "bænd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdexsf_pk38o9",
+      "word": "bank",
+      "pronunciations": [
+        {
+          "id": "p_mxvdexsf_eck9yq",
+          "label": "",
+          "shortcuts": "b a ng k",
+          "ipa": "bæŋk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdf2hg_xvrf14",
+      "word": "bar",
+      "pronunciations": [
+        {
+          "id": "p_mxvdf2hg_zoh94u",
+          "label": "",
+          "shortcuts": "b aa",
+          "ipa": "bɑː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdfbh2_nfdt96",
+      "word": "barely",
+      "pronunciations": [
+        {
+          "id": "p_mxvdfbh2_j9a54k",
+          "label": "",
+          "shortcuts": "1 b a@ l ee",
+          "ipa": "ˈbɛəliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdfn1a_guv5zx",
+      "word": "barrel",
+      "pronunciations": [
+        {
+          "id": "p_mxvdfn1a_8vkdhg",
+          "label": "",
+          "shortcuts": "1 b a r @ l",
+          "ipa": "ˈbæɹəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdfxt6_5jlxj5",
+      "word": "barrier",
+      "pronunciations": [
+        {
+          "id": "p_mxvdfxt6_r6cful",
+          "label": "",
+          "shortcuts": "1 b a r ee @",
+          "ipa": "ˈbæɹiːə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdgaxv_alu2zz",
+      "word": "base",
+      "pronunciations": [
+        {
+          "id": "p_mxvdgaxv_5v4vpm",
+          "label": "",
+          "shortcuts": "b ay s",
+          "ipa": "beɪs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdgm70_5y0pdo",
+      "word": "baseball",
+      "pronunciations": [
+        {
+          "id": "p_mxvdgm70_fptqno",
+          "label": "",
+          "shortcuts": "1 b ay s - b aw l",
+          "ipa": "ˈbeɪs.bɔːl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdgum7_fum5an",
+      "word": "basic",
+      "pronunciations": [
+        {
+          "id": "p_mxvdgum7_vhdova",
+          "label": "",
+          "shortcuts": "1 b ay s i k",
+          "ipa": "ˈbeɪsɪk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdhiug_4kfz9w",
+      "word": "basically",
+      "pronunciations": [
+        {
+          "id": "p_mxvdhiug_4mromy",
+          "label": "",
+          "shortcuts": "1 b ay s i k l ee",
+          "ipa": "ˈbeɪsɪkliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxvdhsdh_hnrr6i",
+      "word": "basis",
+      "pronunciations": [
+        {
+          "id": "p_mxvdhsdh_35g406",
+          "label": "",
+          "shortcuts": "1 b ay s i s",
+          "ipa": "ˈbeɪsɪs"
         }
       ]
     }
