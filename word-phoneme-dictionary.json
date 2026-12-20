@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-20T09:58:30.201Z",
+  "exportedAt": "2026-12-20T09:59:29.365Z",
   "phonemes": [
     {
       "id": "ph_mxuhrmj7_ljfo1b",
@@ -4733,8 +4733,8 @@
         {
           "id": "p_mxvoaqtp_x7x7zo",
           "label": "",
-          "shortcuts": "b ie @",
-          "ipa": "baɪə"
+          "shortcuts": "1 b ie @",
+          "ipa": "ˈbaɪə"
         }
       ]
     },
