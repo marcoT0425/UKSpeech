@@ -5,3 +5,4 @@ https://www.ef.com/wwen/english-resources/english-vocabulary/top-3000-words/ Wor
 1. ✓ a - always
 2. ✓ AM - basis
 3. ✓ basket - by
+3. ✓ cabin - cycle
