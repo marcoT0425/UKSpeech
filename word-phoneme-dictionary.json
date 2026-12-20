@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-20T09:59:29.365Z",
+  "exportedAt": "2026-12-20T10:05:18.796Z",
   "phonemes": [
     {
       "id": "ph_mxuhrmj7_ljfo1b",
@@ -1865,8 +1865,8 @@
         {
           "id": "p_mxvc95d0_sxk288",
           "label": "",
-          "shortcuts": "@ ng 1 z ie @ t ee",
-          "ipa": "əŋˈzaɪətiː"
+          "shortcuts": "a ng 1 z ie @ t ee",
+          "ipa": "æŋˈzaɪətiː"
         }
       ]
     },
@@ -3257,8 +3257,8 @@
         {
           "id": "p_mxvdleyk_cv0o4y",
           "label": "",
-          "shortcuts": "b aa s k @ t",
-          "ipa": "bɑːskət"
+          "shortcuts": "1 b aa s k @ t",
+          "ipa": "ˈbɑːskət"
         }
       ]
     },
@@ -3269,8 +3269,8 @@
         {
           "id": "p_mxvdlsg1_5s30pb",
           "label": "",
-          "shortcuts": "b aa s k @ t - b aw l",
-          "ipa": "bɑːskət.bɔːl"
+          "shortcuts": "1 b aa s k @ t - b aw l",
+          "ipa": "ˈbɑːskət.bɔːl"
         }
       ]
     },
@@ -3492,7 +3492,7 @@
     },
     {
       "id": "w_mxvdvqur_foala5",
-      "word": "begining",
+      "word": "beginning",
       "pronunciations": [
         {
           "id": "p_mxvdvqur_uqgobc",
