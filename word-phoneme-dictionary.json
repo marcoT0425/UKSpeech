@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-20T17:08:48.640Z",
+  "exportedAt": "2026-12-21T12:00:10.103Z",
   "phonemes": [
     {
       "id": "ph_mxuhrmj7_ljfo1b",
@@ -8467,6 +8467,1974 @@
           "label": "",
           "shortcuts": "1 s ie k @ l",
           "ipa": "ˈsaɪkəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3pvxc_vo9ca1",
+      "word": "dad",
+      "pronunciations": [
+        {
+          "id": "p_mxw3pvxc_ooqb9l",
+          "label": "",
+          "shortcuts": "d a d",
+          "ipa": "dæd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3q797_5mstbm",
+      "word": "daily",
+      "pronunciations": [
+        {
+          "id": "p_mxw3q797_47fjnx",
+          "label": "",
+          "shortcuts": "1 d ay l ee",
+          "ipa": "ˈdeɪliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3qgxt_b2w3sa",
+      "word": "damage",
+      "pronunciations": [
+        {
+          "id": "p_mxw3qgxt_ih9qln",
+          "label": "",
+          "shortcuts": "1 d a m i j",
+          "ipa": "ˈdæmɪdʒ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3qk2s_lm6w5c",
+      "word": "dance",
+      "pronunciations": [
+        {
+          "id": "p_mxw3qk2s_v2kjfs",
+          "label": "",
+          "shortcuts": "d aa n s",
+          "ipa": "dɑːns"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3qr9l_1o3gjj",
+      "word": "danger",
+      "pronunciations": [
+        {
+          "id": "p_mxw3qr9l_80t2cv",
+          "label": "",
+          "shortcuts": "1 d ay n j @",
+          "ipa": "ˈdeɪndʒə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3r3gg_olwv2j",
+      "word": "dangerous",
+      "pronunciations": [
+        {
+          "id": "p_mxw3r3gg_geius6",
+          "label": "",
+          "shortcuts": "1 d ay n j @ r @ s",
+          "ipa": "ˈdeɪndʒəɹəs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3ra72_d7ixni",
+      "word": "dare",
+      "pronunciations": [
+        {
+          "id": "p_mxw3ra72_xc5tjz",
+          "label": "",
+          "shortcuts": "d a@",
+          "ipa": "dɛə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3rdkc_dj0ofb",
+      "word": "dark",
+      "pronunciations": [
+        {
+          "id": "p_mxw3rdkc_84xk59",
+          "label": "",
+          "shortcuts": "d aa k",
+          "ipa": "dɑːk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3rknx_a1s8rz",
+      "word": "darkness",
+      "pronunciations": [
+        {
+          "id": "p_mxw3rknx_tovifd",
+          "label": "",
+          "shortcuts": "1 d aa k n @ s",
+          "ipa": "ˈdɑːknəs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3rygq_a27nvq",
+      "word": "data",
+      "pronunciations": [
+        {
+          "id": "p_mxw3rygq_el1ol9",
+          "label": "",
+          "shortcuts": "1 d ay t @",
+          "ipa": "ˈdeɪtə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3s2iy_90wqrs",
+      "word": "date",
+      "pronunciations": [
+        {
+          "id": "p_mxw3s2iy_9qtine",
+          "label": "",
+          "shortcuts": "1 d ay t",
+          "ipa": "ˈdeɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3saix_aozgsc",
+      "word": "daughter",
+      "pronunciations": [
+        {
+          "id": "p_mxw3saix_9dp2m7",
+          "label": "",
+          "shortcuts": "1 d aw t @",
+          "ipa": "ˈdɔːtə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3sdot_94z0u2",
+      "word": "day",
+      "pronunciations": [
+        {
+          "id": "p_mxw3sdot_0cdp38",
+          "label": "",
+          "shortcuts": "d ay",
+          "ipa": "deɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3sgr0_xi3vaf",
+      "word": "dead",
+      "pronunciations": [
+        {
+          "id": "p_mxw3sgr0_vvt3tb",
+          "label": "",
+          "shortcuts": "d e d",
+          "ipa": "dɛd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3sozr_iqomgh",
+      "word": "deal",
+      "pronunciations": [
+        {
+          "id": "p_mxw3sozr_f9ryzd",
+          "label": "",
+          "shortcuts": "d ee l",
+          "ipa": "diːl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3sym2_8iejnl",
+      "word": "dealer",
+      "pronunciations": [
+        {
+          "id": "p_mxw3sym2_0xe193",
+          "label": "",
+          "shortcuts": "1 d ee l @",
+          "ipa": "ˈdiːlə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3t1io_wyghs2",
+      "word": "dear",
+      "pronunciations": [
+        {
+          "id": "p_mxw3t1io_478gnp",
+          "label": "",
+          "shortcuts": "d e@",
+          "ipa": "dɪə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3t9rw_p6ojio",
+      "word": "death",
+      "pronunciations": [
+        {
+          "id": "p_mxw3t9rw_odu7q4",
+          "label": "",
+          "shortcuts": "d e th",
+          "ipa": "dɛθ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3tjl5_yjnkhm",
+      "word": "debate",
+      "pronunciations": [
+        {
+          "id": "p_mxw3tjl5_cfdafi",
+          "label": "",
+          "shortcuts": "d @ 1 b ay t",
+          "ipa": "dəˈbeɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3tpo4_d6epzu",
+      "word": "debt",
+      "pronunciations": [
+        {
+          "id": "p_mxw3tpo4_jfemby",
+          "label": "",
+          "shortcuts": "d e t",
+          "ipa": "dɛt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3txg7_co9rft",
+      "word": "decade",
+      "pronunciations": [
+        {
+          "id": "p_mxw3txg7_ts539f",
+          "label": "",
+          "shortcuts": "1 d e k ay d",
+          "ipa": "ˈdɛkeɪd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxw3uio3_2bsxid",
+      "word": "decide",
+      "pronunciations": [
+        {
+          "id": "p_mxw3uio3_tik4m7",
+          "label": "",
+          "shortcuts": "d @ 1 s ie d",
+          "ipa": "dəˈsaɪd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwrsuev_tj65k5",
+      "word": "decision",
+      "pronunciations": [
+        {
+          "id": "p_mxwrsuev_a1wpm2",
+          "label": "",
+          "shortcuts": "d @ 1 s i zh @ n",
+          "ipa": "dəˈsɪʒən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwzbir3_xm4l91",
+      "word": "deck",
+      "pronunciations": [
+        {
+          "id": "p_mxwzbir3_n7t99s",
+          "label": "",
+          "shortcuts": "d e k",
+          "ipa": "dɛk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwzbtim_sqsx9i",
+      "word": "declare",
+      "pronunciations": [
+        {
+          "id": "p_mxwzbtim_uuve9a",
+          "label": "",
+          "shortcuts": "d @ 1 k l a@",
+          "ipa": "dəˈklɛə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwzbzgi_dbx3oi",
+      "word": "decline",
+      "pronunciations": [
+        {
+          "id": "p_mxwzbzgi_u80hii",
+          "label": "",
+          "shortcuts": "d @ 1 k l ie n",
+          "ipa": "dəˈklaɪn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwzd4wl_dq2aqi",
+      "word": "decrease",
+      "pronunciations": [
+        {
+          "id": "p_mxwzd4wl_49gx8l",
+          "label": "",
+          "shortcuts": "d @ 1 k r ee s",
+          "ipa": "dəˈkɹiːs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwzdeea_zmkhxs",
+      "word": "decrease",
+      "pronunciations": [
+        {
+          "id": "p_mxwzdeea_cfc6u0",
+          "label": "",
+          "shortcuts": "1 d ee k r ee s",
+          "ipa": "ˈdiːkɹiːs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwzdry8_fuw4eb",
+      "word": "deep",
+      "pronunciations": [
+        {
+          "id": "p_mxwzdry8_uvu4rm",
+          "label": "",
+          "shortcuts": "d ee p",
+          "ipa": "diːp"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwzdwza_5khh3d",
+      "word": "deeply",
+      "pronunciations": [
+        {
+          "id": "p_mxwzdwza_qbzr2h",
+          "label": "",
+          "shortcuts": "1 d ee p - l ee",
+          "ipa": "ˈdiːp.liː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwze39n_9gj6eh",
+      "word": "deer",
+      "pronunciations": [
+        {
+          "id": "p_mxwze39n_rpvaaf",
+          "label": "",
+          "shortcuts": "d e@",
+          "ipa": "dɪə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwzews5_ux7pfh",
+      "word": "defeat",
+      "pronunciations": [
+        {
+          "id": "p_mxwzews5_7h7kxo",
+          "label": "",
+          "shortcuts": "d @ 1 f ee t",
+          "ipa": "dəˈfiːt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwzf96g_f7j2qx",
+      "word": "defend",
+      "pronunciations": [
+        {
+          "id": "p_mxwzf96g_vjbw7f",
+          "label": "",
+          "shortcuts": "d @ 1 f e n d",
+          "ipa": "dəˈfɛnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwzfmvi_5vjc91",
+      "word": "defendant",
+      "pronunciations": [
+        {
+          "id": "p_mxwzfmvi_q7r7rp",
+          "label": "",
+          "shortcuts": "d @ 1 f e n d @ n t",
+          "ipa": "dəˈfɛndənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwzg28q_s35s72",
+      "word": "defence|defense",
+      "pronunciations": [
+        {
+          "id": "p_mxwzg28q_bo5j0n",
+          "label": "",
+          "shortcuts": "d @ 1 f e n s",
+          "ipa": "dəˈfɛns"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwzg94w_bh1nal",
+      "word": "defensive",
+      "pronunciations": [
+        {
+          "id": "p_mxwzg94w_ccjg2t",
+          "label": "",
+          "shortcuts": "d @ 1 f e n s i v",
+          "ipa": "dəˈfɛnsɪv"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwzgue5_o1knt0",
+      "word": "deficit",
+      "pronunciations": [
+        {
+          "id": "p_mxwzgue5_8cm9jw",
+          "label": "",
+          "shortcuts": "1 d e f i s i t",
+          "ipa": "ˈdɛfɪsɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwzh32o_yfds1l",
+      "word": "define",
+      "pronunciations": [
+        {
+          "id": "p_mxwzh32o_gdv9ot",
+          "label": "",
+          "shortcuts": "d @ 1 f ie n",
+          "ipa": "dəˈfaɪn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwzhgiw_ihjr4y",
+      "word": "definitely",
+      "pronunciations": [
+        {
+          "id": "p_mxwzhgiw_qyokj5",
+          "label": "",
+          "shortcuts": "1 d e f i n @ t l ee",
+          "ipa": "ˈdɛfɪnətliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwzkqc2_t08kng",
+      "word": "definition",
+      "pronunciations": [
+        {
+          "id": "p_mxwzkqc2_9xn19p",
+          "label": "",
+          "shortcuts": "2 d e f @ 1 n i sh @ n",
+          "ipa": "ˌdɛfəˈnɪʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwzkykt_qh1v4r",
+      "word": "degree",
+      "pronunciations": [
+        {
+          "id": "p_mxwzkykt_z47vjo",
+          "label": "",
+          "shortcuts": "d i 1 g r ee",
+          "ipa": "dɪˈɡɹiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwzl7vz_4g2pxc",
+      "word": "delay",
+      "pronunciations": [
+        {
+          "id": "p_mxwzl7vz_4vt920",
+          "label": "",
+          "shortcuts": "d @ 1 l ay",
+          "ipa": "dəˈleɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwzlgyu_be55vg",
+      "word": "deliver",
+      "pronunciations": [
+        {
+          "id": "p_mxwzlgyu_rapv6h",
+          "label": "",
+          "shortcuts": "d @ 1 l i v @",
+          "ipa": "dəˈlɪvə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxwzpr4t_5fulkk",
+      "word": "demand",
+      "pronunciations": [
+        {
+          "id": "p_mxwzpr4t_y6ga13",
+          "label": "",
+          "shortcuts": "d i 1 m aa n d",
+          "ipa": "dɪˈmɑːnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5hgjh_d92rf0",
+      "word": "democracy",
+      "pronunciations": [
+        {
+          "id": "p_mxx5hgjh_g5x8td",
+          "label": "",
+          "shortcuts": "d i 1 m o k r @ s ee",
+          "ipa": "dɪˈmɒkɹəsiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5hwb0_w9x5yo",
+      "word": "democrat",
+      "pronunciations": [
+        {
+          "id": "p_mxx5hwb0_gf0f6o",
+          "label": "",
+          "shortcuts": "1 d e m @ k r a t",
+          "ipa": "ˈdɛməkɹæt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5imoj_t509f2",
+      "word": "democratic",
+      "pronunciations": [
+        {
+          "id": "p_mxx5imoj_jnzeu0",
+          "label": "",
+          "shortcuts": "d i m @ 1 k r a t i k",
+          "ipa": "dɪməˈkɹætɪk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5j13i_gkurwk",
+      "word": "demonstrate",
+      "pronunciations": [
+        {
+          "id": "p_mxx5j13i_6vxofb",
+          "label": "",
+          "shortcuts": "1 d e m @ n s t r ay t",
+          "ipa": "ˈdɛmənstɹeɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5j8h8_0w38m5",
+      "word": "demonstration",
+      "pronunciations": [
+        {
+          "id": "p_mxx5j8h8_ruh8ex",
+          "label": "",
+          "shortcuts": "2 d e m @ n 1 s t r ay sh @ n",
+          "ipa": "ˌdɛmənˈstɹeɪʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5jdyx_7d2umd",
+      "word": "deny",
+      "pronunciations": [
+        {
+          "id": "p_mxx5jdyx_qkkg7d",
+          "label": "",
+          "shortcuts": "d i 1 n ie",
+          "ipa": "dɪˈnaɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5jmgi_w8sxw5",
+      "word": "department",
+      "pronunciations": [
+        {
+          "id": "p_mxx5jmgi_ecx7kk",
+          "label": "",
+          "shortcuts": "d @ 1 p aa t m @ n t",
+          "ipa": "dəˈpɑːtmənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5k0ol_opr6b5",
+      "word": "depend",
+      "pronunciations": [
+        {
+          "id": "p_mxx5k0ol_6rsm23",
+          "label": "",
+          "shortcuts": "d i 1 p e n d",
+          "ipa": "dɪˈpɛnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5kq6k_3nzgi0",
+      "word": "dependent",
+      "pronunciations": [
+        {
+          "id": "p_mxx5kq6k_hqrxnx",
+          "label": "",
+          "shortcuts": "d i 1 p e n d @ n t",
+          "ipa": "dɪˈpɛndənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5kxy7_iq2dr7",
+      "word": "depending",
+      "pronunciations": [
+        {
+          "id": "p_mxx5kxy7_a8d3jj",
+          "label": "",
+          "shortcuts": "d i 1 p e n d i n g",
+          "ipa": "dɪˈpɛndɪnɡ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5l6hl_23b1yl",
+      "word": "depict",
+      "pronunciations": [
+        {
+          "id": "p_mxx5l6hl_8zznhx",
+          "label": "",
+          "shortcuts": "d @ 1 p i k t",
+          "ipa": "dəˈpɪkt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5li1s_s2ttbp",
+      "word": "depression",
+      "pronunciations": [
+        {
+          "id": "p_mxx5li1s_uc0j6t",
+          "label": "",
+          "shortcuts": "d i 1 p r e sh @ n",
+          "ipa": "dɪˈpɹɛʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5lx3x_egpbqi",
+      "word": "depth",
+      "pronunciations": [
+        {
+          "id": "p_mxx5lx3x_w2b48a",
+          "label": "",
+          "shortcuts": "d e p th",
+          "ipa": "dɛpθ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5mc3a_eqs4n3",
+      "word": "deputy",
+      "pronunciations": [
+        {
+          "id": "p_mxx5mc3a_8j3ags",
+          "label": "",
+          "shortcuts": "1 d e p y uu t ee",
+          "ipa": "ˈdɛpjʊtiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5mjvt_wsbkvg",
+      "word": "derive",
+      "pronunciations": [
+        {
+          "id": "p_mxx5mjvt_njsk5q",
+          "label": "",
+          "shortcuts": "d @ 1 r ie v",
+          "ipa": "dəˈɹaɪv"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5n479_o6rpl0",
+      "word": "describe",
+      "pronunciations": [
+        {
+          "id": "p_mxx5n479_pwdn8l",
+          "label": "",
+          "shortcuts": "d i 1 s k r ie b",
+          "ipa": "dɪˈskɹaɪb"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5ncs1_txqxwr",
+      "word": "description",
+      "pronunciations": [
+        {
+          "id": "p_mxx5ncs1_vdn0sc",
+          "label": "",
+          "shortcuts": "d i 1 s k r i p sh @ n",
+          "ipa": "dɪˈskɹɪpʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5nn4p_vc9qo8",
+      "word": "desert",
+      "pronunciations": [
+        {
+          "id": "p_mxx5nn4p_xk0bw1",
+          "label": "",
+          "shortcuts": "d @ 1 z ur t",
+          "ipa": "dəˈzɜːt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5ns4b_b03ru3",
+      "word": "desert",
+      "pronunciations": [
+        {
+          "id": "p_mxx5ns4b_y4ytcp",
+          "label": "",
+          "shortcuts": "1 d e z @ t",
+          "ipa": "ˈdɛzət"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5o60t_tz8je1",
+      "word": "deserve",
+      "pronunciations": [
+        {
+          "id": "p_mxx5o60t_b97ttw",
+          "label": "",
+          "shortcuts": "d i 1 s ur v",
+          "ipa": "dɪˈsɜːv"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5odcp_ey3wxi",
+      "word": "design",
+      "pronunciations": [
+        {
+          "id": "p_mxx5odcp_nuqb51",
+          "label": "",
+          "shortcuts": "d @ 1 z ie n",
+          "ipa": "dəˈzaɪn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5ogyr_1rkmsv",
+      "word": "designer",
+      "pronunciations": [
+        {
+          "id": "p_mxx5ogyr_yn9seb",
+          "label": "",
+          "shortcuts": "d @ 1 z ie n @",
+          "ipa": "dəˈzaɪnə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5oneq_9wajo1",
+      "word": "desire",
+      "pronunciations": [
+        {
+          "id": "p_mxx5oneq_o9raso",
+          "label": "",
+          "shortcuts": "d i 1 s ie @",
+          "ipa": "dɪˈsaɪə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5osqd_2d57y5",
+      "word": "desk",
+      "pronunciations": [
+        {
+          "id": "p_mxx5osqd_dxslpt",
+          "label": "",
+          "shortcuts": "d e s k",
+          "ipa": "dɛsk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5patb_n7m4l2",
+      "word": "desperate",
+      "pronunciations": [
+        {
+          "id": "p_mxx5patb_cjn9fb",
+          "label": "",
+          "shortcuts": "1 d e s p @ r @ t",
+          "ipa": "ˈdɛspəɹət"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5phg6_fdobtl",
+      "word": "despite",
+      "pronunciations": [
+        {
+          "id": "p_mxx5phg6_sev84v",
+          "label": "",
+          "shortcuts": "d @ 1 s p ie t",
+          "ipa": "dəˈspaɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5pqh7_tklryl",
+      "word": "destroy",
+      "pronunciations": [
+        {
+          "id": "p_mxx5pqh7_vit2yh",
+          "label": "",
+          "shortcuts": "d i 1 s t r oy",
+          "ipa": "dɪˈstɹɔɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5q37z_2ei786",
+      "word": "destruction",
+      "pronunciations": [
+        {
+          "id": "p_mxx5q37z_anptco",
+          "label": "",
+          "shortcuts": "d i 1 s t r uh k sh @ n",
+          "ipa": "dɪˈstɹʌkʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5qaih_uzuzl2",
+      "word": "detail",
+      "pronunciations": [
+        {
+          "id": "p_mxx5qaih_j2kboo",
+          "label": "",
+          "shortcuts": "1 d ee t ay l",
+          "ipa": "ˈdiːteɪl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5qdgi_5yeu05",
+      "word": "detailed",
+      "pronunciations": [
+        {
+          "id": "p_mxx5qdgi_465dar",
+          "label": "",
+          "shortcuts": "1 d ee t ay l d",
+          "ipa": "ˈdiːteɪld"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5qjol_ewt3gb",
+      "word": "detect",
+      "pronunciations": [
+        {
+          "id": "p_mxx5qjol_fv31bf",
+          "label": "",
+          "shortcuts": "d @ 1 t e k t",
+          "ipa": "dəˈtɛkt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5qyz1_ywxfot",
+      "word": "determine",
+      "pronunciations": [
+        {
+          "id": "p_mxx5qyz1_utu4xm",
+          "label": "",
+          "shortcuts": "d i 1 t ur m i n",
+          "ipa": "dɪˈtɜːmɪn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5rbbx_w3bgb6",
+      "word": "develop",
+      "pronunciations": [
+        {
+          "id": "p_mxx5rbbx_o6nryr",
+          "label": "",
+          "shortcuts": "d @ 1 v e l @ p",
+          "ipa": "dəˈvɛləp"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5rfh1_i3oh2f",
+      "word": "developing",
+      "pronunciations": [
+        {
+          "id": "p_mxx5rfh1_bdnwe0",
+          "label": "",
+          "shortcuts": "d @ 1 v e l @ p i ng",
+          "ipa": "dəˈvɛləpɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5rnyl_99o5x9",
+      "word": "development",
+      "pronunciations": [
+        {
+          "id": "p_mxx5rnyl_1shg0v",
+          "label": "",
+          "shortcuts": "d @ 1 v e l @ p m @ n t",
+          "ipa": "dəˈvɛləpmənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5rvr4_z9anc0",
+      "word": "device",
+      "pronunciations": [
+        {
+          "id": "p_mxx5rvr4_q7wxqv",
+          "label": "",
+          "shortcuts": "d @ 1 v ie s",
+          "ipa": "dəˈvaɪs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5sd2p_3dxm7q",
+      "word": "devote",
+      "pronunciations": [
+        {
+          "id": "p_mxx5sd2p_d8mjou",
+          "label": "",
+          "shortcuts": "d i 1 v oh t",
+          "ipa": "dɪˈvəʊt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5t30b_d7fyxe",
+      "word": "dialogue",
+      "pronunciations": [
+        {
+          "id": "p_mxx5t30b_0tge85",
+          "label": "",
+          "shortcuts": "1 d ie @ l o g",
+          "ipa": "ˈdaɪəlɒɡ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5tuf3_sbcsb3",
+      "word": "die",
+      "pronunciations": [
+        {
+          "id": "p_mxx5tuf3_ofd146",
+          "label": "",
+          "shortcuts": "d ie",
+          "ipa": "daɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5ufq8_btglv0",
+      "word": "diet",
+      "pronunciations": [
+        {
+          "id": "p_mxx5ufq8_87cww0",
+          "label": "",
+          "shortcuts": "1 d ie @ t",
+          "ipa": "ˈdaɪət"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5ur69_p5f3g9",
+      "word": "differ",
+      "pronunciations": [
+        {
+          "id": "p_mxx5ur69_pqvs0d",
+          "label": "",
+          "shortcuts": "1 d i f @",
+          "ipa": "ˈdɪfə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5uxix_dw0hff",
+      "word": "difference",
+      "pronunciations": [
+        {
+          "id": "p_mxx5uxix_mgv8mq",
+          "label": "",
+          "shortcuts": "1 d i f r @ n s",
+          "ipa": "ˈdɪfɹəns"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5v3q3_ignwa2",
+      "word": "different",
+      "pronunciations": [
+        {
+          "id": "p_mxx5v3q3_gluzfr",
+          "label": "",
+          "shortcuts": "1 d i f r @ n t",
+          "ipa": "ˈdɪfɹənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5v9ug_hwyb03",
+      "word": "differently",
+      "pronunciations": [
+        {
+          "id": "p_mxx5v9ug_ffh1dh",
+          "label": "",
+          "shortcuts": "1 d i f r @ n t l ee",
+          "ipa": "ˈdɪfɹəntliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5vehl_psovqs",
+      "word": "dig",
+      "pronunciations": [
+        {
+          "id": "p_mxx5vehl_6tpms3",
+          "label": "",
+          "shortcuts": "d i g",
+          "ipa": "dɪɡ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5vm99_q7hr30",
+      "word": "digital",
+      "pronunciations": [
+        {
+          "id": "p_mxx5vm99_u4n47e",
+          "label": "",
+          "shortcuts": "1 d i g i t @ l",
+          "ipa": "ˈdɪɡɪtəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5vwki_v53ejv",
+      "word": "dimension",
+      "pronunciations": [
+        {
+          "id": "p_mxx5vwki_qffrim",
+          "label": "",
+          "shortcuts": "d ie 1 m e n sh @ n",
+          "ipa": "daɪˈmɛnʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5w1km_97vjl8",
+      "word": "dining",
+      "pronunciations": [
+        {
+          "id": "p_mxx5w1km_mzfcl1",
+          "label": "",
+          "shortcuts": "1 d ie n i ng",
+          "ipa": "ˈdaɪnɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5w8v4_rwuj4t",
+      "word": "dinner",
+      "pronunciations": [
+        {
+          "id": "p_mxx5w8v4_2lex5q",
+          "label": "",
+          "shortcuts": "1 d i n @",
+          "ipa": "ˈdɪnə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5wpi6_paciho",
+      "word": "direct",
+      "pronunciations": [
+        {
+          "id": "p_mxx5wpi6_ozqbbb",
+          "label": "",
+          "shortcuts": "d ie 1 r e k t",
+          "ipa": "daɪˈɹɛkt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5wtb7_z6aq8z",
+      "word": "direction",
+      "pronunciations": [
+        {
+          "id": "p_mxx5wtb7_jbsui6",
+          "label": "",
+          "shortcuts": "d ie 1 r e k sh @ n",
+          "ipa": "daɪˈɹɛkʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5wyia_w1sti5",
+      "word": "directly",
+      "pronunciations": [
+        {
+          "id": "p_mxx5wyia_xw8ze5",
+          "label": "",
+          "shortcuts": "d ie 1 r e k t l ee",
+          "ipa": "daɪˈɹɛktliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5x2jm_vbm100",
+      "word": "director",
+      "pronunciations": [
+        {
+          "id": "p_mxx5x2jm_36mgz0",
+          "label": "",
+          "shortcuts": "d ie 1 r e k t @",
+          "ipa": "daɪˈɹɛktə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5x78l_wr3al1",
+      "word": "dirt",
+      "pronunciations": [
+        {
+          "id": "p_mxx5x78l_gcoxbt",
+          "label": "",
+          "shortcuts": "d ur t",
+          "ipa": "dɜːt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5xblj_wedgl2",
+      "word": "dirty",
+      "pronunciations": [
+        {
+          "id": "p_mxx5xblj_jnwlx4",
+          "label": "",
+          "shortcuts": "1 d ur t ee",
+          "ipa": "ˈdɜːtiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5xlhl_gdgvev",
+      "word": "disability",
+      "pronunciations": [
+        {
+          "id": "p_mxx5xlhl_oed569",
+          "label": "",
+          "shortcuts": "d i s @ 1 b i l @ t ee",
+          "ipa": "dɪsəˈbɪlətiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5xtoy_mwmnfx",
+      "word": "disagree",
+      "pronunciations": [
+        {
+          "id": "p_mxx5xtoy_qihpjv",
+          "label": "",
+          "shortcuts": "d i s - @ 1 g r ee",
+          "ipa": "dɪs.əˈɡɹiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5xzha_eeqhug",
+      "word": "disappear",
+      "pronunciations": [
+        {
+          "id": "p_mxx5xzha_9ades8",
+          "label": "",
+          "shortcuts": "d i s - @ 1 p e@",
+          "ipa": "dɪs.əˈpɪə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5yn6h_glupuw",
+      "word": "disaster",
+      "pronunciations": [
+        {
+          "id": "p_mxx5yn6h_2q0gtf",
+          "label": "",
+          "shortcuts": "d @ 1 z aa s t @",
+          "ipa": "dəˈzɑːstə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx5yxsx_esjf4x",
+      "word": "discipline",
+      "pronunciations": [
+        {
+          "id": "p_mxx5yxsx_lhvmpr",
+          "label": "",
+          "shortcuts": "1 d i s @ p l i n",
+          "ipa": "ˈdɪsəplɪn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx600n1_l7lc2c",
+      "word": "discourse",
+      "pronunciations": [
+        {
+          "id": "p_mxx600n1_ev4kww",
+          "label": "",
+          "shortcuts": "1 d i s - k aw s",
+          "ipa": "ˈdɪs.kɔːs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx60arv_bofu0x",
+      "word": "discourse",
+      "pronunciations": [
+        {
+          "id": "p_mxx60arv_fdg2se",
+          "label": "",
+          "shortcuts": "d i s - 1 k aw s",
+          "ipa": "dɪs.ˈkɔːs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx61atj_n08irx",
+      "word": "discover",
+      "pronunciations": [
+        {
+          "id": "p_mxx61atj_7j975t",
+          "label": "",
+          "shortcuts": "d i 1 s k uh v @",
+          "ipa": "dɪˈskʌvə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx61irn_est0hv",
+      "word": "discovery",
+      "pronunciations": [
+        {
+          "id": "p_mxx61irn_i1lu1j",
+          "label": "",
+          "shortcuts": "d i 1 s k uh v @ r ee",
+          "ipa": "dɪˈskʌvəɹiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx6227n_p3s3de",
+      "word": "discrimination",
+      "pronunciations": [
+        {
+          "id": "p_mxx6227n_uk6m4x",
+          "label": "",
+          "shortcuts": "d i 2 s k r i m @ 1 n ay sh @ n",
+          "ipa": "dɪˌskɹɪməˈneɪʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx62f6b_gbno7l",
+      "word": "discuss",
+      "pronunciations": [
+        {
+          "id": "p_mxx62f6b_pe0ac7",
+          "label": "",
+          "shortcuts": "d i 1 s k uh s",
+          "ipa": "dɪˈskʌs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx62io7_ksxks8",
+      "word": "discussion",
+      "pronunciations": [
+        {
+          "id": "p_mxx62io7_9tsihv",
+          "label": "",
+          "shortcuts": "d i 1 s k uh sh @ n",
+          "ipa": "dɪˈskʌʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx62w8n_wpylg9",
+      "word": "disease",
+      "pronunciations": [
+        {
+          "id": "p_mxx62w8n_vz3xrf",
+          "label": "",
+          "shortcuts": "d @ 1 z ee z",
+          "ipa": "dəˈziːz"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx62ze3_9bjtcr",
+      "word": "dish",
+      "pronunciations": [
+        {
+          "id": "p_mxx62ze3_3xd4sh",
+          "label": "",
+          "shortcuts": "d i sh",
+          "ipa": "dɪʃ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx63d19_9zg7pq",
+      "word": "dismiss",
+      "pronunciations": [
+        {
+          "id": "p_mxx63d19_ws5zmi",
+          "label": "",
+          "shortcuts": "d i s . 1 m i s",
+          "ipa": "dɪs.ˈmɪs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx64h4c_7s906s",
+      "word": "disorder",
+      "pronunciations": [
+        {
+          "id": "p_mxx64h4c_122rk5",
+          "label": "",
+          "shortcuts": "d i s - 1 aw d @",
+          "ipa": "dɪs.ˈɔːdə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx64ry4_48c4v5",
+      "word": "display",
+      "pronunciations": [
+        {
+          "id": "p_mxx64ry4_ldxqgw",
+          "label": "",
+          "shortcuts": "d i 1 s p l ay",
+          "ipa": "dɪˈspleɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx6538m_rz1dse",
+      "word": "dispute",
+      "pronunciations": [
+        {
+          "id": "p_mxx6538m_c1tf17",
+          "label": "",
+          "shortcuts": "d i 1 s p y oo t",
+          "ipa": "dɪˈspjuːt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx65eki_g68ku5",
+      "word": "distance",
+      "pronunciations": [
+        {
+          "id": "p_mxx65eki_nld7ts",
+          "label": "",
+          "shortcuts": "1 d i s t @ n s",
+          "ipa": "ˈdɪstəns"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7a7sg_mr3z0y",
+      "word": "distant",
+      "pronunciations": [
+        {
+          "id": "p_mxx7a7sg_w7teda",
+          "label": "",
+          "shortcuts": "1 d i s t @ n t",
+          "ipa": "ˈdɪstənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7b7z7_ovw0cj",
+      "word": "distinct",
+      "pronunciations": [
+        {
+          "id": "p_mxx7b7z7_7f8huy",
+          "label": "",
+          "shortcuts": "d i 1 s t i ng k t",
+          "ipa": "dɪˈstɪŋkt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7bien_jup4pu",
+      "word": "distinction",
+      "pronunciations": [
+        {
+          "id": "p_mxx7bien_1afhjc",
+          "label": "",
+          "shortcuts": "d i 1 s t i ng k sh @ n",
+          "ipa": "dɪˈstɪŋkʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7g2cx_cfhn0c",
+      "word": "distinguish",
+      "pronunciations": [
+        {
+          "id": "p_mxx7g2cx_nkicp9",
+          "label": "",
+          "shortcuts": "d i 1 s t i ng g w @ sh",
+          "ipa": "dɪˈstɪŋɡwəʃ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7ggrg_sxplpv",
+      "word": "distribute",
+      "pronunciations": [
+        {
+          "id": "p_mxx7ggrg_gabves",
+          "label": "",
+          "shortcuts": "d i 1 s t r i b y oo t",
+          "ipa": "dɪˈstɹɪbjuːt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7gx82_ijgkf1",
+      "word": "distribution",
+      "pronunciations": [
+        {
+          "id": "p_mxx7gx82_cdddl9",
+          "label": "",
+          "shortcuts": "2 d i s t r @ 1 b y oo sh @ n",
+          "ipa": "ˌdɪstɹəˈbjuːʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7jlt6_nkbh35",
+      "word": "district",
+      "pronunciations": [
+        {
+          "id": "p_mxx7jlt6_o51eq5",
+          "label": "",
+          "shortcuts": "1 d i s t r i k t",
+          "ipa": "ˈdɪstɹɪkt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7kvme_vwejlg",
+      "word": "diverse",
+      "pronunciations": [
+        {
+          "id": "p_mxx7kvme_cg81sv",
+          "label": "",
+          "shortcuts": "d ie 1 v ur s",
+          "ipa": "daɪˈvɜːs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7la8b_4siwii",
+      "word": "diversity",
+      "pronunciations": [
+        {
+          "id": "p_mxx7la8b_x1qmm1",
+          "label": "",
+          "shortcuts": "d ie 1 v ur s @ t ee",
+          "ipa": "daɪˈvɜːsətiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7lpgx_ffq2a8",
+      "word": "divide",
+      "pronunciations": [
+        {
+          "id": "p_mxx7lpgx_3j794m",
+          "label": "",
+          "shortcuts": "d i 1 v ie d",
+          "ipa": "dɪˈvaɪd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7oh24_2xk26q",
+      "word": "division",
+      "pronunciations": [
+        {
+          "id": "p_mxx7oh24_yfo5vd",
+          "label": "",
+          "shortcuts": "d i 1 v i zh @ n",
+          "ipa": "dɪˈvɪʒən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7ou6r_byg1jy",
+      "word": "divorce",
+      "pronunciations": [
+        {
+          "id": "p_mxx7ou6r_ixqve4",
+          "label": "",
+          "shortcuts": "d @ 1 v aw s",
+          "ipa": "dəˈvɔːs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7pdxf_7hxmuo",
+      "word": "DNA",
+      "pronunciations": [
+        {
+          "id": "p_mxx7pdxf_ugfku5",
+          "label": "",
+          "shortcuts": "2 d ee - e n - 1 ay",
+          "ipa": "ˌdiː.ɛn.ˈeɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7ph8e_hcsi6v",
+      "word": "do",
+      "pronunciations": [
+        {
+          "id": "p_mxx7ph8e_vtltrp",
+          "label": "",
+          "shortcuts": "d oo",
+          "ipa": "duː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7q5n3_27j53z",
+      "word": "doctor",
+      "pronunciations": [
+        {
+          "id": "p_mxx7q5n3_5r035j",
+          "label": "",
+          "shortcuts": "1 d o k t @",
+          "ipa": "ˈdɒktə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7x2x5_g18u8j",
+      "word": "document",
+      "pronunciations": [
+        {
+          "id": "p_mxx7x2x5_50uul9",
+          "label": "",
+          "shortcuts": "1 d o k y oo m @ n t",
+          "ipa": "ˈdɒkjuːmənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7x7z3_3u42ox",
+      "word": "document",
+      "pronunciations": [
+        {
+          "id": "p_mxx7x7z3_302y06",
+          "label": "",
+          "shortcuts": "1 d o k y oo m e n t",
+          "ipa": "ˈdɒkjuːmɛnt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7xd6k_0ffhkg",
+      "word": "dog",
+      "pronunciations": [
+        {
+          "id": "p_mxx7xd6k_u24ztd",
+          "label": "",
+          "shortcuts": "d o g",
+          "ipa": "dɒɡ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7xky7_n343g8",
+      "word": "domestic",
+      "pronunciations": [
+        {
+          "id": "p_mxx7xky7_xvcuxv",
+          "label": "",
+          "shortcuts": "d @ 1 m e s t i k",
+          "ipa": "dəˈmɛstɪk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7xu0m_h5f3gp",
+      "word": "dominant",
+      "pronunciations": [
+        {
+          "id": "p_mxx7xu0m_ochhsp",
+          "label": "",
+          "shortcuts": "1 d o m i n @ n t",
+          "ipa": "ˈdɒmɪnənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7yixd_0tvnpq",
+      "word": "dominate",
+      "pronunciations": [
+        {
+          "id": "p_mxx7yixd_a3vl9f",
+          "label": "",
+          "shortcuts": "1 d o m @ n ay t",
+          "ipa": "ˈdɒməneɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7ym4m_hz47te",
+      "word": "door",
+      "pronunciations": [
+        {
+          "id": "p_mxx7ym4m_cy9owq",
+          "label": "",
+          "shortcuts": "d aw",
+          "ipa": "dɔː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7yt18_ds8zmc",
+      "word": "double",
+      "pronunciations": [
+        {
+          "id": "p_mxx7yt18_rrsf45",
+          "label": "",
+          "shortcuts": "1 d uh b @ l",
+          "ipa": "ˈdʌbəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7yxay_pbrtto",
+      "word": "doubt",
+      "pronunciations": [
+        {
+          "id": "p_mxx7yxay_eje9ca",
+          "label": "",
+          "shortcuts": "d ow t",
+          "ipa": "daʊt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7z0hb_4g1vhh",
+      "word": "down",
+      "pronunciations": [
+        {
+          "id": "p_mxx7z0hb_aqs37e",
+          "label": "",
+          "shortcuts": "d ow n",
+          "ipa": "daʊn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7zbh5_uo0kwk",
+      "word": "downtown",
+      "pronunciations": [
+        {
+          "id": "p_mxx7zbh5_voxt7r",
+          "label": "",
+          "shortcuts": "2 d ow n 1 t ow n",
+          "ipa": "ˌdaʊnˈtaʊn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx7zj4l_uqor25",
+      "word": "dozen",
+      "pronunciations": [
+        {
+          "id": "p_mxx7zj4l_leikrn",
+          "label": "",
+          "shortcuts": "1 d uh z @ n",
+          "ipa": "ˈdʌzən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx800tm_y8u0qq",
+      "word": "draft|draught",
+      "pronunciations": [
+        {
+          "id": "p_mxx800tm_s9wsus",
+          "label": "",
+          "shortcuts": "d r aa f t",
+          "ipa": "dɹɑːft"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx803y4_gqcom8",
+      "word": "drag",
+      "pronunciations": [
+        {
+          "id": "p_mxx803y4_wkwpbx",
+          "label": "",
+          "shortcuts": "d r a g",
+          "ipa": "dɹæɡ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx80auq_ngndqf",
+      "word": "drama",
+      "pronunciations": [
+        {
+          "id": "p_mxx80auq_ajnres",
+          "label": "",
+          "shortcuts": "1 d r aa m @",
+          "ipa": "ˈdɹɑːmə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx80h6h_1fpaeb",
+      "word": "dramatic",
+      "pronunciations": [
+        {
+          "id": "p_mxx80h6h_i9q17a",
+          "label": "",
+          "shortcuts": "d r @ 1 m a t i k",
+          "ipa": "dɹəˈmætɪk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx80oe7_dbmkkw",
+      "word": "dramatically",
+      "pronunciations": [
+        {
+          "id": "p_mxx80oe7_t56f76",
+          "label": "",
+          "shortcuts": "d r @ 1 m a t i k - lee",
+          "ipa": "dɹəˈmætɪk.lee"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx80rl3_yicnro",
+      "word": "draw",
+      "pronunciations": [
+        {
+          "id": "p_mxx80rl3_8dlxcy",
+          "label": "",
+          "shortcuts": "d r aw",
+          "ipa": "dɹɔː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx8146a_bqbmot",
+      "word": "drawing",
+      "pronunciations": [
+        {
+          "id": "p_mxx8146a_jqp1lk",
+          "label": "",
+          "shortcuts": "1 d r aw . i ng",
+          "ipa": "ˈdɹɔː.ɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx81aii_b8o4wd",
+      "word": "dream",
+      "pronunciations": [
+        {
+          "id": "p_mxx81aii_44qfo6",
+          "label": "",
+          "shortcuts": "d r ee m",
+          "ipa": "dɹiːm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx81fcl_n87kwa",
+      "word": "dress",
+      "pronunciations": [
+        {
+          "id": "p_mxx81fcl_ptft5k",
+          "label": "",
+          "shortcuts": "d r e s",
+          "ipa": "dɹɛs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx81m2q_pvm7ma",
+      "word": "drink",
+      "pronunciations": [
+        {
+          "id": "p_mxx81m2q_jk32m1",
+          "label": "",
+          "shortcuts": "d r i ng k",
+          "ipa": "dɹɪŋk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx81rww_4g6n4q",
+      "word": "drive",
+      "pronunciations": [
+        {
+          "id": "p_mxx81rww_oifps0",
+          "label": "",
+          "shortcuts": "d r ie v",
+          "ipa": "dɹaɪv"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx81wbo_dqn98v",
+      "word": "driver",
+      "pronunciations": [
+        {
+          "id": "p_mxx81wbo_6e0jbn",
+          "label": "",
+          "shortcuts": "1 d r ie v @",
+          "ipa": "ˈdɹaɪvə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx824yc_qr0mk9",
+      "word": "drop",
+      "pronunciations": [
+        {
+          "id": "p_mxx824yc_1rjxkq",
+          "label": "",
+          "shortcuts": "d r o p",
+          "ipa": "dɹɒp"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx82a2l_qwwl7d",
+      "word": "drug",
+      "pronunciations": [
+        {
+          "id": "p_mxx82a2l_b5a7eh",
+          "label": "",
+          "shortcuts": "d r uh g",
+          "ipa": "dɹʌɡ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx82dse_a9kbxp",
+      "word": "dry",
+      "pronunciations": [
+        {
+          "id": "p_mxx82dse_aw79p6",
+          "label": "",
+          "shortcuts": "d r ie",
+          "ipa": "dɹaɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx82lle_xkmvae",
+      "word": "due",
+      "pronunciations": [
+        {
+          "id": "p_mxx82lle_nqjj5y",
+          "label": "",
+          "shortcuts": "j oo",
+          "ipa": "dʒuː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx82ukk_tslxvg",
+      "word": "during",
+      "pronunciations": [
+        {
+          "id": "p_mxx82ukk_g6zi51",
+          "label": "",
+          "shortcuts": "1 j o@ r i n g",
+          "ipa": "ˈdʒʊəɹɪnɡ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx82xol_o7yu4e",
+      "word": "dust",
+      "pronunciations": [
+        {
+          "id": "p_mxx82xol_2zd3uz",
+          "label": "",
+          "shortcuts": "d uh s t",
+          "ipa": "dʌst"
+        }
+      ]
+    },
+    {
+      "id": "w_mxx835nb_88fnna",
+      "word": "duty",
+      "pronunciations": [
+        {
+          "id": "p_mxx835nb_io9k7a",
+          "label": "",
+          "shortcuts": "1 j oo t ee",
+          "ipa": "ˈdʒuːtiː"
         }
       ]
     }
