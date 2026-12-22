@@ -8,3 +8,14 @@ https://www.ef.com/wwen/english-resources/english-vocabulary/top-3000-words/ Wor
 4. ✓ cabin - cycle
 5. ✓ dad - duty
 6. ✓ each - eye
+
+# Pronunciation rules/choices
+
+1. CURE vowel merged with force in some words like sure or poor.
+2. happY vowel always tense
+3. "ation" pronunciation stressing at "ay" with secondary stress for the first/second syllables by situation.
+4. STRUT 100% stressed, schwa for any unstressed
+5. Noun/verb distinctions like re-CORD and RE-cord
+6. TRAP-BATH categorisation, eg ask, bath, chance, class vs classical, plastic, gas
+7. TH (voiced) as "dh" voiceless "th"
+8. /ɹ/ not /r/ (alveolar/postalveolar approximant)
