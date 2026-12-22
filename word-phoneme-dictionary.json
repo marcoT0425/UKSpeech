@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-21T12:00:10.103Z",
+  "exportedAt": "2026-12-22T03:58:44.858Z",
   "phonemes": [
     {
       "id": "ph_mxuhrmj7_ljfo1b",
@@ -10435,6 +10435,1998 @@
           "label": "",
           "shortcuts": "1 j oo t ee",
           "ipa": "ˈdʒuːtiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxdcnvk_ll58l2",
+      "word": "each",
+      "pronunciations": [
+        {
+          "id": "p_mxxdcnvk_q8vvfv",
+          "label": "",
+          "shortcuts": "ee ch",
+          "ipa": "iːtʃ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxdcvfq_xf53fv",
+      "word": "eager",
+      "pronunciations": [
+        {
+          "id": "p_mxxdcvfq_tpttik",
+          "label": "",
+          "shortcuts": "1 ee g @",
+          "ipa": "ˈiːɡə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxdd0rf_9tmse8",
+      "word": "ear",
+      "pronunciations": [
+        {
+          "id": "p_mxxdd0rf_s4v4fe",
+          "label": "",
+          "shortcuts": "e@",
+          "ipa": "ɪə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxdd5wl_o1kfi9",
+      "word": "early",
+      "pronunciations": [
+        {
+          "id": "p_mxxdd5wl_cut3fq",
+          "label": "",
+          "shortcuts": "1 ur l ee",
+          "ipa": "ˈɜːliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxdd8ol_7ol9e5",
+      "word": "earn",
+      "pronunciations": [
+        {
+          "id": "p_mxxdd8ol_o0fp5d",
+          "label": "",
+          "shortcuts": "ur n",
+          "ipa": "ɜːn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxdor91_ur26ur",
+      "word": "earnings",
+      "pronunciations": [
+        {
+          "id": "p_mxxdor91_0kt0si",
+          "label": "",
+          "shortcuts": "1 ur n i ng z",
+          "ipa": "ˈɜːnɪŋz"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxdoufe_b9vo1i",
+      "word": "earth",
+      "pronunciations": [
+        {
+          "id": "p_mxxdoufe_5l6o70",
+          "label": "",
+          "shortcuts": "ur th",
+          "ipa": "ɜːθ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxdoznt_zy8kj7",
+      "word": "ease",
+      "pronunciations": [
+        {
+          "id": "p_mxxdoznt_9d8umn",
+          "label": "",
+          "shortcuts": "ee z",
+          "ipa": "iːz"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxduiqx_6lvvzi",
+      "word": "easily",
+      "pronunciations": [
+        {
+          "id": "p_mxxduiqx_737f66",
+          "label": "",
+          "shortcuts": "1 ee z i l ee",
+          "ipa": "ˈiːzɪliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxduogh_pdepce",
+      "word": "east",
+      "pronunciations": [
+        {
+          "id": "p_mxxduogh_9kir2a",
+          "label": "",
+          "shortcuts": "ee s t",
+          "ipa": "iːst"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxdzx72_hnmp95",
+      "word": "eastern",
+      "pronunciations": [
+        {
+          "id": "p_mxxdzx72_vv41df",
+          "label": "",
+          "shortcuts": "1 ee s t @ n",
+          "ipa": "ˈiːstən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxe0214_6z5vf6",
+      "word": "easy",
+      "pronunciations": [
+        {
+          "id": "p_mxxe0214_eux1hx",
+          "label": "",
+          "shortcuts": "1 ee z ee",
+          "ipa": "ˈiːziː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxe11m4_srqdj6",
+      "word": "eat",
+      "pronunciations": [
+        {
+          "id": "p_mxxe11m4_h7db01",
+          "label": "",
+          "shortcuts": "ee t",
+          "ipa": "iːt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxe1dod_1ldp2v",
+      "word": "economic",
+      "pronunciations": [
+        {
+          "id": "p_mxxe1dod_c5j3hq",
+          "label": "",
+          "shortcuts": "ee k @ 1 n o m i k",
+          "ipa": "iːkəˈnɒmɪk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxe1hpq_byem2b",
+      "word": "economics",
+      "pronunciations": [
+        {
+          "id": "p_mxxe1hpq_mz33r6",
+          "label": "",
+          "shortcuts": "ee k @ 1 n o m i k s",
+          "ipa": "iːkəˈnɒmɪks"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxe1xba_y2xe4z",
+      "word": "economist",
+      "pronunciations": [
+        {
+          "id": "p_mxxe1xba_7he10f",
+          "label": "",
+          "shortcuts": "i 1 k o n @ m i s t",
+          "ipa": "ɪˈkɒnəmɪst"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxe25ae_rhxugu",
+      "word": "economy",
+      "pronunciations": [
+        {
+          "id": "p_mxxe25af_v8evsm",
+          "label": "",
+          "shortcuts": "i 1 k o n @ m ee",
+          "ipa": "ɪˈkɒnəmiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxe5bmz_vwhxd1",
+      "word": "edge",
+      "pronunciations": [
+        {
+          "id": "p_mxxe5bmz_1fnllk",
+          "label": "",
+          "shortcuts": "e j",
+          "ipa": "ɛdʒ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxe5kow_fgd2oe",
+      "word": "edition",
+      "pronunciations": [
+        {
+          "id": "p_mxxe5kow_sf8chr",
+          "label": "",
+          "shortcuts": "@ 1 d i sh @ n",
+          "ipa": "əˈdɪʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxe5whg_qwgv6y",
+      "word": "editor",
+      "pronunciations": [
+        {
+          "id": "p_mxxe5whg_xbflyx",
+          "label": "",
+          "shortcuts": "1 e d i t @",
+          "ipa": "ˈɛdɪtə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxe6eoj_fux5ay",
+      "word": "educate",
+      "pronunciations": [
+        {
+          "id": "p_mxxe6eoj_wf26d4",
+          "label": "",
+          "shortcuts": "1 e j @ k ay t",
+          "ipa": "ˈɛdʒəkeɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxe6mn3_agv12o",
+      "word": "education",
+      "pronunciations": [
+        {
+          "id": "p_mxxe6mn3_kyeynj",
+          "label": "",
+          "shortcuts": "2 e j @ 1 k ay sh @ n",
+          "ipa": "ˌɛdʒəˈkeɪʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxe6vlr_b2a7fr",
+      "word": "educational",
+      "pronunciations": [
+        {
+          "id": "p_mxxe6vls_6fyu8w",
+          "label": "",
+          "shortcuts": "2 e j @ 1 k ay sh @ n @ l",
+          "ipa": "ˌɛdʒəˈkeɪʃənəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxe77qt_3dn991",
+      "word": "educator",
+      "pronunciations": [
+        {
+          "id": "p_mxxe77qt_so5sa0",
+          "label": "",
+          "shortcuts": "1 e j @ k ay t @",
+          "ipa": "ˈɛdʒəkeɪtə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxe997q_w27cew",
+      "word": "effect",
+      "pronunciations": [
+        {
+          "id": "p_mxxe997q_ebywnf",
+          "label": "",
+          "shortcuts": "@ 1 f e k t",
+          "ipa": "əˈfɛkt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxe9e7b_1g4kjk",
+      "word": "effective",
+      "pronunciations": [
+        {
+          "id": "p_mxxe9e7b_f70rik",
+          "label": "",
+          "shortcuts": "@ 1 f e k t i v",
+          "ipa": "əˈfɛktɪv"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxe9jcz_3xgrgn",
+      "word": "effectively",
+      "pronunciations": [
+        {
+          "id": "p_mxxe9jcz_caw2fm",
+          "label": "",
+          "shortcuts": "@ 1 f e k t i v l ee",
+          "ipa": "əˈfɛktɪvliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxec0tc_lbhlqc",
+      "word": "efficiency",
+      "pronunciations": [
+        {
+          "id": "p_mxxec0tc_zosa9e",
+          "label": "",
+          "shortcuts": "@ 1 f i sh @ n s ee",
+          "ipa": "əˈfɪʃənsiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxecesk_1klpw2",
+      "word": "efficient",
+      "pronunciations": [
+        {
+          "id": "p_mxxecesk_oyzl50",
+          "label": "",
+          "shortcuts": "@ 1 f i sh @ n t",
+          "ipa": "əˈfɪʃənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxectdk_hwvdrx",
+      "word": "effort",
+      "pronunciations": [
+        {
+          "id": "p_mxxectdk_i1c3l9",
+          "label": "",
+          "shortcuts": "1 e f @ t",
+          "ipa": "ˈɛfət"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxed7m2_9gml1d",
+      "word": "egg",
+      "pronunciations": [
+        {
+          "id": "p_mxxed7m2_2oqmur",
+          "label": "",
+          "shortcuts": "e g",
+          "ipa": "ɛɡ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxeea53_5yqghj",
+      "word": "eight",
+      "pronunciations": [
+        {
+          "id": "p_mxxeea53_cyvt61",
+          "label": "",
+          "shortcuts": "ay t",
+          "ipa": "eɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxeh7fb_u5e7vd",
+      "word": "either",
+      "pronunciations": [
+        {
+          "id": "p_mxxeh7fb_or6oxm",
+          "label": "",
+          "shortcuts": "1 ie dh @",
+          "ipa": "ˈaɪðə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxehkmc_dnxz2u",
+      "word": "elderly",
+      "pronunciations": [
+        {
+          "id": "p_mxxehkmc_4l0oa7",
+          "label": "",
+          "shortcuts": "1 e l d @ l ee",
+          "ipa": "ˈɛldəliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxehoo5_sl8cbq",
+      "word": "elect",
+      "pronunciations": [
+        {
+          "id": "p_mxxehoo5_rz71xb",
+          "label": "",
+          "shortcuts": "@ 1 l e k t",
+          "ipa": "əˈlɛkt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxeiax2_7i9w8o",
+      "word": "election",
+      "pronunciations": [
+        {
+          "id": "p_mxxeiax2_trptgz",
+          "label": "",
+          "shortcuts": "@ 1 l e k sh @ n",
+          "ipa": "əˈlɛkʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxeii4s_9fea7x",
+      "word": "electric",
+      "pronunciations": [
+        {
+          "id": "p_mxxeii4s_vdup1k",
+          "label": "",
+          "shortcuts": "@ 1 l e k t r i k",
+          "ipa": "əˈlɛktɹɪk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxek5vp_ag8gpx",
+      "word": "electricity",
+      "pronunciations": [
+        {
+          "id": "p_mxxek5vq_y2sy07",
+          "label": "",
+          "shortcuts": "2 e l e k 1 t r i s @ t ee",
+          "ipa": "ˌɛlɛkˈtɹɪsətiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxeltcw_h0wr5d",
+      "word": "electronic",
+      "pronunciations": [
+        {
+          "id": "p_mxxeltcw_a0ytmn",
+          "label": "",
+          "shortcuts": "2 e l e k 1 t r o n i k",
+          "ipa": "ˌɛlɛkˈtɹɒnɪk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxem1nh_5g3aew",
+      "word": "element",
+      "pronunciations": [
+        {
+          "id": "p_mxxem1nh_youjs9",
+          "label": "",
+          "shortcuts": "1 e l @ m @ n t",
+          "ipa": "ˈɛləmənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxemp9w_pel2z2",
+      "word": "elementary",
+      "pronunciations": [
+        {
+          "id": "p_mxxemp9x_a2eqle",
+          "label": "",
+          "shortcuts": "2 e l @ 1 m e n t @ r ee",
+          "ipa": "ˌɛləˈmɛntəɹiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxenp2f_2vgjjh",
+      "word": "eliminate",
+      "pronunciations": [
+        {
+          "id": "p_mxxenp2f_mqa10k",
+          "label": "",
+          "shortcuts": "@ 1 l i m i n ay t",
+          "ipa": "əˈlɪmɪneɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxeo20l_zr700s",
+      "word": "elite",
+      "pronunciations": [
+        {
+          "id": "p_mxxeo20l_tdg8fv",
+          "label": "",
+          "shortcuts": "@ 1 l ee t",
+          "ipa": "əˈliːt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxeod8a_crxurm",
+      "word": "else",
+      "pronunciations": [
+        {
+          "id": "p_mxxeod8a_pyz368",
+          "label": "",
+          "shortcuts": "e l s",
+          "ipa": "ɛls"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxeorrw_fqbfoe",
+      "word": "elsewhere",
+      "pronunciations": [
+        {
+          "id": "p_mxxeorrw_8rz14q",
+          "label": "",
+          "shortcuts": "e l s - 1 w a@",
+          "ipa": "ɛls.ˈwɛə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxeoxnw_fj9z29",
+      "word": "email",
+      "pronunciations": [
+        {
+          "id": "p_mxxeoxnw_h7keil",
+          "label": "",
+          "shortcuts": "1 ee m ay l",
+          "ipa": "ˈiːmeɪl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxercx3_b2qjba",
+      "word": "embrace",
+      "pronunciations": [
+        {
+          "id": "p_mxxercx3_ov1s8q",
+          "label": "",
+          "shortcuts": "i m 1 b r ay s",
+          "ipa": "ɪmˈbɹeɪs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxeriy8_eu49jj",
+      "word": "emerge",
+      "pronunciations": [
+        {
+          "id": "p_mxxeriy8_38g96j",
+          "label": "",
+          "shortcuts": "i 1 m ur j",
+          "ipa": "ɪˈmɜːdʒ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxxerull_ky563p",
+      "word": "emergency",
+      "pronunciations": [
+        {
+          "id": "p_mxxerull_50f5j9",
+          "label": "",
+          "shortcuts": "i 1 m ur j @ n s ee",
+          "ipa": "ɪˈmɜːdʒənsiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy56yy1_b41nux",
+      "word": "emission",
+      "pronunciations": [
+        {
+          "id": "p_mxy56yy1_7en2o6",
+          "label": "",
+          "shortcuts": "i 1 m i sh @ n",
+          "ipa": "ɪˈmɪʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy579j2_ebac9b",
+      "word": "emotion",
+      "pronunciations": [
+        {
+          "id": "p_mxy579j2_m6atc9",
+          "label": "",
+          "shortcuts": "i 1 m oh sh @ n",
+          "ipa": "ɪˈməʊʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy57fbd_ghqc9v",
+      "word": "emotional",
+      "pronunciations": [
+        {
+          "id": "p_mxy57fbd_og44jr",
+          "label": "",
+          "shortcuts": "i 1 m oh sh @ n @ l",
+          "ipa": "ɪˈməʊʃənəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy57mfe_7xsibt",
+      "word": "emphasis",
+      "pronunciations": [
+        {
+          "id": "p_mxy57mfe_d59ekq",
+          "label": "",
+          "shortcuts": "1 e m f @ s i s",
+          "ipa": "ˈɛmfəsɪs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy59j43_a82p96",
+      "word": "emphasise|emphasize",
+      "pronunciations": [
+        {
+          "id": "p_mxy59j43_xmbdyr",
+          "label": "",
+          "shortcuts": "1 e m f @ s ie z",
+          "ipa": "ˈɛmfəsaɪz"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy59svn_mqmxai",
+      "word": "employ",
+      "pronunciations": [
+        {
+          "id": "p_mxy59svn_mbpjd6",
+          "label": "",
+          "shortcuts": "i m 1 p l oy",
+          "ipa": "ɪmˈplɔɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5av8g_5h81b2",
+      "word": "employee",
+      "pronunciations": [
+        {
+          "id": "p_mxy5av8g_ccpcc9",
+          "label": "",
+          "shortcuts": "i m 1 p l oy - ee",
+          "ipa": "ɪmˈplɔɪ.iː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5b5ah_9ikdrh",
+      "word": "employer",
+      "pronunciations": [
+        {
+          "id": "p_mxy5b5ah_fb32xk",
+          "label": "",
+          "shortcuts": "i m 1 p l oy - @",
+          "ipa": "ɪmˈplɔɪ.ə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5bh7n_adxxgv",
+      "word": "employment",
+      "pronunciations": [
+        {
+          "id": "p_mxy5bh7o_ttmfq0",
+          "label": "",
+          "shortcuts": "i m 1 p l oy m @ n t",
+          "ipa": "ɪmˈplɔɪmənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5bmuv_v5vau1",
+      "word": "empty",
+      "pronunciations": [
+        {
+          "id": "p_mxy5bmuv_x3740c",
+          "label": "",
+          "shortcuts": "1 e m p t ee",
+          "ipa": "ˈɛmptiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5cbxn_vifipi",
+      "word": "enable",
+      "pronunciations": [
+        {
+          "id": "p_mxy5cbxn_ysnhna",
+          "label": "",
+          "shortcuts": "i 1 n ay b @ l",
+          "ipa": "ɪˈneɪbəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5cl8t_retk38",
+      "word": "encounter",
+      "pronunciations": [
+        {
+          "id": "p_mxy5cl8t_qoccaw",
+          "label": "",
+          "shortcuts": "i n 1 k ow n t @",
+          "ipa": "ɪnˈkaʊntə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5ct8s_upgi5j",
+      "word": "encourage",
+      "pronunciations": [
+        {
+          "id": "p_mxy5ct8s_cb37sh",
+          "label": "",
+          "shortcuts": "i n 1 k uh r i j",
+          "ipa": "ɪnˈkʌɹɪdʒ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5cvk4_v97e4v",
+      "word": "end",
+      "pronunciations": [
+        {
+          "id": "p_mxy5cvk4_pusnkc",
+          "label": "",
+          "shortcuts": "e n d",
+          "ipa": "ɛnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5d4ag_rwe88v",
+      "word": "enemy",
+      "pronunciations": [
+        {
+          "id": "p_mxy5d4ag_5anpmj",
+          "label": "",
+          "shortcuts": "1 e n @ m ee",
+          "ipa": "ˈɛnəmiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5dafb_yfkgs9",
+      "word": "energy",
+      "pronunciations": [
+        {
+          "id": "p_mxy5dafb_g4m96x",
+          "label": "",
+          "shortcuts": "1 e n @ g ee",
+          "ipa": "ˈɛnəɡiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5djdj_uk5omo",
+      "word": "enforcement",
+      "pronunciations": [
+        {
+          "id": "p_mxy5djdj_2zcgth",
+          "label": "",
+          "shortcuts": "i n 1 f aw s m @ n t",
+          "ipa": "ɪnˈfɔːsmənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5erjs_qjndeq",
+      "word": "engage",
+      "pronunciations": [
+        {
+          "id": "p_mxy5erjs_7baxs7",
+          "label": "",
+          "shortcuts": "i n 1 g ay j",
+          "ipa": "ɪnˈɡeɪdʒ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5exh7_y4tmj1",
+      "word": "engine",
+      "pronunciations": [
+        {
+          "id": "p_mxy5exh7_9nagi8",
+          "label": "",
+          "shortcuts": "1 e n j i n",
+          "ipa": "ˈɛndʒɪn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5fpws_8ecjag",
+      "word": "engineer",
+      "pronunciations": [
+        {
+          "id": "p_mxy5fpws_a1jb16",
+          "label": "",
+          "shortcuts": "2 e n j i 1 n e@",
+          "ipa": "ˌɛndʒɪˈnɪə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5g7um_wyitro",
+      "word": "engineering",
+      "pronunciations": [
+        {
+          "id": "p_mxy5g7um_45rktg",
+          "label": "",
+          "shortcuts": "2 e n j i 1 n e@ r i ng",
+          "ipa": "ˌɛndʒɪˈnɪəɹɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5ge43_6rqr9l",
+      "word": "English",
+      "pronunciations": [
+        {
+          "id": "p_mxy5ge43_oxnn5m",
+          "label": "",
+          "shortcuts": "1 i ng g l @ sh",
+          "ipa": "ˈɪŋɡləʃ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5glmx_yvi6f9",
+      "word": "enhance",
+      "pronunciations": [
+        {
+          "id": "p_mxy5glmx_e8p6qi",
+          "label": "",
+          "shortcuts": "i n 1 h aa n s",
+          "ipa": "ɪnˈhɑːns"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5gv51_o15rt5",
+      "word": "enjoy",
+      "pronunciations": [
+        {
+          "id": "p_mxy5gv51_y1kk8w",
+          "label": "",
+          "shortcuts": "i n 1 j oy",
+          "ipa": "ɪnˈdʒɔɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5h6gw_8n5q6c",
+      "word": "enormous",
+      "pronunciations": [
+        {
+          "id": "p_mxy5h6gw_cfmmld",
+          "label": "",
+          "shortcuts": "i 1 n aw m @ s",
+          "ipa": "ɪˈnɔːməs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5hdbo_b8kxpi",
+      "word": "enough",
+      "pronunciations": [
+        {
+          "id": "p_mxy5hdbo_fi4p8a",
+          "label": "",
+          "shortcuts": "i 1 n uh f",
+          "ipa": "ɪˈnʌf"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5hj4x_j56ah1",
+      "word": "ensure",
+      "pronunciations": [
+        {
+          "id": "p_mxy5hj4x_2858aj",
+          "label": "",
+          "shortcuts": "i n 1 sh aw",
+          "ipa": "ɪnˈʃɔː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5hne5_yvvc5f",
+      "word": "enter",
+      "pronunciations": [
+        {
+          "id": "p_mxy5hne5_9akibi",
+          "label": "",
+          "shortcuts": "1 e n t @",
+          "ipa": "ˈɛntə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5hv91_qoix7g",
+      "word": "enterprise",
+      "pronunciations": [
+        {
+          "id": "p_mxy5hv91_tzzehd",
+          "label": "",
+          "shortcuts": "1 e n t @ p r ie z",
+          "ipa": "ˈɛntəpɹaɪz"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5i8rl_8nwcwz",
+      "word": "entertainment",
+      "pronunciations": [
+        {
+          "id": "p_mxy5i8rl_ql2czr",
+          "label": "",
+          "shortcuts": "2 e n t @ 1 t ay n m @ n t",
+          "ipa": "ˌɛntəˈteɪnmənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5ij3t_et0pph",
+      "word": "entire",
+      "pronunciations": [
+        {
+          "id": "p_mxy5ij3t_t11pd1",
+          "label": "",
+          "shortcuts": "i n 1 t ie @",
+          "ipa": "ɪnˈtaɪə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5imiy_1gr3mp",
+      "word": "entirely",
+      "pronunciations": [
+        {
+          "id": "p_mxy5imiy_asbc9h",
+          "label": "",
+          "shortcuts": "i n 1 t ie @ l ee",
+          "ipa": "ɪnˈtaɪəliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5ircl_4irt75",
+      "word": "entrance",
+      "pronunciations": [
+        {
+          "id": "p_mxy5ircl_kmq8n8",
+          "label": "",
+          "shortcuts": "1 e n t r @ n s",
+          "ipa": "ˈɛntɹəns"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5iy3m_cs1q1x",
+      "word": "entry",
+      "pronunciations": [
+        {
+          "id": "p_mxy5iy3m_o1tcsy",
+          "label": "",
+          "shortcuts": "1 e n t r ee",
+          "ipa": "ˈɛntɹiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5jjtk_mtzj31",
+      "word": "environment",
+      "pronunciations": [
+        {
+          "id": "p_mxy5jjtk_4hzefy",
+          "label": "",
+          "shortcuts": "i n 1 v ie r @ n m @ n t",
+          "ipa": "ɪnˈvaɪɹənmənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5jxho_xcen3r",
+      "word": "environmental",
+      "pronunciations": [
+        {
+          "id": "p_mxy5jxho_5g8s15",
+          "label": "",
+          "shortcuts": "i n 2 v ie r @ n 1 m e n t @ l",
+          "ipa": "ɪnˌvaɪɹənˈmɛntəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5khgo_3627kt",
+      "word": "episode",
+      "pronunciations": [
+        {
+          "id": "p_mxy5khgo_2ksa5m",
+          "label": "",
+          "shortcuts": "1 e p i s oh d",
+          "ipa": "ˈɛpɪsəʊd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5kqru_qmt0d3",
+      "word": "equal",
+      "pronunciations": [
+        {
+          "id": "p_mxy5kqru_29uqbt",
+          "label": "",
+          "shortcuts": "1 ee k w @ l",
+          "ipa": "ˈiːkwəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5kxvv_kp01d3",
+      "word": "equally",
+      "pronunciations": [
+        {
+          "id": "p_mxy5kxvv_z6fdml",
+          "label": "",
+          "shortcuts": "1 ee k w @ l ee",
+          "ipa": "ˈiːkwəliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5l9n0_j794at",
+      "word": "equipment",
+      "pronunciations": [
+        {
+          "id": "p_mxy5l9n0_cdsmvy",
+          "label": "",
+          "shortcuts": "@ 1 k w i p m @ n t",
+          "ipa": "əˈkwɪpmənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5lh1q_fl86cq",
+      "word": "era",
+      "pronunciations": [
+        {
+          "id": "p_mxy5lh1q_fojffw",
+          "label": "",
+          "shortcuts": "1 e@ r @",
+          "ipa": "ˈɪəɹə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5lpkn_1i1iqp",
+      "word": "error",
+      "pronunciations": [
+        {
+          "id": "p_mxy5lpkn_eyabpl",
+          "label": "",
+          "shortcuts": "1 e r @",
+          "ipa": "ˈɛɹə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5m5b9_qhh5jq",
+      "word": "escape",
+      "pronunciations": [
+        {
+          "id": "p_mxy5m5b9_q0shaj",
+          "label": "",
+          "shortcuts": "@ 1 s k ay p",
+          "ipa": "əˈskeɪp"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5mm3y_3th8k9",
+      "word": "especially",
+      "pronunciations": [
+        {
+          "id": "p_mxy5mm3y_de5dtu",
+          "label": "",
+          "shortcuts": "i 1 s p e sh @ l ee",
+          "ipa": "ɪˈspɛʃəliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5mzvq_zgpfna",
+      "word": "essay",
+      "pronunciations": [
+        {
+          "id": "p_mxy5mzvq_w211zn",
+          "label": "",
+          "shortcuts": "1 e s ay",
+          "ipa": "ˈɛseɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5n3qm_p3mkkt",
+      "word": "essay",
+      "pronunciations": [
+        {
+          "id": "p_mxy5n3qm_de2v22",
+          "label": "",
+          "shortcuts": "@ 1 s ay",
+          "ipa": "əˈseɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5nhve_b6rmrh",
+      "word": "essential",
+      "pronunciations": [
+        {
+          "id": "p_mxy5nhve_vhp7xf",
+          "label": "",
+          "shortcuts": "@ 1 s e n sh @ l",
+          "ipa": "əˈsɛnʃəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5nmke_ol0789",
+      "word": "essentially",
+      "pronunciations": [
+        {
+          "id": "p_mxy5nmke_heyo4b",
+          "label": "",
+          "shortcuts": "@ 1 s e n sh @ l ee",
+          "ipa": "əˈsɛnʃəliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5o18m_qxcsts",
+      "word": "establish",
+      "pronunciations": [
+        {
+          "id": "p_mxy5o18m_wttwod",
+          "label": "",
+          "shortcuts": "i 1 s t a b l i sh",
+          "ipa": "ɪˈstæblɪʃ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5o53j_p4bjtu",
+      "word": "establishment",
+      "pronunciations": [
+        {
+          "id": "p_mxy5o53j_36w5f3",
+          "label": "",
+          "shortcuts": "i 1 s t a b l i sh m @ n t",
+          "ipa": "ɪˈstæblɪʃmənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5pxv0_ncrhc6",
+      "word": "estate",
+      "pronunciations": [
+        {
+          "id": "p_mxy5pxv0_x95a2j",
+          "label": "",
+          "shortcuts": "@ 1 s t ay t",
+          "ipa": "əˈsteɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5q4lk_f7b2x8",
+      "word": "estimate",
+      "pronunciations": [
+        {
+          "id": "p_mxy5q4lk_mz6ox9",
+          "label": "",
+          "shortcuts": "1 e s t @ m ay t",
+          "ipa": "ˈɛstəmeɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5qkmv_mjuuzp",
+      "word": "etc|etcetera|et cetera",
+      "pronunciations": [
+        {
+          "id": "p_mxy5qkmv_z4altb",
+          "label": "",
+          "shortcuts": "e t 1 s e t @ r @",
+          "ipa": "ɛtˈsɛtəɹə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5rhio_z9kv4s",
+      "word": "ethics",
+      "pronunciations": [
+        {
+          "id": "p_mxy5rhio_6arbn9",
+          "label": "",
+          "shortcuts": "1 e th i k s",
+          "ipa": "ˈɛθɪks"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5rpom_ycwoec",
+      "word": "ethnic",
+      "pronunciations": [
+        {
+          "id": "p_mxy5rpom_w8blnd",
+          "label": "",
+          "shortcuts": "1 e th n i k",
+          "ipa": "ˈɛθnɪk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5s0n3_bdw2dm",
+      "word": "European",
+      "pronunciations": [
+        {
+          "id": "p_mxy5s0n3_1w2w0m",
+          "label": "",
+          "shortcuts": "y o@ 1 r oh p ee @ n",
+          "ipa": "jʊəˈɹəʊpiːən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5se03_l3i32m",
+      "word": "evaluate",
+      "pronunciations": [
+        {
+          "id": "p_mxy5se03_1tpe06",
+          "label": "",
+          "shortcuts": "@ 1 v a l y oo ay t",
+          "ipa": "əˈvæljuːeɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5smsr_wavf90",
+      "word": "evaluation",
+      "pronunciations": [
+        {
+          "id": "p_mxy5smsr_0uv5ek",
+          "label": "",
+          "shortcuts": "@ 2 v a l y oo 1 ay sh @ n",
+          "ipa": "əˌvæljuːˈeɪʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5sr73_z3nyst",
+      "word": "even",
+      "pronunciations": [
+        {
+          "id": "p_mxy5sr73_n0twgg",
+          "label": "",
+          "shortcuts": "1 ee v @ n",
+          "ipa": "ˈiːvən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5svw2_28svda",
+      "word": "evening",
+      "pronunciations": [
+        {
+          "id": "p_mxy5svw2_myg4iv",
+          "label": "",
+          "shortcuts": "1 ee v @ n i ng",
+          "ipa": "ˈiːvənɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5t17a_z611zg",
+      "word": "event",
+      "pronunciations": [
+        {
+          "id": "p_mxy5t17a_xgs4zs",
+          "label": "",
+          "shortcuts": "@ 1 v e n t",
+          "ipa": "əˈvɛnt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5taa4_zd3qrv",
+      "word": "eventually",
+      "pronunciations": [
+        {
+          "id": "p_mxy5taa4_7o8flq",
+          "label": "",
+          "shortcuts": "@ 1 v e n ch oo @ l ee",
+          "ipa": "əˈvɛntʃuːəliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5tdt0_i6wuxq",
+      "word": "ever",
+      "pronunciations": [
+        {
+          "id": "p_mxy5tdt0_60udrk",
+          "label": "",
+          "shortcuts": "1 e v @",
+          "ipa": "ˈɛvə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5tizm_j2uujg",
+      "word": "every",
+      "pronunciations": [
+        {
+          "id": "p_mxy5tizm_cut2d9",
+          "label": "",
+          "shortcuts": "1 e v r ee",
+          "ipa": "ˈɛvɹiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5tztj_0skfap",
+      "word": "everybody",
+      "pronunciations": [
+        {
+          "id": "p_mxy5tztj_9p23wc",
+          "label": "",
+          "shortcuts": "1 e v r i b o d ee",
+          "ipa": "ˈɛvɹɪbɒdiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5u8xt_p53x46",
+      "word": "everyone",
+      "pronunciations": [
+        {
+          "id": "p_mxy5u8xt_ooh3xp",
+          "label": "",
+          "shortcuts": "1 e v r ee - w @ n",
+          "ipa": "ˈɛvɹiː.wən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5ugqc_elgja4",
+      "word": "everything",
+      "pronunciations": [
+        {
+          "id": "p_mxy5ugqc_eb8v7o",
+          "label": "",
+          "shortcuts": "1 e v r i th i ng",
+          "ipa": "ˈɛvɹɪθɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5up9r_xlag2s",
+      "word": "everywhere",
+      "pronunciations": [
+        {
+          "id": "p_mxy5up9r_cm50rq",
+          "label": "",
+          "shortcuts": "1 e v r i w a@",
+          "ipa": "ˈɛvɹɪwɛə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5uyk1_lb0fhz",
+      "word": "evidence",
+      "pronunciations": [
+        {
+          "id": "p_mxy5uyk1_elx339",
+          "label": "",
+          "shortcuts": "1 e v i d @ n s",
+          "ipa": "ˈɛvɪdəns"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5vbc6_g0k0ho",
+      "word": "evolution",
+      "pronunciations": [
+        {
+          "id": "p_mxy5vbc6_ha86hw",
+          "label": "",
+          "shortcuts": "2 ee v @ 1 l oo sh @ n",
+          "ipa": "ˌiːvəˈluːʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5vjsc_ecrqhb",
+      "word": "evolve",
+      "pronunciations": [
+        {
+          "id": "p_mxy5vjsc_989bsq",
+          "label": "",
+          "shortcuts": "i 1 v o l v",
+          "ipa": "ɪˈvɒlv"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5vuer_d2guo5",
+      "word": "exact",
+      "pronunciations": [
+        {
+          "id": "p_mxy5vuer_qihngd",
+          "label": "",
+          "shortcuts": "i g 1 z a k t",
+          "ipa": "ɪɡˈzækt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5w71f_i2d7es",
+      "word": "exactly",
+      "pronunciations": [
+        {
+          "id": "p_mxy5w71f_iv5ew2",
+          "label": "",
+          "shortcuts": "i g 1 z a k t l ee",
+          "ipa": "ɪɡˈzæktliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5wp13_a8vtvd",
+      "word": "examination",
+      "pronunciations": [
+        {
+          "id": "p_mxy5wp13_j9j7lw",
+          "label": "",
+          "shortcuts": "i g 2 z a m i 1 n ay sh @ n",
+          "ipa": "ɪɡˌzæmɪˈneɪʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5x0xs_2disp9",
+      "word": "examine",
+      "pronunciations": [
+        {
+          "id": "p_mxy5x0xs_a2a8mq",
+          "label": "",
+          "shortcuts": "i g 1 z a m @ n",
+          "ipa": "ɪɡˈzæmən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5x6po_p2itjw",
+      "word": "example",
+      "pronunciations": [
+        {
+          "id": "p_mxy5x6po_1v40ve",
+          "label": "",
+          "shortcuts": "i g 1 z aa m p @ l",
+          "ipa": "ɪɡˈzɑːmpəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5xnel_eidr1d",
+      "word": "exceed",
+      "pronunciations": [
+        {
+          "id": "p_mxy5xnel_hzsx0f",
+          "label": "",
+          "shortcuts": "i k 1 s ee d",
+          "ipa": "ɪkˈsiːd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5xxwt_t2vuvf",
+      "word": "excellent",
+      "pronunciations": [
+        {
+          "id": "p_mxy5xxwt_t6ez1h",
+          "label": "",
+          "shortcuts": "1 e k s @ l @ n t",
+          "ipa": "ˈɛksələnt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5y5sn_24zjt1",
+      "word": "except",
+      "pronunciations": [
+        {
+          "id": "p_mxy5y5sn_a3r5ps",
+          "label": "",
+          "shortcuts": "i k 1 s e p t",
+          "ipa": "ɪkˈsɛpt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5zb1b_v0s440",
+      "word": "exception",
+      "pronunciations": [
+        {
+          "id": "p_mxy5zb1b_qj9mey",
+          "label": "",
+          "shortcuts": "i k 1 s e p sh @ n",
+          "ipa": "ɪkˈsɛpʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy5zu1m_f1g3lw",
+      "word": "exchange",
+      "pronunciations": [
+        {
+          "id": "p_mxy5zu1m_jliutx",
+          "label": "",
+          "shortcuts": "i k s 1 ch ay n j",
+          "ipa": "ɪksˈtʃeɪndʒ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy6075c_czsluu",
+      "word": "exciting",
+      "pronunciations": [
+        {
+          "id": "p_mxy6075c_l1kf52",
+          "label": "",
+          "shortcuts": "i k 1 s ie t i ng",
+          "ipa": "ɪkˈsaɪtɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy60mev_6ds8ri",
+      "word": "executive",
+      "pronunciations": [
+        {
+          "id": "p_mxy60mev_j5sf0d",
+          "label": "",
+          "shortcuts": "i g 1 z e k y @ t i v",
+          "ipa": "ɪɡˈzɛkjətɪv"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy6104v_vynzep",
+      "word": "exercise",
+      "pronunciations": [
+        {
+          "id": "p_mxy6104v_z4r35x",
+          "label": "",
+          "shortcuts": "1 e k s @ s ie z",
+          "ipa": "ˈɛksəsaɪz"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy624v1_uqpif8",
+      "word": "exhibit",
+      "pronunciations": [
+        {
+          "id": "p_mxy624v1_3z0crw",
+          "label": "",
+          "shortcuts": "i g 1 z i b i t",
+          "ipa": "ɪɡˈzɪbɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy62er1_ty5743",
+      "word": "exhibition",
+      "pronunciations": [
+        {
+          "id": "p_mxy62er1_ijcw0s",
+          "label": "",
+          "shortcuts": "2 e k s @ 1 b i sh @ n",
+          "ipa": "ˌɛksəˈbɪʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy62uff_q8wuy1",
+      "word": "exist",
+      "pronunciations": [
+        {
+          "id": "p_mxy62uff_27wja3",
+          "label": "",
+          "shortcuts": "i g 1 z i s t",
+          "ipa": "ɪɡˈzɪst"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy62zkl_iaom03",
+      "word": "existence",
+      "pronunciations": [
+        {
+          "id": "p_mxy62zkl_zwviuu",
+          "label": "",
+          "shortcuts": "i g 1 z i s t @ n s",
+          "ipa": "ɪɡˈzɪstəns"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy63b4s_jm3huc",
+      "word": "existing",
+      "pronunciations": [
+        {
+          "id": "p_mxy63b4s_5wb1pg",
+          "label": "",
+          "shortcuts": "i g 1 z i s t i ng",
+          "ipa": "ɪɡˈzɪstɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy63kkl_gw16i3",
+      "word": "expand",
+      "pronunciations": [
+        {
+          "id": "p_mxy63kkl_exazr6",
+          "label": "",
+          "shortcuts": "i k 1 s p a n d",
+          "ipa": "ɪkˈspænd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy63of1_katp3y",
+      "word": "expansion",
+      "pronunciations": [
+        {
+          "id": "p_mxy63of1_g8ezsu",
+          "label": "",
+          "shortcuts": "i k 1 s p a n sh @ n",
+          "ipa": "ɪkˈspænʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy64iy3_m1zub6",
+      "word": "expect",
+      "pronunciations": [
+        {
+          "id": "p_mxy64iy3_y6bu38",
+          "label": "",
+          "shortcuts": "i k 1 s p e k t",
+          "ipa": "ɪkˈspɛkt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy6575u_tkzzcd",
+      "word": "expectation",
+      "pronunciations": [
+        {
+          "id": "p_mxy6575u_85x3bh",
+          "label": "",
+          "shortcuts": "2 e k s p e k 1 t ay sh @ n",
+          "ipa": "ˌɛkspɛkˈteɪʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy65lv0_g7bfx9",
+      "word": "expense",
+      "pronunciations": [
+        {
+          "id": "p_mxy65lv0_nt4lb7",
+          "label": "",
+          "shortcuts": "i k 1 s p e n s",
+          "ipa": "ɪkˈspɛns"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy65pwu_kl4g7h",
+      "word": "expensive",
+      "pronunciations": [
+        {
+          "id": "p_mxy65pwu_0zurma",
+          "label": "",
+          "shortcuts": "i k 1 s p e n s i v",
+          "ipa": "ɪkˈspɛnsɪv"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy665db_w0aupz",
+      "word": "experience",
+      "pronunciations": [
+        {
+          "id": "p_mxy665db_no9wpv",
+          "label": "",
+          "shortcuts": "i k 1 s p e@ r ee @ n s",
+          "ipa": "ɪkˈspɪəɹiːəns"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy66sye_crutqb",
+      "word": "experiment",
+      "pronunciations": [
+        {
+          "id": "p_mxy66sye_avtmlf",
+          "label": "",
+          "shortcuts": "i k 1 s p e r @ m @ n t",
+          "ipa": "ɪkˈspɛɹəmənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy67521_lugpj7",
+      "word": "expert",
+      "pronunciations": [
+        {
+          "id": "p_mxy67521_0qph3x",
+          "label": "",
+          "shortcuts": "1 e k s p @ t",
+          "ipa": "ˈɛkspət"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy67iv8_39swt4",
+      "word": "explain",
+      "pronunciations": [
+        {
+          "id": "p_mxy67iv8_wdxeog",
+          "label": "",
+          "shortcuts": "i k 1 s p l ay n",
+          "ipa": "ɪkˈspleɪn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy67zwo_vgcv1r",
+      "word": "explanation",
+      "pronunciations": [
+        {
+          "id": "p_mxy67zwo_xghhxi",
+          "label": "",
+          "shortcuts": "2 e k s p l @ 1 n ay sh @ n",
+          "ipa": "ˌɛkspləˈneɪʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy68708_svxkzm",
+      "word": "explode",
+      "pronunciations": [
+        {
+          "id": "p_mxy68708_djw5b2",
+          "label": "",
+          "shortcuts": "i k 1 s p l oh d",
+          "ipa": "ɪkˈspləʊd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy68fnt_va6nmd",
+      "word": "explore",
+      "pronunciations": [
+        {
+          "id": "p_mxy68fnt_kjh8r9",
+          "label": "",
+          "shortcuts": "i k 1 s p l aw",
+          "ipa": "ɪkˈsplɔː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy68p6e_v87fd8",
+      "word": "explosion",
+      "pronunciations": [
+        {
+          "id": "p_mxy68p6e_vmd8a8",
+          "label": "",
+          "shortcuts": "i k 1 s p l oh sh @ n",
+          "ipa": "ɪkˈspləʊʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy696g5_c44pm1",
+      "word": "expose",
+      "pronunciations": [
+        {
+          "id": "p_mxy696g5_yv13v3",
+          "label": "",
+          "shortcuts": "i k 1 s p oh z",
+          "ipa": "ɪkˈspəʊz"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy69fg7_5ma7sx",
+      "word": "exposure",
+      "pronunciations": [
+        {
+          "id": "p_mxy69fg7_fteafw",
+          "label": "",
+          "shortcuts": "i k 1 s p oh zh @",
+          "ipa": "ɪkˈspəʊʒə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy69m6d_xigsrq",
+      "word": "express",
+      "pronunciations": [
+        {
+          "id": "p_mxy69m6d_6dqz9t",
+          "label": "",
+          "shortcuts": "i k 1 s p r e s",
+          "ipa": "ɪkˈspɹɛs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy69sjj_eq16cz",
+      "word": "expression",
+      "pronunciations": [
+        {
+          "id": "p_mxy69sjj_eeg3l6",
+          "label": "",
+          "shortcuts": "i k 1 s p r e sh @ n",
+          "ipa": "ɪkˈspɹɛʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy6a00y_xzowap",
+      "word": "extend",
+      "pronunciations": [
+        {
+          "id": "p_mxy6a00y_puljjg",
+          "label": "",
+          "shortcuts": "i k 1 s t e n d",
+          "ipa": "ɪkˈstɛnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy6a58x_t6d69q",
+      "word": "extension",
+      "pronunciations": [
+        {
+          "id": "p_mxy6a58x_ayhxjc",
+          "label": "",
+          "shortcuts": "i k 1 s t e n sh @ n",
+          "ipa": "ɪkˈstɛnʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy6abzy_14uzqy",
+      "word": "extensive",
+      "pronunciations": [
+        {
+          "id": "p_mxy6abzy_err5hm",
+          "label": "",
+          "shortcuts": "i k 1 s t e n s i v",
+          "ipa": "ɪkˈstɛnsɪv"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy6an3y_ikul20",
+      "word": "extent",
+      "pronunciations": [
+        {
+          "id": "p_mxy6an3y_12ket1",
+          "label": "",
+          "shortcuts": "i k 1 s t e n t",
+          "ipa": "ɪkˈstɛnt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy6awmk_kdqys4",
+      "word": "external",
+      "pronunciations": [
+        {
+          "id": "p_mxy6awmk_9bpo2t",
+          "label": "",
+          "shortcuts": "i k 1 s t ur n @ l",
+          "ipa": "ɪkˈstɜːnəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy6b52x_zefln8",
+      "word": "extra",
+      "pronunciations": [
+        {
+          "id": "p_mxy6b52x_yvn917",
+          "label": "",
+          "shortcuts": "1 e k s t r @",
+          "ipa": "ˈɛkstɹə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy6bt92_76xsgb",
+      "word": "extraordinary",
+      "pronunciations": [
+        {
+          "id": "p_mxy6bt92_8lhw7n",
+          "label": "",
+          "shortcuts": "i k 1 s t r aw d @ n @ r ee",
+          "ipa": "ɪkˈstɹɔːdənəɹiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy6by34_rqyis1",
+      "word": "extreme",
+      "pronunciations": [
+        {
+          "id": "p_mxy6by34_uht7q2",
+          "label": "",
+          "shortcuts": "i k 1 s t r ee m",
+          "ipa": "ɪkˈstɹiːm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy6c1he_wlkcfo",
+      "word": "extremely",
+      "pronunciations": [
+        {
+          "id": "p_mxy6c1he_wf6q0c",
+          "label": "",
+          "shortcuts": "i k 1 s t r ee m l ee",
+          "ipa": "ɪkˈstɹiːmliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxy6c3we_0462r9",
+      "word": "eye",
+      "pronunciations": [
+        {
+          "id": "p_mxy6c3we_lp3gw8",
+          "label": "",
+          "shortcuts": "ie",
+          "ipa": "aɪ"
         }
       ]
     }
