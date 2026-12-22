@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-22T03:58:44.858Z",
+  "exportedAt": "2026-12-22T07:15:19.929Z",
   "phonemes": [
     {
       "id": "ph_mxuhrmj7_ljfo1b",
@@ -1277,8 +1277,8 @@
         {
           "id": "p_mxuj0kxi_p7p0ov",
           "label": "",
-          "shortcuts": "2 a g r i 1 k uh l ch r @ l",
-          "ipa": "ˌæɡɹɪˈkʌltʃɹəl"
+          "shortcuts": "2 a g r i 1 k uh l ch @ r @ l",
+          "ipa": "ˌæɡɹɪˈkʌltʃəɹəl"
         }
       ]
     },
@@ -8345,8 +8345,8 @@
         {
           "id": "p_mxw3hpcb_csmzyc",
           "label": "",
-          "shortcuts": "1 k uh l ch r @ l",
-          "ipa": "ˈkʌltʃɹəl"
+          "shortcuts": "1 k uh l ch @ r @ l",
+          "ipa": "ˈkʌltʃəɹəl"
         }
       ]
     },
@@ -11441,8 +11441,8 @@
         {
           "id": "p_mxy5jjtk_4hzefy",
           "label": "",
-          "shortcuts": "i n 1 v ie r @ n m @ n t",
-          "ipa": "ɪnˈvaɪɹənmənt"
+          "shortcuts": "i n 1 v ie r @ m @ n t",
+          "ipa": "ɪnˈvaɪɹəmənt"
         }
       ]
     },
@@ -11453,8 +11453,8 @@
         {
           "id": "p_mxy5jxho_5g8s15",
           "label": "",
-          "shortcuts": "i n 2 v ie r @ n 1 m e n t @ l",
-          "ipa": "ɪnˌvaɪɹənˈmɛntəl"
+          "shortcuts": "i n 2 v ie r @ 1 m e n t @ l",
+          "ipa": "ɪnˌvaɪɹəˈmɛntəl"
         }
       ]
     },
@@ -11813,8 +11813,8 @@
         {
           "id": "p_mxy5u8xt_ooh3xp",
           "label": "",
-          "shortcuts": "1 e v r ee - w @ n",
-          "ipa": "ˈɛvɹiː.wən"
+          "shortcuts": "1 e v r ee - 2 w uh n",
+          "ipa": "ˈɛvɹiː.ˌwʌn"
         }
       ]
     },
@@ -12427,6 +12427,1926 @@
           "label": "",
           "shortcuts": "ie",
           "ipa": "aɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxya7qxg_60zszw",
+      "word": "fabric",
+      "pronunciations": [
+        {
+          "id": "p_mxya7qxg_wljeq6",
+          "label": "",
+          "shortcuts": "1 f a b r i k",
+          "ipa": "ˈfæbɹɪk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxya7w9y_xseafj",
+      "word": "face",
+      "pronunciations": [
+        {
+          "id": "p_mxya7w9y_r60xjr",
+          "label": "",
+          "shortcuts": "f ay s",
+          "ipa": "feɪs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxya9461_uvcznc",
+      "word": "facility",
+      "pronunciations": [
+        {
+          "id": "p_mxya9461_fi30lt",
+          "label": "",
+          "shortcuts": "f @ 1 s i l @ t ee",
+          "ipa": "fəˈsɪlətiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyaak30_qtew5b",
+      "word": "fact",
+      "pronunciations": [
+        {
+          "id": "p_mxyaak30_lxblnm",
+          "label": "",
+          "shortcuts": "f a k t",
+          "ipa": "fækt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyabsg7_qkgwh4",
+      "word": "factor",
+      "pronunciations": [
+        {
+          "id": "p_mxyabsg7_pxrozh",
+          "label": "",
+          "shortcuts": "1 f a k t @",
+          "ipa": "ˈfæktə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyad9cc_48o0nl",
+      "word": "factory",
+      "pronunciations": [
+        {
+          "id": "p_mxyad9cc_q4prhm",
+          "label": "",
+          "shortcuts": "1 f a k t @ r ee",
+          "ipa": "ˈfæktəɹiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyaeff5_4ecumn",
+      "word": "faculty",
+      "pronunciations": [
+        {
+          "id": "p_mxyaeff5_avyp0o",
+          "label": "",
+          "shortcuts": "1 f a k @ l t ee",
+          "ipa": "ˈfækəltiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyaej3k_f3gryl",
+      "word": "fade",
+      "pronunciations": [
+        {
+          "id": "p_mxyaej3k_quc1d6",
+          "label": "",
+          "shortcuts": "f ay d",
+          "ipa": "feɪd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyafq8c_052xrj",
+      "word": "fail",
+      "pronunciations": [
+        {
+          "id": "p_mxyafq8c_10c0ht",
+          "label": "",
+          "shortcuts": "f ay l",
+          "ipa": "feɪl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyag89e_c6e78y",
+      "word": "failure",
+      "pronunciations": [
+        {
+          "id": "p_mxyag89e_8t8hfy",
+          "label": "",
+          "shortcuts": "1 f ay l y @",
+          "ipa": "ˈfeɪljə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyage42_7usyk6",
+      "word": "fair",
+      "pronunciations": [
+        {
+          "id": "p_mxyage42_vm8iso",
+          "label": "",
+          "shortcuts": "f a@",
+          "ipa": "fɛə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyagnoi_iuuxcy",
+      "word": "fairly",
+      "pronunciations": [
+        {
+          "id": "p_mxyagnoi_js10ay",
+          "label": "",
+          "shortcuts": "f a@ l ee",
+          "ipa": "fɛəliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyagrsn_lprnjq",
+      "word": "faith",
+      "pronunciations": [
+        {
+          "id": "p_mxyagrsn_90t83p",
+          "label": "",
+          "shortcuts": "f ay th",
+          "ipa": "feɪθ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyagvxp_2id8kc",
+      "word": "fall",
+      "pronunciations": [
+        {
+          "id": "p_mxyagvxp_42xnkm",
+          "label": "",
+          "shortcuts": "f aw l",
+          "ipa": "fɔːl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyair70_grtd46",
+      "word": "false",
+      "pronunciations": [
+        {
+          "id": "p_mxyair70_g1uq0l",
+          "label": "",
+          "shortcuts": "f o l s",
+          "ipa": "fɒls"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyaj5e3_h2ncmp",
+      "word": "familiar",
+      "pronunciations": [
+        {
+          "id": "p_mxyaj5e3_adf3vy",
+          "label": "",
+          "shortcuts": "f @ 1 m i l ee @",
+          "ipa": "fəˈmɪliːə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyak3x5_gu9zur",
+      "word": "family",
+      "pronunciations": [
+        {
+          "id": "p_mxyak3x5_xik3q4",
+          "label": "",
+          "shortcuts": "1 f a m @ l ee",
+          "ipa": "ˈfæməliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyak9bk_9kxiov",
+      "word": "famous",
+      "pronunciations": [
+        {
+          "id": "p_mxyak9bk_h8igcx",
+          "label": "",
+          "shortcuts": "1 f ay m @ s",
+          "ipa": "ˈfeɪməs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyakd7u_pxil9l",
+      "word": "fan",
+      "pronunciations": [
+        {
+          "id": "p_mxyakd7u_zoekg3",
+          "label": "",
+          "shortcuts": "f a n",
+          "ipa": "fæn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyaki64_v6gvn5",
+      "word": "fantasy",
+      "pronunciations": [
+        {
+          "id": "p_mxyaki64_l7hn2d",
+          "label": "",
+          "shortcuts": "1 f a n t @ s ee",
+          "ipa": "ˈfæntəsiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyaknad_8w2pnb",
+      "word": "far",
+      "pronunciations": [
+        {
+          "id": "p_mxyaknad_wiyrpn",
+          "label": "",
+          "shortcuts": "f aa",
+          "ipa": "fɑː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyakras_sfqylp",
+      "word": "farm",
+      "pronunciations": [
+        {
+          "id": "p_mxyakras_s3gzkp",
+          "label": "",
+          "shortcuts": "f aa m",
+          "ipa": "fɑːm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyal05s_mj39bt",
+      "word": "farmer",
+      "pronunciations": [
+        {
+          "id": "p_mxyal05s_7cf260",
+          "label": "",
+          "shortcuts": "f aa m @",
+          "ipa": "fɑːmə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyam6lk_i7ithy",
+      "word": "fashion",
+      "pronunciations": [
+        {
+          "id": "p_mxyam6lk_02ssl5",
+          "label": "",
+          "shortcuts": "1 f a sh @ n",
+          "ipa": "ˈfæʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyamahc_zhr96p",
+      "word": "fast",
+      "pronunciations": [
+        {
+          "id": "p_mxyamahc_ihlwrt",
+          "label": "",
+          "shortcuts": "f aa s t",
+          "ipa": "fɑːst"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyame3g_9uthlk",
+      "word": "fat",
+      "pronunciations": [
+        {
+          "id": "p_mxyame3g_65rwhj",
+          "label": "",
+          "shortcuts": "f a t",
+          "ipa": "fæt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyaoa3m_5eh2y3",
+      "word": "fate",
+      "pronunciations": [
+        {
+          "id": "p_mxyaoa3m_f056th",
+          "label": "",
+          "shortcuts": "f ay t",
+          "ipa": "feɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyaoe0s_xue23j",
+      "word": "father",
+      "pronunciations": [
+        {
+          "id": "p_mxyaoe0s_5bzn4e",
+          "label": "",
+          "shortcuts": "1 f aa dh @",
+          "ipa": "ˈfɑːðə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyaojkr_9gxk4j",
+      "word": "fault",
+      "pronunciations": [
+        {
+          "id": "p_mxyaojkr_sehs0i",
+          "label": "",
+          "shortcuts": "f o l t",
+          "ipa": "fɒlt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyaoutc_n8zz9s",
+      "word": "favour|favor",
+      "pronunciations": [
+        {
+          "id": "p_mxyaoutc_tmfh4i",
+          "label": "",
+          "shortcuts": "1 f ay v @",
+          "ipa": "ˈfeɪvə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyap21z_9rfptq",
+      "word": "favourite",
+      "pronunciations": [
+        {
+          "id": "p_mxyap21z_x1a1yf",
+          "label": "",
+          "shortcuts": "1 f ay v @ r @ t",
+          "ipa": "ˈfeɪvəɹət"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyap4y5_b2npj3",
+      "word": "fear",
+      "pronunciations": [
+        {
+          "id": "p_mxyap4y5_4al3yq",
+          "label": "",
+          "shortcuts": "f e@",
+          "ipa": "fɪə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyapa7i_t54x72",
+      "word": "feature",
+      "pronunciations": [
+        {
+          "id": "p_mxyapa7i_shrjcf",
+          "label": "",
+          "shortcuts": "1 f ee ch @",
+          "ipa": "ˈfiːtʃə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyaplvv_79hbpc",
+      "word": "federal",
+      "pronunciations": [
+        {
+          "id": "p_mxyaplvv_69e7k9",
+          "label": "",
+          "shortcuts": "1 f e d @ r @ l",
+          "ipa": "ˈfɛdəɹəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyb4d02_ejtz65",
+      "word": "fee",
+      "pronunciations": [
+        {
+          "id": "p_mxyb4d02_qwcdra",
+          "label": "",
+          "shortcuts": "f ee",
+          "ipa": "fiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyb4ivo_h7mnhu",
+      "word": "feed",
+      "pronunciations": [
+        {
+          "id": "p_mxyb4ivo_94kxfy",
+          "label": "",
+          "shortcuts": "f ee d",
+          "ipa": "fiːd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyb7bob_y51sw8",
+      "word": "feel",
+      "pronunciations": [
+        {
+          "id": "p_mxyb7bob_g85l86",
+          "label": "",
+          "shortcuts": "f ee l",
+          "ipa": "fiːl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyb7m1x_b4o927",
+      "word": "feeling",
+      "pronunciations": [
+        {
+          "id": "p_mxyb7m1x_lztowt",
+          "label": "",
+          "shortcuts": "1 f ee l i ng",
+          "ipa": "ˈfiːlɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyb7pig_5nwane",
+      "word": "fellow",
+      "pronunciations": [
+        {
+          "id": "p_mxyb7pig_nj4qcj",
+          "label": "",
+          "shortcuts": "1 f e l oh",
+          "ipa": "ˈfɛləʊ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyb7xve_9qq1xa",
+      "word": "female",
+      "pronunciations": [
+        {
+          "id": "p_mxyb7xve_i7jt92",
+          "label": "",
+          "shortcuts": "1 f ee m ay l",
+          "ipa": "ˈfiːmeɪl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyb857a_wuubab",
+      "word": "fence",
+      "pronunciations": [
+        {
+          "id": "p_mxyb857a_cknyul",
+          "label": "",
+          "shortcuts": "f e n s",
+          "ipa": "fɛns"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyb88k5_welzwe",
+      "word": "few",
+      "pronunciations": [
+        {
+          "id": "p_mxyb88k5_fekiet",
+          "label": "",
+          "shortcuts": "f y oo",
+          "ipa": "fjuː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyb8euy_qv2rul",
+      "word": "fewer",
+      "pronunciations": [
+        {
+          "id": "p_mxyb8euy_evcz9v",
+          "label": "",
+          "shortcuts": "1 f y oo - @",
+          "ipa": "ˈfjuː.ə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyb95rh_djzggj",
+      "word": "fibre|fiber",
+      "pronunciations": [
+        {
+          "id": "p_mxyb95rh_3kdu4e",
+          "label": "",
+          "shortcuts": "1 f ie b @",
+          "ipa": "ˈfaɪbə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyb99yf_oopv2d",
+      "word": "fiction",
+      "pronunciations": [
+        {
+          "id": "p_mxyb99yf_vth37q",
+          "label": "",
+          "shortcuts": "1 f i k sh @ n",
+          "ipa": "ˈfɪkʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyb9cxt_7dkc41",
+      "word": "field",
+      "pronunciations": [
+        {
+          "id": "p_mxyb9cxt_a7c54z",
+          "label": "",
+          "shortcuts": "f ee l d",
+          "ipa": "fiːld"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyb9v2l_fxcoxf",
+      "word": "fifteen",
+      "pronunciations": [
+        {
+          "id": "p_mxyb9v2l_3166ab",
+          "label": "",
+          "shortcuts": "2 f i f 1 t ee n",
+          "ipa": "ˌfɪfˈtiːn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyba51u_zaz8q5",
+      "word": "fifth",
+      "pronunciations": [
+        {
+          "id": "p_mxyba51u_bumu25",
+          "label": "",
+          "shortcuts": "f i f th",
+          "ipa": "fɪfθ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybabfh_ugt0op",
+      "word": "fifty",
+      "pronunciations": [
+        {
+          "id": "p_mxybabfh_w6qces",
+          "label": "",
+          "shortcuts": "1 f i f t ee",
+          "ipa": "ˈfɪftiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybafdl_abs9t7",
+      "word": "fight",
+      "pronunciations": [
+        {
+          "id": "p_mxybafdl_r4q4on",
+          "label": "",
+          "shortcuts": "f ie t",
+          "ipa": "faɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybdi5y_5az4fk",
+      "word": "fighter",
+      "pronunciations": [
+        {
+          "id": "p_mxybdi5y_7ll4s2",
+          "label": "",
+          "shortcuts": "1 f ie t @",
+          "ipa": "ˈfaɪtə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybdota_8ydbvs",
+      "word": "fighting",
+      "pronunciations": [
+        {
+          "id": "p_mxybdota_6tgvx1",
+          "label": "",
+          "shortcuts": "1 f ie t i ng",
+          "ipa": "ˈfaɪtɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybdzg8_8ffa2t",
+      "word": "figure",
+      "pronunciations": [
+        {
+          "id": "p_mxybdzg8_j3ui3w",
+          "label": "",
+          "shortcuts": "1 f i g @",
+          "ipa": "ˈfɪɡə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybe3fa_ixkowi",
+      "word": "file",
+      "pronunciations": [
+        {
+          "id": "p_mxybe3fa_oxkm7h",
+          "label": "",
+          "shortcuts": "f ie l",
+          "ipa": "faɪl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybe77t_a6ha6c",
+      "word": "fill",
+      "pronunciations": [
+        {
+          "id": "p_mxybe77t_lal6yg",
+          "label": "",
+          "shortcuts": "f i l",
+          "ipa": "fɪl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybeatf_udep10",
+      "word": "film",
+      "pronunciations": [
+        {
+          "id": "p_mxybeatf_fud4dm",
+          "label": "",
+          "shortcuts": "f i l m",
+          "ipa": "fɪlm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybefl8_emgr2n",
+      "word": "final",
+      "pronunciations": [
+        {
+          "id": "p_mxybefl8_clb4s7",
+          "label": "",
+          "shortcuts": "1 f ie n @ l",
+          "ipa": "ˈfaɪnəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybeil2_mkdzhc",
+      "word": "finally",
+      "pronunciations": [
+        {
+          "id": "p_mxybeil2_ft6sha",
+          "label": "",
+          "shortcuts": "1 f ie n @ l @",
+          "ipa": "ˈfaɪnələ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybespw_znb5sp",
+      "word": "finance",
+      "pronunciations": [
+        {
+          "id": "p_mxybespw_6a205z",
+          "label": "",
+          "shortcuts": "1 f ie n a n s",
+          "ipa": "ˈfaɪnæns"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybf790_f1r0is",
+      "word": "financial",
+      "pronunciations": [
+        {
+          "id": "p_mxybf790_1pd4g6",
+          "label": "",
+          "shortcuts": "f ie 1 n a n sh @ l",
+          "ipa": "faɪˈnænʃəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybfbwm_crtux0",
+      "word": "find",
+      "pronunciations": [
+        {
+          "id": "p_mxybfbwm_ki96qi",
+          "label": "",
+          "shortcuts": "f ie n d",
+          "ipa": "faɪnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybfqed_z8gl36",
+      "word": "finding",
+      "pronunciations": [
+        {
+          "id": "p_mxybfqed_f133nr",
+          "label": "",
+          "shortcuts": "1 f ie n d i ng",
+          "ipa": "ˈfaɪndɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybfuqu_3gpyu7",
+      "word": "fine",
+      "pronunciations": [
+        {
+          "id": "p_mxybfuqu_00lejy",
+          "label": "",
+          "shortcuts": "f ie n",
+          "ipa": "faɪn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybfyxe_90khe1",
+      "word": "finger",
+      "pronunciations": [
+        {
+          "id": "p_mxybfyxe_tnddi4",
+          "label": "",
+          "shortcuts": "1 f i ng g @",
+          "ipa": "ˈfɪŋɡə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybg9rl_dovdb0",
+      "word": "finish",
+      "pronunciations": [
+        {
+          "id": "p_mxybg9rl_tgmnfi",
+          "label": "",
+          "shortcuts": "1 f i n i sh",
+          "ipa": "ˈfɪnɪʃ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybgkcm_qvlsoj",
+      "word": "fire",
+      "pronunciations": [
+        {
+          "id": "p_mxybgkcm_ixdxv8",
+          "label": "",
+          "shortcuts": "1 f ie @",
+          "ipa": "ˈfaɪə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybgp2z_6pxf6a",
+      "word": "firm",
+      "pronunciations": [
+        {
+          "id": "p_mxybgp2z_ylcbcz",
+          "label": "",
+          "shortcuts": "f ur m",
+          "ipa": "fɜːm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybgs3z_2hn6hc",
+      "word": "first",
+      "pronunciations": [
+        {
+          "id": "p_mxybgs3z_19c5o5",
+          "label": "",
+          "shortcuts": "f ur s t",
+          "ipa": "fɜːst"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyblhtf_nvf6mq",
+      "word": "fish",
+      "pronunciations": [
+        {
+          "id": "p_mxyblhtf_mspwm8",
+          "label": "",
+          "shortcuts": "f i sh",
+          "ipa": "fɪʃ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybllud_rmmstm",
+      "word": "fishing",
+      "pronunciations": [
+        {
+          "id": "p_mxybllud_w40kls",
+          "label": "",
+          "shortcuts": "1 f i sh i ng",
+          "ipa": "ˈfɪʃɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyblqcd_yn1x85",
+      "word": "fit",
+      "pronunciations": [
+        {
+          "id": "p_mxyblqcd_6lfaac",
+          "label": "",
+          "shortcuts": "f i t",
+          "ipa": "fɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyblz1t_lt01kp",
+      "word": "fitness",
+      "pronunciations": [
+        {
+          "id": "p_mxyblz1t_8gydue",
+          "label": "",
+          "shortcuts": "1 f i t n @ s",
+          "ipa": "ˈfɪtnəs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybm87f_idk0if",
+      "word": "five",
+      "pronunciations": [
+        {
+          "id": "p_mxybm87f_tjd27f",
+          "label": "",
+          "shortcuts": "f ie v",
+          "ipa": "faɪv"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybmbwa_skj7fb",
+      "word": "fix",
+      "pronunciations": [
+        {
+          "id": "p_mxybmbwa_b7kla5",
+          "label": "",
+          "shortcuts": "f i k s",
+          "ipa": "fɪks"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybmgg6_gczm9u",
+      "word": "flag",
+      "pronunciations": [
+        {
+          "id": "p_mxybmgg6_66y8gj",
+          "label": "",
+          "shortcuts": "f l a g",
+          "ipa": "flæɡ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybmjhg_mk227j",
+      "word": "flame",
+      "pronunciations": [
+        {
+          "id": "p_mxybmjhg_mm90y5",
+          "label": "",
+          "shortcuts": "f l ay m",
+          "ipa": "fleɪm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybmo2q_zxcqo5",
+      "word": "flat",
+      "pronunciations": [
+        {
+          "id": "p_mxybmo2q_pcrxdf",
+          "label": "",
+          "shortcuts": "f l a t",
+          "ipa": "flæt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybn30o_e0t4xj",
+      "word": "flavour|flavor",
+      "pronunciations": [
+        {
+          "id": "p_mxybn30o_09v3ct",
+          "label": "",
+          "shortcuts": "1 f l ay v @",
+          "ipa": "ˈfleɪvə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybn6di_fh41g1",
+      "word": "flee",
+      "pronunciations": [
+        {
+          "id": "p_mxybn6di_3wx73x",
+          "label": "",
+          "shortcuts": "f l ee",
+          "ipa": "fliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybn9g5_5gp195",
+      "word": "flesh",
+      "pronunciations": [
+        {
+          "id": "p_mxybn9g5_w2otvf",
+          "label": "",
+          "shortcuts": "f l e sh",
+          "ipa": "flɛʃ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybndqr_y61bg6",
+      "word": "flight",
+      "pronunciations": [
+        {
+          "id": "p_mxybndqr_wbfue0",
+          "label": "",
+          "shortcuts": "f l ie t",
+          "ipa": "flaɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybnh7b_m9eges",
+      "word": "float",
+      "pronunciations": [
+        {
+          "id": "p_mxybnh7b_i4dslo",
+          "label": "",
+          "shortcuts": "f l oh t",
+          "ipa": "fləʊt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyboidj_zjuh3x",
+      "word": "floor",
+      "pronunciations": [
+        {
+          "id": "p_mxyboidj_jmcl6n",
+          "label": "",
+          "shortcuts": "f l aw",
+          "ipa": "flɔː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybomtg_4t88if",
+      "word": "flow",
+      "pronunciations": [
+        {
+          "id": "p_mxybomtg_vf4sbp",
+          "label": "",
+          "shortcuts": "f l oh",
+          "ipa": "fləʊ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybor89_8v8bfo",
+      "word": "flower",
+      "pronunciations": [
+        {
+          "id": "p_mxybor89_slrslu",
+          "label": "",
+          "shortcuts": "1 f l ow @",
+          "ipa": "ˈflaʊə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybowjg_ioh6ic",
+      "word": "fly",
+      "pronunciations": [
+        {
+          "id": "p_mxybowjg_0p4ncr",
+          "label": "",
+          "shortcuts": "f l ie",
+          "ipa": "flaɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybp28l_vzh9q8",
+      "word": "focus",
+      "pronunciations": [
+        {
+          "id": "p_mxybp28l_zd0vrp",
+          "label": "",
+          "shortcuts": "1 f oh k @ s",
+          "ipa": "ˈfəʊkəs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybpbs2_611zcr",
+      "word": "folk",
+      "pronunciations": [
+        {
+          "id": "p_mxybpbs2_w4f9ba",
+          "label": "",
+          "shortcuts": "f oh k",
+          "ipa": "fəʊk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybq9pt_cuzn2j",
+      "word": "follow",
+      "pronunciations": [
+        {
+          "id": "p_mxybq9pt_05uyv5",
+          "label": "",
+          "shortcuts": "1 f o l oh",
+          "ipa": "ˈfɒləʊ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybqdov_1krg21",
+      "word": "following",
+      "pronunciations": [
+        {
+          "id": "p_mxybqdov_j92gk5",
+          "label": "",
+          "shortcuts": "1 f o l oh - i ng",
+          "ipa": "ˈfɒləʊ.ɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybqg75_x08h7k",
+      "word": "food",
+      "pronunciations": [
+        {
+          "id": "p_mxybqg75_t6gb8x",
+          "label": "",
+          "shortcuts": "f oo d",
+          "ipa": "fuːd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybqj3a_lkv712",
+      "word": "foot",
+      "pronunciations": [
+        {
+          "id": "p_mxybqj3a_61yiyl",
+          "label": "",
+          "shortcuts": "f uu t",
+          "ipa": "fʊt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybqqfo_9lcyzm",
+      "word": "football",
+      "pronunciations": [
+        {
+          "id": "p_mxybqqfo_t1v1th",
+          "label": "",
+          "shortcuts": "1 f uu t b aw l",
+          "ipa": "ˈfʊtbɔːl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybqx9i_vehol2",
+      "word": "for",
+      "pronunciations": [
+        {
+          "id": "p_mxybqx9i_sumnpz",
+          "label": "",
+          "shortcuts": "f aw",
+          "ipa": "fɔː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybr0i5_86e8h7",
+      "word": "for",
+      "pronunciations": [
+        {
+          "id": "p_mxybr0i5_t9t4av",
+          "label": "",
+          "shortcuts": "f @",
+          "ipa": "fə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybr5p7_tu0kd4",
+      "word": "force",
+      "pronunciations": [
+        {
+          "id": "p_mxybr5p7_41mh6g",
+          "label": "",
+          "shortcuts": "f aw s",
+          "ipa": "fɔːs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybreem_iv5f9t",
+      "word": "foreign",
+      "pronunciations": [
+        {
+          "id": "p_mxybreem_qytl69",
+          "label": "",
+          "shortcuts": "1 f o r @ n",
+          "ipa": "ˈfɒɹən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybrn5v_13k1a4",
+      "word": "forest",
+      "pronunciations": [
+        {
+          "id": "p_mxybrn5v_qlimia",
+          "label": "",
+          "shortcuts": "1 f o r @ s t",
+          "ipa": "ˈfɒɹəst"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybs9o5_vvtm0y",
+      "word": "forever",
+      "pronunciations": [
+        {
+          "id": "p_mxybs9o5_s6mwau",
+          "label": "",
+          "shortcuts": "f @ 1 r e v @",
+          "ipa": "fəˈɹɛvə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybsdu3_04tg3l",
+      "word": "forget",
+      "pronunciations": [
+        {
+          "id": "p_mxybsdu3_8md1en",
+          "label": "",
+          "shortcuts": "f @ 1 g e t",
+          "ipa": "fəˈɡɛt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybsixw_feohnt",
+      "word": "form",
+      "pronunciations": [
+        {
+          "id": "p_mxybsixw_gjb58p",
+          "label": "",
+          "shortcuts": "f aw m",
+          "ipa": "fɔːm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybsn8i_ntqufn",
+      "word": "formal",
+      "pronunciations": [
+        {
+          "id": "p_mxybsn8i_vtssww",
+          "label": "",
+          "shortcuts": "1 f aw m @ l",
+          "ipa": "ˈfɔːməl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybsy38_i2umxq",
+      "word": "formation",
+      "pronunciations": [
+        {
+          "id": "p_mxybsy38_aiyul5",
+          "label": "",
+          "shortcuts": "f aw 1 m ay sh @ n",
+          "ipa": "fɔːˈmeɪʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybt238_xaar0u",
+      "word": "former",
+      "pronunciations": [
+        {
+          "id": "p_mxybt238_ykrzxd",
+          "label": "",
+          "shortcuts": "1 f aw m @",
+          "ipa": "ˈfɔːmə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybtql5_86z409",
+      "word": "formula",
+      "pronunciations": [
+        {
+          "id": "p_mxybtql5_9kmn98",
+          "label": "",
+          "shortcuts": "1 f aw m y uu l @",
+          "ipa": "ˈfɔːmjʊlə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybtxuq_7n5cpm",
+      "word": "forth",
+      "pronunciations": [
+        {
+          "id": "p_mxybtxur_cal2ga",
+          "label": "",
+          "shortcuts": "f aw th",
+          "ipa": "fɔːθ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybufce_q78snm",
+      "word": "fortune",
+      "pronunciations": [
+        {
+          "id": "p_mxybufce_c2b09d",
+          "label": "",
+          "shortcuts": "1 f aw ch oo n",
+          "ipa": "ˈfɔːtʃuːn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybuvd7_1z8lur",
+      "word": "forward",
+      "pronunciations": [
+        {
+          "id": "p_mxybuvd7_kmp2x4",
+          "label": "",
+          "shortcuts": "1 f aw w @ d",
+          "ipa": "ˈfɔːwəd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybv0cc_6t5oi8",
+      "word": "found",
+      "pronunciations": [
+        {
+          "id": "p_mxybv0cc_66qn8z",
+          "label": "",
+          "shortcuts": "f ow n d",
+          "ipa": "faʊnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybvcva_7vy5rf",
+      "word": "foundation",
+      "pronunciations": [
+        {
+          "id": "p_mxybvcva_umccs3",
+          "label": "",
+          "shortcuts": "f ow n 1 d ay sh @ n",
+          "ipa": "faʊnˈdeɪʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybvjqz_cmmrou",
+      "word": "founder",
+      "pronunciations": [
+        {
+          "id": "p_mxybvjqz_y59v9g",
+          "label": "",
+          "shortcuts": "1 f ow n @",
+          "ipa": "ˈfaʊnə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybvpmj_atv77l",
+      "word": "four",
+      "pronunciations": [
+        {
+          "id": "p_mxybvpmj_ccisuo",
+          "label": "",
+          "shortcuts": "f aw",
+          "ipa": "fɔː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyby2cz_p25ew3",
+      "word": "fourth",
+      "pronunciations": [
+        {
+          "id": "p_mxyby2cz_g0z0xp",
+          "label": "",
+          "shortcuts": "f aw th",
+          "ipa": "fɔːθ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxybyjao_nqgq4d",
+      "word": "frame",
+      "pronunciations": [
+        {
+          "id": "p_mxybyjao_af3vl2",
+          "label": "",
+          "shortcuts": "f r ay m",
+          "ipa": "fɹeɪm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyc0opp_aklbww",
+      "word": "framework",
+      "pronunciations": [
+        {
+          "id": "p_mxyc0opp_f3t75w",
+          "label": "",
+          "shortcuts": "1 f r ay m 2 w ur k",
+          "ipa": "ˈfɹeɪmˌwɜːk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyc6gyf_2snx71",
+      "word": "free",
+      "pronunciations": [
+        {
+          "id": "p_mxyc6gyf_w3hsrf",
+          "label": "",
+          "shortcuts": "f r ee",
+          "ipa": "fɹiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyc6oyv_l23e94",
+      "word": "freedom",
+      "pronunciations": [
+        {
+          "id": "p_mxyc6oyv_z6fhnd",
+          "label": "",
+          "shortcuts": "1 f r ee d @ m",
+          "ipa": "ˈfɹiːdəm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxycae0n_0pab09",
+      "word": "freeze",
+      "pronunciations": [
+        {
+          "id": "p_mxycae0n_s8wk8e",
+          "label": "",
+          "shortcuts": "f r ee z",
+          "ipa": "fɹiːz"
+        }
+      ]
+    },
+    {
+      "id": "w_mxycak6e_3kth9w",
+      "word": "French",
+      "pronunciations": [
+        {
+          "id": "p_mxycak6e_9e1zyn",
+          "label": "",
+          "shortcuts": "f r e n ch",
+          "ipa": "fɹɛntʃ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxycav2i_b7sajo",
+      "word": "frequency",
+      "pronunciations": [
+        {
+          "id": "p_mxycav2i_7nq404",
+          "label": "",
+          "shortcuts": "1 f r ee k w @ n s ee",
+          "ipa": "ˈfɹiːkwənsiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxycf4o3_raltoo",
+      "word": "frequent",
+      "pronunciations": [
+        {
+          "id": "p_mxycf4o3_8atoz1",
+          "label": "",
+          "shortcuts": "1 f r ee k w @ n t",
+          "ipa": "ˈfɹiːkwənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxycgwuq_4rzrd8",
+      "word": "frequently",
+      "pronunciations": [
+        {
+          "id": "p_mxycgwuq_sn8n9m",
+          "label": "",
+          "shortcuts": "1 f r ee k w @ n t l ee",
+          "ipa": "ˈfɹiːkwəntliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxycgzqg_egkgz4",
+      "word": "fresh",
+      "pronunciations": [
+        {
+          "id": "p_mxycgzqg_zb5bd1",
+          "label": "",
+          "shortcuts": "f r e sh",
+          "ipa": "fɹɛʃ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyciyzp_b7gaa3",
+      "word": "friend",
+      "pronunciations": [
+        {
+          "id": "p_mxyciyzp_8tm77i",
+          "label": "",
+          "shortcuts": "f r e n d",
+          "ipa": "fɹɛnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxycj4yh_7przfq",
+      "word": "friendly",
+      "pronunciations": [
+        {
+          "id": "p_mxycj4yh_99vq0f",
+          "label": "",
+          "shortcuts": "1 f r e n d l ee",
+          "ipa": "ˈfɹɛndliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxycmn0h_1rge6i",
+      "word": "friendship",
+      "pronunciations": [
+        {
+          "id": "p_mxycmn0h_kgmnjq",
+          "label": "",
+          "shortcuts": "1 f r e n d - sh i p",
+          "ipa": "ˈfɹɛnd.ʃɪp"
+        }
+      ]
+    },
+    {
+      "id": "w_mxycn76w_mn0s2a",
+      "word": "from",
+      "pronunciations": [
+        {
+          "id": "p_mxycn76w_01a6me",
+          "label": "",
+          "shortcuts": "f r o m",
+          "ipa": "fɹɒm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxycnafk_qzr0gi",
+      "word": "from",
+      "pronunciations": [
+        {
+          "id": "p_mxycnafk_ie07ja",
+          "label": "",
+          "shortcuts": "f r @ m",
+          "ipa": "fɹəm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxycq7sl_n6olfb",
+      "word": "front",
+      "pronunciations": [
+        {
+          "id": "p_mxycq7sl_kns7el",
+          "label": "",
+          "shortcuts": "f r uh n t",
+          "ipa": "fɹʌnt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxycqawm_3kf502",
+      "word": "fruit",
+      "pronunciations": [
+        {
+          "id": "p_mxycqawm_mp3w5a",
+          "label": "",
+          "shortcuts": "f r oo t",
+          "ipa": "fɹuːt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxycvk2s_325a79",
+      "word": "frustration",
+      "pronunciations": [
+        {
+          "id": "p_mxycvk2s_hbl5bg",
+          "label": "",
+          "shortcuts": "f r @ 1 s t r ay sh @ n",
+          "ipa": "fɹəˈstɹeɪʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxycvpap_fxiog6",
+      "word": "fuel",
+      "pronunciations": [
+        {
+          "id": "p_mxycvpap_xzgw4n",
+          "label": "",
+          "shortcuts": "1 f y oo - @ l",
+          "ipa": "ˈfjuː.əl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxycvt7x_sel8pi",
+      "word": "full",
+      "pronunciations": [
+        {
+          "id": "p_mxycvt7x_3jr3hm",
+          "label": "",
+          "shortcuts": "f uu l",
+          "ipa": "fʊl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxycwly6_012wwy",
+      "word": "fully",
+      "pronunciations": [
+        {
+          "id": "p_mxycwly6_5o63h5",
+          "label": "",
+          "shortcuts": "1 f uu l ee",
+          "ipa": "ˈfʊliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxycwq00_f9286m",
+      "word": "fun",
+      "pronunciations": [
+        {
+          "id": "p_mxycwq00_go89q8",
+          "label": "",
+          "shortcuts": "f uh n",
+          "ipa": "fʌn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyd29hf_2d7imr",
+      "word": "function",
+      "pronunciations": [
+        {
+          "id": "p_mxyd29hg_bk5r85",
+          "label": "",
+          "shortcuts": "1 f uh n k sh @ n",
+          "ipa": "ˈfʌnkʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyd2cf0_lsky94",
+      "word": "fund",
+      "pronunciations": [
+        {
+          "id": "p_mxyd2cf0_qbul0r",
+          "label": "",
+          "shortcuts": "f uh n d",
+          "ipa": "fʌnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyd2prn_1cpsly",
+      "word": "fundamental",
+      "pronunciations": [
+        {
+          "id": "p_mxyd2prn_fcm92l",
+          "label": "",
+          "shortcuts": "2 f uh n d @ 1 m e n t @ l",
+          "ipa": "ˌfʌndəˈmɛntəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyd2yid_e76av1",
+      "word": "funding",
+      "pronunciations": [
+        {
+          "id": "p_mxyd2yid_f9rpoe",
+          "label": "",
+          "shortcuts": "1 f uh n d i ng",
+          "ipa": "ˈfʌndɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyd3xbm_c60q1i",
+      "word": "funeral",
+      "pronunciations": [
+        {
+          "id": "p_mxyd3xbm_cz52v2",
+          "label": "",
+          "shortcuts": "1 f y oo n @ r @ l",
+          "ipa": "ˈfjuːnəɹəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyd71a7_w8clly",
+      "word": "funny",
+      "pronunciations": [
+        {
+          "id": "p_mxyd71a7_4c0g7n",
+          "label": "",
+          "shortcuts": "1 f uh n ee",
+          "ipa": "ˈfʌniː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyd7fcm_r9q41m",
+      "word": "furniture",
+      "pronunciations": [
+        {
+          "id": "p_mxyd7fcm_7bsga0",
+          "label": "",
+          "shortcuts": "1 f ur n i ch @",
+          "ipa": "ˈfɜːnɪtʃə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyd8qud_pg3o9m",
+      "word": "furthermore",
+      "pronunciations": [
+        {
+          "id": "p_mxyd8qud_2ju3h8",
+          "label": "",
+          "shortcuts": "2 f ur dh @ 1 m aw",
+          "ipa": "ˌfɜːðəˈmɔː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyd8yl3_hllhp4",
+      "word": "future",
+      "pronunciations": [
+        {
+          "id": "p_mxyd8yl3_4nvn7z",
+          "label": "",
+          "shortcuts": "1 f y oo ch @",
+          "ipa": "ˈfjuːtʃə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyd955n_mt57m7",
+      "word": "gain",
+      "pronunciations": [
+        {
+          "id": "p_mxyd955n_v1scvm",
+          "label": "",
+          "shortcuts": "g ay n",
+          "ipa": "ɡeɪn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyd9fe6_lvaden",
+      "word": "galaxy",
+      "pronunciations": [
+        {
+          "id": "p_mxyd9fe6_w4ypwm",
+          "label": "",
+          "shortcuts": "1 g a l @ k s ee",
+          "ipa": "ˈɡæləksiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyd9sjs_hyya0x",
+      "word": "gallery",
+      "pronunciations": [
+        {
+          "id": "p_mxyd9sjs_x0cmhe",
+          "label": "",
+          "shortcuts": "1 g a l @ r ee",
+          "ipa": "ˈɡæləɹiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyd9wbx_563y0n",
+      "word": "game",
+      "pronunciations": [
+        {
+          "id": "p_mxyd9wbx_eyleuj",
+          "label": "",
+          "shortcuts": "g ay m",
+          "ipa": "ɡeɪm"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyda7su_4hbrf8",
+      "word": "gang",
+      "pronunciations": [
+        {
+          "id": "p_mxyda7su_46dkjm",
+          "label": "",
+          "shortcuts": "g a ng",
+          "ipa": "ɡæŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydac3g_yyeivy",
+      "word": "gap",
+      "pronunciations": [
+        {
+          "id": "p_mxydac3g_8d0a3c",
+          "label": "",
+          "shortcuts": "g a p",
+          "ipa": "ɡæp"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydbdxz_jkmhdq",
+      "word": "garage",
+      "pronunciations": [
+        {
+          "id": "p_mxydbdxz_rrmnji",
+          "label": "",
+          "shortcuts": "1 g a r i j",
+          "ipa": "ˈɡæɹɪdʒ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydbjym_adzrid",
+      "word": "garden",
+      "pronunciations": [
+        {
+          "id": "p_mxydbjym_98m4qp",
+          "label": "",
+          "shortcuts": "1 g aa d @ n",
+          "ipa": "ˈɡɑːdən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydbpgb_bkosal",
+      "word": "garlic",
+      "pronunciations": [
+        {
+          "id": "p_mxydbpgb_th8ce4",
+          "label": "",
+          "shortcuts": "1 g aa l i k",
+          "ipa": "ˈɡɑːlɪk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydbvmj_kmbxld",
+      "word": "gas",
+      "pronunciations": [
+        {
+          "id": "p_mxydbvmj_1wrk63",
+          "label": "",
+          "shortcuts": "g a s",
+          "ipa": "ɡæs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydbzpr_2tlc5w",
+      "word": "gate",
+      "pronunciations": [
+        {
+          "id": "p_mxydbzpr_urfbkh",
+          "label": "",
+          "shortcuts": "g ay t",
+          "ipa": "ɡeɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydc8s5_4h7zvn",
+      "word": "gather",
+      "pronunciations": [
+        {
+          "id": "p_mxydc8s5_g3vqgy",
+          "label": "",
+          "shortcuts": "1 g a dh @",
+          "ipa": "ˈɡæðə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydccaj_hhuzvt",
+      "word": "gay",
+      "pronunciations": [
+        {
+          "id": "p_mxydccaj_90nd9h",
+          "label": "",
+          "shortcuts": "g ay",
+          "ipa": "ɡeɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydcfcp_rvvkr6",
+      "word": "gaze",
+      "pronunciations": [
+        {
+          "id": "p_mxydcfcp_3d0udo",
+          "label": "",
+          "shortcuts": "g ay z",
+          "ipa": "ɡeɪz"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydcosi_ypzn9x",
+      "word": "gear",
+      "pronunciations": [
+        {
+          "id": "p_mxydcosi_i7clv5",
+          "label": "",
+          "shortcuts": "g e@",
+          "ipa": "ɡɪə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydcuci_w2a8mn",
+      "word": "gender",
+      "pronunciations": [
+        {
+          "id": "p_mxydcuci_zvxegb",
+          "label": "",
+          "shortcuts": "1 j e n d @",
+          "ipa": "ˈdʒɛndə"
         }
       ]
     }
