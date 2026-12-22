@@ -8,7 +8,7 @@ https://www.ef.com/wwen/english-resources/english-vocabulary/top-3000-words/ Wor
 4. ✓ cabin - cycle
 5. ✓ dad - duty
 6. ✓ each - eye
-7. ✓ fabric - gear
+7. ✓ fabric - guy
 
 # Pronunciation rules/choices
 
