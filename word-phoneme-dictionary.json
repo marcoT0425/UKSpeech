@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-22T07:15:19.929Z",
+  "exportedAt": "2026-12-22T07:46:18.505Z",
   "phonemes": [
     {
       "id": "ph_mxuhrmj7_ljfo1b",
@@ -12569,8 +12569,8 @@
         {
           "id": "p_mxyagnoi_js10ay",
           "label": "",
-          "shortcuts": "f a@ l ee",
-          "ipa": "fɛəliː"
+          "shortcuts": "1 f a@ l ee",
+          "ipa": "ˈfɛəliː"
         }
       ]
     },
@@ -12701,8 +12701,8 @@
         {
           "id": "p_mxyal05s_7cf260",
           "label": "",
-          "shortcuts": "f aa m @",
-          "ipa": "fɑːmə"
+          "shortcuts": "1 f aa m @",
+          "ipa": "ˈfɑːmə"
         }
       ]
     },
@@ -14347,6 +14347,786 @@
           "label": "",
           "shortcuts": "1 j e n d @",
           "ipa": "ˈdʒɛndə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydkqp3_7w6i85",
+      "word": "gene",
+      "pronunciations": [
+        {
+          "id": "p_mxydkqp3_r9ru1m",
+          "label": "",
+          "shortcuts": "j ee n",
+          "ipa": "dʒiːn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydl1rn_vrr519",
+      "word": "general",
+      "pronunciations": [
+        {
+          "id": "p_mxydl1rn_ksf3x0",
+          "label": "",
+          "shortcuts": "1 g e n @ r @ l",
+          "ipa": "ˈɡɛnəɹəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydla6w_rozjpw",
+      "word": "generally",
+      "pronunciations": [
+        {
+          "id": "p_mxydla6w_lmmmql",
+          "label": "",
+          "shortcuts": "1 g e n @ r @ l ee",
+          "ipa": "ˈɡɛnəɹəliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydlgd4_v0m0bl",
+      "word": "generate",
+      "pronunciations": [
+        {
+          "id": "p_mxydlgd4_a7pgel",
+          "label": "",
+          "shortcuts": "1 g e n @ r ay t",
+          "ipa": "ˈɡɛnəɹeɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydllyy_3j8mic",
+      "word": "generation",
+      "pronunciations": [
+        {
+          "id": "p_mxydllyy_wo1wpt",
+          "label": "",
+          "shortcuts": "2 g e n @ r 1 ay sh @ n",
+          "ipa": "ˌɡɛnəɹˈeɪʃən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydlyg1_5ehkpx",
+      "word": "genetic",
+      "pronunciations": [
+        {
+          "id": "p_mxydlyg1_g0khzz",
+          "label": "",
+          "shortcuts": "j i 1 n e t i k",
+          "ipa": "dʒɪˈnɛtɪk"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyds14p_2f1vn3",
+      "word": "gentleman",
+      "pronunciations": [
+        {
+          "id": "p_mxyds14p_k1e3o4",
+          "label": "",
+          "shortcuts": "1 j en t @ l m @ n",
+          "ipa": "ˈdʒentəlmən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydsg8o_ddd2lq",
+      "word": "gently",
+      "pronunciations": [
+        {
+          "id": "p_mxydsg8o_l1qs0g",
+          "label": "",
+          "shortcuts": "1 j e n t l ee",
+          "ipa": "ˈdʒɛntliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydtcbs_1bxiwv",
+      "word": "German",
+      "pronunciations": [
+        {
+          "id": "p_mxydtcbs_g2vsjk",
+          "label": "",
+          "shortcuts": "1 j ur m @ n",
+          "ipa": "ˈdʒɜːmən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydtpyi_5waj19",
+      "word": "gesture",
+      "pronunciations": [
+        {
+          "id": "p_mxydtpyi_l0gmen",
+          "label": "",
+          "shortcuts": "1 j e s ch @",
+          "ipa": "ˈdʒɛstʃə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydtu19_szcyox",
+      "word": "get",
+      "pronunciations": [
+        {
+          "id": "p_mxydtu19_w7wkvm",
+          "label": "",
+          "shortcuts": "g e t",
+          "ipa": "ɡɛt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydu0um_4vkx98",
+      "word": "ghost",
+      "pronunciations": [
+        {
+          "id": "p_mxydu0um_fbymfr",
+          "label": "",
+          "shortcuts": "g oh s t",
+          "ipa": "ɡəʊst"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydua7q_bak54x",
+      "word": "giant",
+      "pronunciations": [
+        {
+          "id": "p_mxydua7q_xcw2gm",
+          "label": "",
+          "shortcuts": "1 j ie - @ n t",
+          "ipa": "ˈdʒaɪ.ənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyduo44_e9hngp",
+      "word": "gift",
+      "pronunciations": [
+        {
+          "id": "p_mxyduo44_twjiq0",
+          "label": "",
+          "shortcuts": "g i f t",
+          "ipa": "ɡɪft"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyduxrd_rzuubt",
+      "word": "gifted",
+      "pronunciations": [
+        {
+          "id": "p_mxyduxrd_0fj769",
+          "label": "",
+          "shortcuts": "1 g i f t i d",
+          "ipa": "ˈɡɪftɪd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydv2d3_t27sig",
+      "word": "girl",
+      "pronunciations": [
+        {
+          "id": "p_mxydv2d3_2plbzd",
+          "label": "",
+          "shortcuts": "g ur l",
+          "ipa": "ɡɜːl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydv79h_cebg0f",
+      "word": "girlfriend",
+      "pronunciations": [
+        {
+          "id": "p_mxydv79h_fru54b",
+          "label": "",
+          "shortcuts": "1 g ur l f r e n d",
+          "ipa": "ˈɡɜːlfɹɛnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydwdcr_mts48f",
+      "word": "give",
+      "pronunciations": [
+        {
+          "id": "p_mxydwdcr_pr8zwu",
+          "label": "",
+          "shortcuts": "g i v",
+          "ipa": "ɡɪv"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydwmof_0vsyqo",
+      "word": "given",
+      "pronunciations": [
+        {
+          "id": "p_mxydwmof_olsoat",
+          "label": "",
+          "shortcuts": "1 g i v @ n",
+          "ipa": "ˈɡɪvən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydwt14_win9xd",
+      "word": "glad",
+      "pronunciations": [
+        {
+          "id": "p_mxydwt14_d4p333",
+          "label": "",
+          "shortcuts": "g l a d",
+          "ipa": "ɡlæd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydx3vu_g2nukt",
+      "word": "glance",
+      "pronunciations": [
+        {
+          "id": "p_mxydx3vu_arxlz1",
+          "label": "",
+          "shortcuts": "1 g l aa n s",
+          "ipa": "ˈɡlɑːns"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydx845_mstvz9",
+      "word": "glass",
+      "pronunciations": [
+        {
+          "id": "p_mxydx845_i1oizs",
+          "label": "",
+          "shortcuts": "g l aa s",
+          "ipa": "ɡlɑːs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydy78h_4jmcxk",
+      "word": "global",
+      "pronunciations": [
+        {
+          "id": "p_mxydy78h_g1tnz2",
+          "label": "",
+          "shortcuts": "1 g l oh b @ l",
+          "ipa": "ˈɡləʊbəl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydyc6q_4pdkif",
+      "word": "glove",
+      "pronunciations": [
+        {
+          "id": "p_mxydyc6q_g696vs",
+          "label": "",
+          "shortcuts": "g l uh v",
+          "ipa": "ɡlʌv"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydzl4d_pcjnnj",
+      "word": "go",
+      "pronunciations": [
+        {
+          "id": "p_mxydzl4d_v73va9",
+          "label": "",
+          "shortcuts": "g oh",
+          "ipa": "ɡəʊ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydzqp9_gk7s01",
+      "word": "goal",
+      "pronunciations": [
+        {
+          "id": "p_mxydzqp9_kekw09",
+          "label": "",
+          "shortcuts": "g oh l",
+          "ipa": "ɡəʊl"
+        }
+      ]
+    },
+    {
+      "id": "w_mxydzytd_ms7lwz",
+      "word": "God",
+      "pronunciations": [
+        {
+          "id": "p_mxydzytd_jqb6z7",
+          "label": "",
+          "shortcuts": "g o d",
+          "ipa": "ɡɒd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxye02mv_ve264v",
+      "word": "gold",
+      "pronunciations": [
+        {
+          "id": "p_mxye02mv_u415jb",
+          "label": "",
+          "shortcuts": "g oh l d",
+          "ipa": "ɡəʊld"
+        }
+      ]
+    },
+    {
+      "id": "w_mxye06kj_h5qcsp",
+      "word": "golden",
+      "pronunciations": [
+        {
+          "id": "p_mxye06kj_ngd6nd",
+          "label": "",
+          "shortcuts": "1 g oh l d @ n",
+          "ipa": "ˈɡəʊldən"
+        }
+      ]
+    },
+    {
+      "id": "w_mxye0myu_ensjkh",
+      "word": "golf",
+      "pronunciations": [
+        {
+          "id": "p_mxye0myu_m3vxuf",
+          "label": "",
+          "shortcuts": "g o l f",
+          "ipa": "ɡɒlf"
+        }
+      ]
+    },
+    {
+      "id": "w_mxye43rd_h8pcee",
+      "word": "good",
+      "pronunciations": [
+        {
+          "id": "p_mxye43rd_i1it5v",
+          "label": "",
+          "shortcuts": "g uu d",
+          "ipa": "ɡʊd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxye4ejc_iw6ff4",
+      "word": "government",
+      "pronunciations": [
+        {
+          "id": "p_mxye4ejc_c5kxaa",
+          "label": "",
+          "shortcuts": "1 g uh v @ n m @ n t",
+          "ipa": "ˈɡʌvənmənt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxye4op2_8kzeb1",
+      "word": "governor",
+      "pronunciations": [
+        {
+          "id": "p_mxye4op2_3h8vbk",
+          "label": "",
+          "shortcuts": "1 g uh v @ n @",
+          "ipa": "ˈɡʌvənə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxye69bh_n9zrhm",
+      "word": "grab",
+      "pronunciations": [
+        {
+          "id": "p_mxye69bh_bksxug",
+          "label": "",
+          "shortcuts": "g r a b",
+          "ipa": "ɡɹæb"
+        }
+      ]
+    },
+    {
+      "id": "w_mxye6ctv_q7w2b0",
+      "word": "grade",
+      "pronunciations": [
+        {
+          "id": "p_mxye6ctv_hqf9wy",
+          "label": "",
+          "shortcuts": "g r ay d",
+          "ipa": "ɡɹeɪd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxye6nw0_so34ce",
+      "word": "gradually",
+      "pronunciations": [
+        {
+          "id": "p_mxye6nw0_46u3qx",
+          "label": "",
+          "shortcuts": "1 g r a j oo @ l ee",
+          "ipa": "ˈɡɹædʒuːəliː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxye74zr_g8x5em",
+      "word": "graduate",
+      "pronunciations": [
+        {
+          "id": "p_mxye74zr_xtnaea",
+          "label": "",
+          "shortcuts": "1 g r a j oo @ t",
+          "ipa": "ˈɡɹædʒuːət"
+        }
+      ]
+    },
+    {
+      "id": "w_mxye7amz_b37he4",
+      "word": "graduate",
+      "pronunciations": [
+        {
+          "id": "p_mxye7amz_0645u5",
+          "label": "",
+          "shortcuts": "1 g r a j oo ay t",
+          "ipa": "ˈɡɹædʒuːeɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxye7eis_esnmly",
+      "word": "grain",
+      "pronunciations": [
+        {
+          "id": "p_mxye7eis_wy77rl",
+          "label": "",
+          "shortcuts": "g r ay n",
+          "ipa": "ɡɹeɪn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyeas8q_6my5b5",
+      "word": "grand",
+      "pronunciations": [
+        {
+          "id": "p_mxyeas8q_l311bc",
+          "label": "",
+          "shortcuts": "g r a n d",
+          "ipa": "ɡɹænd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyeb4lm_jymg8d",
+      "word": "grandfather",
+      "pronunciations": [
+        {
+          "id": "p_mxyeb4lm_3huirh",
+          "label": "",
+          "shortcuts": "1 g r a n d 2 f aa dh @",
+          "ipa": "ˈɡɹændˌfɑːðə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyebgcs_jk0ylz",
+      "word": "grandmother",
+      "pronunciations": [
+        {
+          "id": "p_mxyebgcs_hn620c",
+          "label": "",
+          "shortcuts": "1 g r a n d 2 m uh dh @",
+          "ipa": "ˈɡɹændˌmʌðə"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyebohn_ipski8",
+      "word": "grant",
+      "pronunciations": [
+        {
+          "id": "p_mxyebohn_8gn2n3",
+          "label": "",
+          "shortcuts": "g r aa n t",
+          "ipa": "ɡɹɑːnt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyebsq5_qbui5z",
+      "word": "grass",
+      "pronunciations": [
+        {
+          "id": "p_mxyebsq5_tf1zl1",
+          "label": "",
+          "shortcuts": "g r aa s",
+          "ipa": "ɡɹɑːs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyecpk5_uyrucc",
+      "word": "grave",
+      "pronunciations": [
+        {
+          "id": "p_mxyecpk5_4oblgj",
+          "label": "",
+          "shortcuts": "g r ay v",
+          "ipa": "ɡɹeɪv"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyecvkt_i4relo",
+      "word": "grave",
+      "pronunciations": [
+        {
+          "id": "p_mxyecvkt_7onuhg",
+          "label": "",
+          "shortcuts": "g r a 1 v ay",
+          "ipa": "ɡɹæˈveɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyed4mq_zzk340",
+      "word": "grey|gray",
+      "pronunciations": [
+        {
+          "id": "p_mxyed4mq_dzux70",
+          "label": "",
+          "shortcuts": "g r ay",
+          "ipa": "ɡɹeɪ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyed958_1v3u6k",
+      "word": "great",
+      "pronunciations": [
+        {
+          "id": "p_mxyed958_6glf6y",
+          "label": "",
+          "shortcuts": "g r ay t",
+          "ipa": "ɡɹeɪt"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyeddc6_n6m8y0",
+      "word": "greatest",
+      "pronunciations": [
+        {
+          "id": "p_mxyeddc6_h49xdq",
+          "label": "",
+          "shortcuts": "1 g r ay t @ s t",
+          "ipa": "ˈɡɹeɪtəst"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyedjyl_3d6cwm",
+      "word": "green",
+      "pronunciations": [
+        {
+          "id": "p_mxyedjyl_um2s9o",
+          "label": "",
+          "shortcuts": "g r ee n",
+          "ipa": "ɡɹiːn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyeehwc_npvfcf",
+      "word": "grocery",
+      "pronunciations": [
+        {
+          "id": "p_mxyeehwc_przgik",
+          "label": "",
+          "shortcuts": "1 g r oh s @ r ee",
+          "ipa": "ˈɡɹəʊsəɹiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyeelju_bgua6k",
+      "word": "ground",
+      "pronunciations": [
+        {
+          "id": "p_mxyeelju_u9krsv",
+          "label": "",
+          "shortcuts": "g r ow n d",
+          "ipa": "ɡɹaʊnd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyeer1z_019kko",
+      "word": "group",
+      "pronunciations": [
+        {
+          "id": "p_mxyeer1z_hdxfdu",
+          "label": "",
+          "shortcuts": "g r oo p",
+          "ipa": "ɡɹuːp"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyeeu6h_wcbv71",
+      "word": "grow",
+      "pronunciations": [
+        {
+          "id": "p_mxyeeu6h_maray8",
+          "label": "",
+          "shortcuts": "g r oh",
+          "ipa": "ɡɹəʊ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyeeytl_nkmd89",
+      "word": "growing",
+      "pronunciations": [
+        {
+          "id": "p_mxyeeytl_cr7z54",
+          "label": "",
+          "shortcuts": "1 g r oh - i ng",
+          "ipa": "ˈɡɹəʊ.ɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyef80n_tv9j20",
+      "word": "growth",
+      "pronunciations": [
+        {
+          "id": "p_mxyef80n_7aptsv",
+          "label": "",
+          "shortcuts": "g r oh th",
+          "ipa": "ɡɹəʊθ"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyefjmp_z1yfcj",
+      "word": "guarantee",
+      "pronunciations": [
+        {
+          "id": "p_mxyefjmp_ohvap1",
+          "label": "",
+          "shortcuts": "2 g a r @ n 1 t ee",
+          "ipa": "ˌɡæɹənˈtiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyefnch_9fgwgt",
+      "word": "guard",
+      "pronunciations": [
+        {
+          "id": "p_mxyefnch_0ze1ff",
+          "label": "",
+          "shortcuts": "g aa d",
+          "ipa": "ɡɑːd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyefr1t_hpj7mu",
+      "word": "guess",
+      "pronunciations": [
+        {
+          "id": "p_mxyefr1t_zk8c0m",
+          "label": "",
+          "shortcuts": "g e s",
+          "ipa": "ɡɛs"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyeg0b5_u1cj3i",
+      "word": "guest",
+      "pronunciations": [
+        {
+          "id": "p_mxyeg0b5_1drhna",
+          "label": "",
+          "shortcuts": "g e s t",
+          "ipa": "ɡɛst"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyeg3ve_0dumm2",
+      "word": "guide",
+      "pronunciations": [
+        {
+          "id": "p_mxyeg3ve_dp4xjb",
+          "label": "",
+          "shortcuts": "g ie d",
+          "ipa": "ɡaɪd"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyegf18_rnux54",
+      "word": "guideline",
+      "pronunciations": [
+        {
+          "id": "p_mxyegf18_u70y8m",
+          "label": "",
+          "shortcuts": "1 g ie d - l ie n",
+          "ipa": "ˈɡaɪd.laɪn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyegk5h_6riabm",
+      "word": "guilty",
+      "pronunciations": [
+        {
+          "id": "p_mxyegk5h_uboqu0",
+          "label": "",
+          "shortcuts": "1 g i l t ee",
+          "ipa": "ˈɡɪltiː"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyego5x_i2aewu",
+      "word": "gun",
+      "pronunciations": [
+        {
+          "id": "p_mxyego5x_2qr0c7",
+          "label": "",
+          "shortcuts": "g uh n",
+          "ipa": "ɡʌn"
+        }
+      ]
+    },
+    {
+      "id": "w_mxyegqqi_ea3u42",
+      "word": "guy",
+      "pronunciations": [
+        {
+          "id": "p_mxyegqqi_9wtnxn",
+          "label": "",
+          "shortcuts": "g ie",
+          "ipa": "ɡaɪ"
         }
       ]
     }
