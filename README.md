@@ -9,6 +9,7 @@ https://www.ef.com/wwen/english-resources/english-vocabulary/top-3000-words/ Wor
 5. ✓ dad - duty
 6. ✓ each - eye
 7. ✓ fabric - guy
+8. ✓ habit - itself
 
 # Pronunciation rules/choices
 
@@ -20,3 +21,4 @@ https://www.ef.com/wwen/english-resources/english-vocabulary/top-3000-words/ Wor
 6. TRAP-BATH categorisation, eg ask, bath, chance, class vs classical, plastic, gas
 7. TH (voiced) as "dh" voiceless "th"
 8. /ɹ/ not /r/ (alveolar/postalveolar approximant)
+9. Weak vowel merger (partial)
