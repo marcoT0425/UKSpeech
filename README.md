@@ -11,6 +11,7 @@ https://www.ef.com/wwen/english-resources/english-vocabulary/top-3000-words/ Wor
 7. ✓ fabric - guy
 8. ✓ habit - itself
 9. ✓ jacket - owner
+10. ✓ pace - quote
 
 # Pronunciation rules/choices
 
@@ -23,3 +24,8 @@ https://www.ef.com/wwen/english-resources/english-vocabulary/top-3000-words/ Wor
 7. TH (voiced) as "dh" voiceless "th"
 8. /ɹ/ not /r/ (alveolar/postalveolar approximant)
 9. Weak vowel merger (partial)
+
+# Rules for this training
+
+See https://easypronunciation.com/en/british-english-listening-skills-online-quiz 
+1. Consonants: n vs l, d vs t, l vs r, ng vs n, z vs s, w vs v, w vs r, g vs k, b vs p, v vs f, j vs ch, th vs dh, zh vs sh
