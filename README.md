@@ -10,6 +10,7 @@ https://www.ef.com/wwen/english-resources/english-vocabulary/top-3000-words/ Wor
 6. ✓ each - eye
 7. ✓ fabric - guy
 8. ✓ habit - itself
+9. ✓ jacket - owner
 
 # Pronunciation rules/choices
 
